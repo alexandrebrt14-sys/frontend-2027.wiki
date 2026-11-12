@@ -30,6 +30,14 @@ Os 35 capítulos do curso [Frontends com Vibecoding](https://alexandrecaramaschi
 | `15-cenas-da-maquina.md` | 33 e 34 | Orquestrador, paralelismo, robô, raias, medidor, mídia gerada, ficha de dez campos |
 | `16-grafo-de-conhecimento-em-movimento.md` | 35 | Layout de força em worker, Sigma em WebGL, cosmos.gl na GPU |
 
+## Curso Claude Sheets, Whiteboards e Data
+
+| Guia | Capítulos | Destaques |
+|---|---|---|
+| `17-planilhas-visuais-e-paineis-de-dados.md` | 3, 4, 7, 8, 10 e 11 | Abas por tipo, formatação condicional, painéis de aquisição e share of voice |
+| `18-quadros-whiteboards-e-mapas-visuais.md` | 1, 2, 5, 6 e 9 | Calendário editorial em 5 raias, retrospectiva, mapa de GEO, cartão de 5 campos |
+| `19-galeria-de-18-formatos-visuais.md` | 12 | Os 18 formatos, prompt em seis blocos, escala tipográfica e paleta da galeria |
+
 ## Onde a lente exuberante mudou o curso
 
 - No briefing, a parte de acessibilidade virou **ousadia**.

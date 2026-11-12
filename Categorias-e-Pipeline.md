@@ -19,7 +19,7 @@ node src/cli.mjs gerar cenas-imersivas --brief brief.md --teto 1.00 --saida said
 
 A saída fica em `saida/<categoria>-<data>/artefato.<ext>` e `relatorio.json`. O relatório traz plano, revisão, sugestões, custo e chamadas.
 
-## As 14 categorias
+## As 15 categorias
 
 | Categoria | Formato | Portões |
 |---|---|---|
@@ -27,6 +27,7 @@ A saída fica em `saida/<categoria>-<data>/artefato.<ext>` e `relatorio.json`. O
 | `paineis-densos` | Next.js 16 ou HTML com ECharts 6 e bento | css, exuberancia |
 | `cenas-imersivas` | React com R3F, drei, rapier e xr | exuberancia |
 | `grafos-rede` | React Flow, Sigma ou cosmos.gl | exuberancia |
+| `formatos-visuais` | SVG ou HTML com 2.400 px ou mais, num dos 18 formatos | svg, exuberancia |
 | `layout-paginas` | HTML com CSS em camadas ou Next.js 16 | css, exuberancia |
 | `componentes-ui` | Componente React com Tailwind 4 | css, exuberancia |
 | `movimento` | CSS ou Motion | css, exuberancia |

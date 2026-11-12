@@ -5,8 +5,8 @@ Requer Node 22 ou superior. Não há dependências para instalar.
 ```bash
 gh repo clone alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test          # 34 testes, sem rede
-npm run skills    # copia as 5 skills para ~/.claude/skills
+npm test          # 41 testes, sem rede
+npm run skills    # copia as 6 skills para ~/.claude/skills
 ```
 
 ## Comandos de exuberância
@@ -20,6 +20,8 @@ npm run skills    # copia as 5 skills para ~/.claude/skills
 | `node src/cli.mjs decidir --pergunta "receita mês a mês" --pontos 80000 --linhas 40000 --nos 20000` | Forma do gráfico, técnica de desenho, estratégia de tabela e motor de grafo |
 | `node src/cli.mjs exuberancia pagina.html` | Pontuação de 0 a 100, sinais de cara de IA e sugestões |
 | `node src/cli.mjs stack --camadas base,movimento,3d-e-imersao` | Comandos `npm install` com versões |
+| `node src/cli.mjs formato --intencao "por que o cliente cancela"` | Um dos 18 formatos visuais e as alternativas |
+| `node src/cli.mjs formato --id funil --contexto "Do teste grátis ao pagante"` | Prompt visual em seis blocos |
 
 Esquemas de cor: `complementar`, `complementar-dividido`, `triade`, `tetrade`, `analoga`, `analoga-ampla`, `neon`. Molas: `suave`, `firme`, `elastica`, `explosiva`, `pesada`.
 

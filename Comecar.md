@@ -5,7 +5,7 @@ Requer Node 22 ou superior. Não há dependências para instalar.
 ```bash
 gh repo clone alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test                       # 100 testes, sem rede
+npm test                       # 132 testes, sem rede
 npm run skills                 # copia as 9 skills para ~/.claude/skills e remove as aposentadas
 npm run plano -- "Painel de mídia paga com 12 KPIs"
 ```
@@ -14,6 +14,9 @@ npm run plano -- "Painel de mídia paga com 12 KPIs"
 
 | Domínio | Comando | Saída |
 |---|---|---|
+| entrada | `diagnosticar <url>`, `evoluir <url> [--executar]` | Entrada por link: onze áreas, 5 waves, execução com publicação e revisão |
+| direcao | `auditar-texto <arquivo>`, `headlines --promessa` | Boa escrita: enchimento, vícios de máquina, variantes de headline |
+| codigo | `tsconfig <cenario>`, `ts-erro <TSxxxx>` | TypeScript 6 e 7 |
 | entrada | `waves "<pedido>" [--wave n] [--repo pasta]` | Trabalho em waves por etapa, cada uma na janela de contexto |
 | entrada | `plano "<pedido>" [--json]` | Domínios, categoria, skills, decisões em ordem, guias e comandos |
 | entrada | `taxonomia` e `dominio <id>` | Os nove domínios; o mapa de um domínio |

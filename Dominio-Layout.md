@@ -4,7 +4,7 @@
 
 Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual.
+Gatilhos que acionam o domínio no `plano`: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual, conversao, landing page, heroi, prova social, gatilho mental, gatilhos, escassez, urgencia, preco, tabela de planos, pricing, quiz, calculadora, whatsapp, barra fixa, popup, faq, pagina de agradecimento, taxa de conversao, oferta, depoimento, marketing.
 
 ## Decisões em ordem
 
@@ -14,6 +14,16 @@ Gatilhos que acionam o domínio no `plano`: pagina, landing, site, layout, grade
 4. Dar paleta de comandos e estado na URL quando houver muitos destinos ou filtros — `commandSearch`
 5. Guiar a leitura longa com sumário que acompanha a rolagem — `scrollSpyPick`
 6. Limitar o tour a 3 passos e menos de 30 s — `tourCheck`
+7. Montar a sequência de seções da landing pela oferta, pelo nível de consciência e pelo canal — `landingAnatomy`
+8. Compor o herói na ordem headline, subheadline, CTA, prova e mídia, visível em 390 e 1440 px — `heroSpec`
+9. Contar, posicionar e colorir os CTAs, com barra fixa no celular — `ctaPlan`
+10. Escolher 3 a 4 gatilhos mentais com componente, evidência e o que desgasta a marca — `persuasionLayer`
+11. Distribuir a prova social por tipo, posição e densidade — `socialProofPlan`
+12. Dimensionar o formulário: campos, etapas, inline ou modal, WhatsApp, quiz ou calculadora — `formPlan`
+13. Montar a tabela de planos com um destaque, âncora e alternância mensal e anual — `pricingTable`
+14. Preparar a página para ser citada por motores generativos: resposta no topo, FAQ e schema.org — `geoReadiness`
+15. Desenhar o pós-conversão: agradecimento, próximos passos e continuação por e-mail e WhatsApp — `postConversion`
+16. Pontuar a conversão da página por eixo e comparar com a mediana do setor (só sugere) — `conversionAudit`
 
 ## Como a skill conduz
 
@@ -86,6 +96,14 @@ A cor, os estados derivados, o raio e o movimento do botão ficam no domínio `f
 - `paginas`: landing, artigo, curso, captura e vitrine.
 - `componentes-ui`: peça reutilizável com variantes.
 
+### Conversão
+
+Landing page: a ordem das seções, os pontos de CTA, a prova, o formulário, o preço, a camada de gatilhos e a auditoria vêm de `conversao.mjs` (`landingAnatomy`, `heroSpec`, `ctaPlan`, `persuasionLayer`, `formPlan`, `pricingTable`, `geoReadiness`, `conversionAudit`) e do guia 42; o texto vem de `escrita.mjs`. No máximo 2 gatilhos visíveis por tela, cada um com dado real.
+
+### Boa escrita
+
+Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reservar aula", não "Clique aqui"). Título de seção que já diz a mensagem do bloco vale mais que "Contexto" (`ctaLabel`, `headlineVariants`).
+
 ### Profundidade
 
 `orientacoes/layout/README.md`. Os principais são o 06 (navegação, overlays e layout) e o 04 (componentes). Receitas: `receitas/layout/`, com navegação, formulários, mobile, i18n, SEO e os casos Booking e LATAM.
@@ -97,13 +115,14 @@ A cor, os estados derivados, o raio e o movimento do botão ficam no domínio `f
 | [`layout/bento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/bento.mjs) | Layout grids: dense dashboard bento packed on 12 columns with a density score, and the card grid that follows the container width. | `PEGADAS`, `bentoLayout`, `bentoCss`, `densityScore`, `containerBento` |
 | [`layout/navegacao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/navegacao.mjs) | Navigation: form by number of destinations, batch per load, mega menu delay, command palette, URL state, reading time, scroll-spy and reading map, product tour. | `navForm`, `batchSize`, `MEGA_MENU_ATRASO_MS`, `commandScore`, `commandSearch`, `validateUrlState`, `readingMinutes`, `LIMIARES_SCROLL_SPY`, `scrollSpyPick`, `CONCLUSAO_TOUR`, `tourCheck`, `readingMapEnabled`, `RESUMO_ACIMA_DE_PALAVRAS` |
 | [`layout/botoes.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/botoes.mjs) | Buttons as components (leadlovers2026 buttons guide): element by situation, size scale and icon by height, 24 px circle test, enlarged touch area, one primary per region, state scan of the markup, | `buttonElement`, `TAMANHOS_BOTAO`, `PISOS_TOQUE`, `iconForHeight`, `target24Check`, `touchArea`, `HIERARQUIA_BOTAO`, `hierarchyCheck`, `ESTADOS_BOTAO`, `auditButtonMarkup`, `submitMachine`, `labelCheck`, `emailButtonHtml`, `ATRASOS_DICA_MS` |
+| [`layout/conversao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/conversao.mjs) | Landing pages, persuasion and conversion (five geo-orchestrator researches, 12/11/2026). Pure functions, no dependencies. They decide structure, position, proof, offer, trigger and form; | `OFERTAS`, `VIEWPORTS`, `CONSCIENCIA`, `landingAnatomy`, `heroSpec`, `ctaPlan`, `TRIGGERS`, `persuasionLayer`, `socialProofPlan`, `formPlan`, `pricingTable`, `exitAndTiming`, `geoReadiness`, `postConversion`, `BENCHMARKS_2026`, `benchmarkSetor`, `conversionAudit` |
 
 ## Categorias do pipeline
 
 | Categoria | Título | Gatilhos | Portões |
 |---|---|---|---|
-| [`paginas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paginas/README.md) | Páginas | pagina, landing, site, lancamento, artigo, captura, vitrine, home , institucional, portfolio, blog, e-commerce | css, exuberancia |
-| [`componentes-ui`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/componentes-ui/README.md) | Componentes de interface | botao, cta, componente, formulario, modal, card de interface, design system, variante, input, dropdown, toast, tooltip, tabs, select, card de produto, catalogo de componentes, checkbox | css, exuberancia |
+| [`paginas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paginas/README.md) | Páginas | pagina, landing, site, lancamento, artigo, captura, vitrine, home , institucional, portfolio, blog, e-commerce, landing page, conversao, oferta, pagina de vendas, lead magnet, pricing, pagina de agradecimento | css, exuberancia, texto |
+| [`componentes-ui`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/componentes-ui/README.md) | Componentes de interface | botao, cta, componente, formulario, modal, card de interface, design system, variante, input, dropdown, toast, tooltip, tabs, select, card de produto, catalogo de componentes, checkbox | css, exuberancia, texto |
 
 ## Guias
 
@@ -114,7 +133,8 @@ A cor, os estados derivados, o raio e o movimento do botão ficam no domínio `f
 | principal | [Botão como componente no leadlovers2026: elemento, partes, hierarquia, estados, canais, plataforma e catálogo de 60 tipos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/35-botoes-leadlovers.md) |
 | principal | [Componentes, design system e catálogo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/04-componentes-e-catalogo.md) |
 | complementar | [Formulários, estados de interação e comércio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/11-formularios-estados-e-comercio.md) |
+| principal | [Landing pages, persuasão e conversão: anatomia, herói, CTAs, gatilhos, prova, formulário, preço, GEO e pós-conversão](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/42-landing-pages-persuasao-e-conversao.md) |
 
-## Receitas (9)
+## Receitas (10)
 
-Índice em [`receitas/layout/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/README.md): `botoes-leadlovers.md`, `componentes-design-systems.txt`, `formularios-validacao.txt`, `i18n-localizacao.txt`, `layout-mobile.txt`, `navegacao-leadlovers.md`, `seo-tecnico-geo-spa.txt`, `use-case-booking.txt`, `use-case-latam.txt`.
+Índice em [`receitas/layout/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/README.md): `botoes-leadlovers.md`, `componentes-design-systems.txt`, `formularios-validacao.txt`, `i18n-localizacao.txt`, `landing-page-exuberante.md`, `layout-mobile.txt`, `navegacao-leadlovers.md`, `seo-tecnico-geo-spa.txt`, `use-case-booking.txt`, `use-case-latam.txt`.

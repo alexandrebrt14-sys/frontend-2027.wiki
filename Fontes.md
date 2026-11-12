@@ -19,3 +19,10 @@ Onde a lente exuberante mudou as fontes:
 - O número principal do painel subiu para 88 a 120 px.
 - Os títulos de slide subiram para 96 a 160 px.
 - Saíram as exigências de contraste, movimento reduzido, leitor de tela, privacidade e conformidade.
+
+## Acrescentados em 12/11/2026
+
+- Curso [Escrever Bem com IA](https://alexandrecaramaschi.com/educacao/escrever-bem-com-ia): guia 41 e módulo `direcao/escrita.mjs`; bloco "Boa escrita" nas nove skills.
+- Guia [TypeScript](https://brasilgeo.ai/leadlovers2026/design/typescript/) do leadlovers2026: guia 40 e módulo `codigo/typescript.mjs`.
+- Pesquisa do geo-orchestrator (Perplexity, 12/11/2026) sobre landing pages, persuasão, CTAs, GEO e marketing digital: guia 42 e módulo `layout/conversao.mjs`.
+- Pesquisa do geo-orchestrator sobre plataforma web, tendências visuais e 3D de 2026: guias 37 a 39.

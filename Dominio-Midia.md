@@ -64,6 +64,10 @@ Vídeo programático: o Remotion usa `remotionScale`, `durationInFrames` e `stag
 - `apresentacoes`: deck.
 - `ilustracao-imagem`: imagem isolada.
 
+### Boa escrita
+
+Legenda e roteiro abrem com o resultado nos 3 primeiros segundos (3 a 12 palavras por quadro), com um número em destaque. Post e e-mail: conclusão na frente, prova com base, fecho com ação e volta ao gancho.
+
 ### Profundidade
 
 `orientacoes/midia/README.md`. Os principais são o 20 e o 21 (vídeo) e o 27 (carrossel e cards). Receitas: `receitas/midia/`, com os códigos de vídeo, de peças e de imagens.
@@ -82,8 +86,8 @@ Vídeo programático: o Remotion usa `remotionScale`, `durationInFrames` e `stag
 | Categoria | Título | Gatilhos | Portões |
 |---|---|---|---|
 | [`video`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/video/README.md) | Vídeo | video, reels, shorts, tiktok, storyboard, legenda, cortes, reel, roteiro, webinar, trilha, render, edicao de video | nenhum |
-| [`pecas-sociais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/pecas-sociais/README.md) | Peças sociais | carrossel, card, capa, miniatura, post, thumb, post , posts, story, stories, feed , instagram, linkedin, thumbnail | css, exuberancia |
-| [`apresentacoes`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/apresentacoes/README.md) | Apresentações e slides | apresentacao, deck, palestra, slide, pitch, convencao | css |
+| [`pecas-sociais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/pecas-sociais/README.md) | Peças sociais | carrossel, card, capa, miniatura, post, thumb, post , posts, story, stories, feed , instagram, linkedin, thumbnail | css, exuberancia, texto |
+| [`apresentacoes`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/apresentacoes/README.md) | Apresentações e slides | apresentacao, deck, palestra, slide, pitch, convencao | css, texto |
 | [`ilustracao-imagem`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/ilustracao-imagem/README.md) | Ilustrações e imagens geradas | imagem, foto, fotografia, arte gerada, ilustra, mascote, personagem, aquarela, gerada, prompt de imagem | nenhum |
 
 ## Guias

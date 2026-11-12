@@ -4,7 +4,7 @@
 
 Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo.
+Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto.
 
 ## Decisões em ordem
 
@@ -14,6 +14,11 @@ Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidad
 4. Iterar mudando uma variável por rodada, com hipótese e lista do que fica preservado — `iterationRound`
 5. Comparar versões pela rubrica de cinco critérios definida antes da preferência — `compareVersions`
 6. Escolher 2 a 3 tendências visuais de 2026 para o briefing, pela ousadia pedida — `trendMenu`
+7. Montar o pedido ao redator com leitor, promessa, conclusão na frente, provas e esqueleto do gênero — `writingBrief`
+8. Gerar de 5 a 8 variantes de headline por fórmula e escolher pela promessa com prova — `headlineVariants`
+9. Escrever botão com verbo e objeto em 2 a 4 palavras — `ctaLabel`
+10. Escrever vazio, erro, carregando e sucesso como "o que aconteceu + o que fazer", sem culpa — `microcopySet`
+11. Auditar o texto da tela: frase longa, enchimento, antítese, número sem comparação e vícios de máquina (só sugere) — `auditCopy` — `node src/cli.mjs auditar-texto <arquivo>`
 
 ## Como a skill conduz
 
@@ -62,6 +67,14 @@ A medição fica no domínio `qualidade`: `auditExuberance`.
 
 As oito seções vêm nesta ordem: Visão geral, Cores, Tipografia, Layout, Elevação e profundidade, Formas, Componentes, Faça e não faça. O agente lê o DESIGN.md antes de desenhar, e `designTokensToTheme` (domínio `fundamentos`) o converte em `@theme`.
 
+### Conversão
+
+Toda peça de conversão escolhe o nível de consciência do leitor (cinco, de Schwartz) antes do texto e o gatilho por tela com dado real; a receita `receitas/layout/landing-page-exuberante.md` traz o prompt completo.
+
+### Boa escrita
+
+O briefing nomeia a promessa, a conclusão que abre o texto e a lista de provas; peça o texto ao redator com `writingBrief` ou `promptForWriter`, nunca com "bonito e moderno". Adjetivo vazio (incrível, poderoso, robusto) é o equivalente textual do visual genérico: troque pelo fato. Guia 41.
+
 ### Profundidade
 
 `orientacoes/direcao/README.md` (o principal é o 01). Receitas: `receitas/direcao/`, com os casos de Stripe e Apple e os prompts de frontend e de contêiner.
@@ -74,6 +87,7 @@ As oito seções vêm nesta ordem: Visão geral, Cores, Tipografia, Layout, Elev
 | [`direcao/iteracao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/iteracao.mjs) | Directed iteration: one-variable rounds, continuity note, type and color roles, flow steps, comparable rubric between versions and review widths. | `iterationRound`, `NOTA_CONTINUIDADE`, `ROTULOS_ITEM`, `FUNCOES_TIPO_COR`, `AMOSTRA_TIPOGRAFIA`, `ETAPAS_FLUXO`, `RUBRICA_INTERFACE`, `compareVersions`, `reviewWidths` |
 | [`direcao/arte.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/arte.mjs) | Art direction: direction sheet and its test situations, photo brief, image edit steps and the collection matrix with its coherence check. | `DECISOES_DIRECAO`, `SITUACOES_TESTE`, `ELEMENTOS_FOTO`, `PASSOS_EDICAO`, `COLECAO`, `collectionCheck` |
 | [`direcao/tendencias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/tendencias.mjs) | Visual trends 2026: twelve directions with real examples and technique, and a menu that suggests two or three compatible ones for a briefing, by domain and boldness. | `TENDENCIAS_2026`, `trendMenu` |
+| [`direcao/escrita.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/escrita.mjs) | Screen writing: briefs, audits and variants distilled from the course "Escrever Bem com IA". Pure functions, no dependencies. Everything only suggests; nothing cuts or blocks. | `LIMITE_FRASE`, `PRINCIPIOS_ESCRITA`, `GENEROS`, `ENCHIMENTO`, `LOCUCOES`, `VICIOS_DE_MAQUINA`, `auditCopy`, `RUBRICA_ESCRITA`, `PEDIR_AO_LLM`, `writingBrief`, `promptForWriter`, `FORMULAS_HEADLINE`, `headlineVariants`, `REGRA_BOTAO`, `ctaLabel`, `microcopySet`, `PASSADAS`, `revisionPasses` |
 
 ## Guias
 
@@ -84,7 +98,8 @@ As oito seções vêm nesta ordem: Visão geral, Cores, Tipografia, Layout, Elev
 | complementar | [Composição, tipografia, cor e interface pela tarefa do visitante](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/23-astra-composicao-tipografia-e-interface.md) |
 | complementar | [Ambiente, skills, direção de arte e escolha de modelo para frontend](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/13-ambiente-skills-e-direcao-de-arte.md) |
 | complementar | [Tendências visuais 2026: doze direções para o briefing](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/39-tendencias-visuais-2026.md) |
+| complementar | [Escrever bem na tela: texto de herói, botão, KPI, legenda, vazio, erro e prompt ao redator](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/41-escrever-bem-na-tela.md) |
 
-## Receitas (6)
+## Receitas (7)
 
-Índice em [`receitas/direcao/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/README.md): `benchmark-sites-alto-padrao.txt`, `plugins-design-visual-claude.txt`, `prompt-conteiner-cena.txt`, `prompt-de-frontend.txt`, `use-case-apple.txt`, `use-case-stripe.txt`.
+Índice em [`receitas/direcao/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/README.md): `benchmark-sites-alto-padrao.txt`, `escrita-de-tela.md`, `plugins-design-visual-claude.txt`, `prompt-conteiner-cena.txt`, `prompt-de-frontend.txt`, `use-case-apple.txt`, `use-case-stripe.txt`.

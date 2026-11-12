@@ -11,7 +11,16 @@ O repositório foi preparado para que um agente o leia com objetividade e faça 
 | 5. Guia | `orientacoes/<dominio>/<nn>-*.md` | O principal primeiro; os complementares só se preciso |
 | 6. Receita | `receitas/<dominio>/` | Para copiar código pronto |
 
-## Passo a passo
+## Entrada por link
+
+| Passo | Comando | O que sai |
+|---|---|---|
+| 1. Diagnóstico | `node src/cli.mjs diagnosticar <url>` | nota 0 a 100, perfil (painel, aplicativo, portal, landing), stack, onze áreas e gaps com a função que resolve cada um |
+| 2. Plano | `node src/cli.mjs evoluir <url> --repo <código>` | 5 waves fixas e incrementais: fundação visual; estrutura, fluxos e conversão; dados e conteúdo (o perfil decide); movimento e profundidade; código e desempenho. Prompt pronto por wave |
+| 3. Execução | `... --agente claude\|codex --build "<cmd>" --publicar "<cmd>" --executar` | por wave: agente implementa, build (com reparo), publica, diagnóstico de novo, comparação gravada em `saida/evolucao/<host>/` |
+| 4. Rodada final | automática | wave 6 só com o que ficou abaixo de 80 |
+
+## Passo a passo (pedido sem link)
 
 1. **Waves.** Rode `node src/cli.mjs waves "<pedido>"` (`--repo <projeto alvo>` para ler a stack existente, `--json` para máquina). O algoritmo lê:
    - **intenção:** criar, refazer, ajustar ou auditar. Ajuste fica só nas etapas citadas; auditoria mede, corrige por waves focadas e mede de novo;

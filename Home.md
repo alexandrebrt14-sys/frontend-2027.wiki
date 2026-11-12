@@ -4,17 +4,25 @@
 
 O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas e peças que impressionam:
 
-- **Algoritmos:** 35 módulos e 283 funções puras.
+- **Algoritmos:** 38 módulos e 334 funções puras.
 - **Skills:** 9.
-- **Guias:** 39.
-- **Receitas:** 56.
+- **Guias:** 42.
+- **Receitas:** 58.
 - **Stack:** completa e moderna.
 
 Tudo se organiza numa taxonomia de nove domínios, sem ambiguidade nem duplicação.
 
 > Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
 
-## Para um agente começar
+## Entrada normal: um link
+
+```bash
+node src/cli.mjs evoluir https://seusite.com --repo ../codigo
+```
+
+O Chromium abre o site, segue a navegação, mede onze áreas (cor, tipografia, consistência, layout, fluxos, conversão e comunicação, dados, movimento, profundidade, CSS moderno, desempenho) e devolve nota, perfil, stack e gaps. Daí sai o plano fixo de 5 waves incrementais com prompt pronto para Codex ou Claude Code; com `--executar`, cada wave implementa, builda, publica e mede de novo, e a wave 6 fecha os gaps que sobraram. Detalhes em [Protocolo do agente](Protocolo-do-Agente).
+
+## Para um agente começar sem link
 
 ```bash
 node src/cli.mjs waves "Landing do curso com herói 3D"

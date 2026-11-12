@@ -116,6 +116,27 @@ O briefing tem sete partes: objetivo, público, tokens, layout, estados, ousadia
 | `immersionRoute(pedido)` | model-viewer, WebXR com R3F ou elemento `model` do visionOS |
 | `canvasTier(tier)` | Base: `dpr` até 1,5 e renderização sob demanda. Vitrine: `dpr` até 2, sombras e bloom |
 
+## `formatos-visuais.mjs`: os 18 formatos da galeria
+
+| Função | O que faz |
+|---|---|
+| `FORMATOS` e `chooseVisualFormat(intencao)` | Os 18 formatos do curso Claude Sheets, Whiteboards e Data, escolhidos pela intenção do pedido. Quando nada é reconhecido, o padrão é o infográfico |
+| `buildVisualPrompt(id, campos)` | Prompt em seis blocos (contexto, dados, estilo visual, regras, formato de saída e critério de pronto), com a paleta e a escala da galeria e a versão exuberante |
+| `PALETA_GALERIA` e `ESCALA_GALERIA` | Cores do blueprint e de status. Escala tipográfica do quadro (título de 28 a 36 px) e da versão final (título de 42 a 56 px, números de 54 a 64 px) |
+
+## `planilha-quadro.mjs`: planilhas e quadros
+
+| Função | O que faz |
+|---|---|
+| `ABAS` | Abas por tipo de planilha |
+| `statusPalette` e `boardStates` | Quatro estados de cor no limite do gamut |
+| `conditionalScale` e `dataBar` | Escala condicional de três pontos em OKLCH e barra de dado na célula |
+| `QUADROS`, `boardLayout` e `CAMPOS_CARTAO` | Raias, grades e colunas posicionadas num quadro de 4.000 por 2.500 px, com cor por grupo |
+| `matrix2x2` e `weightedMatrix` | Quadrantes por impacto e esforço, e total por nota vezes peso |
+| `validateTimeline` | De 5 a 9 etapas, cada uma com dono e data |
+
+Detalhes em [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros).
+
 ## Base herdada
 
 `cor.mjs`, `paleta.mjs`, `tipografia.mjs`, `movimento.mjs`, `auditoria-css.mjs` e `auditoria-svg.mjs` cuidam do básico:

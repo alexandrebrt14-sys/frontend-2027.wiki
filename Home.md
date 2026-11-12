@@ -4,10 +4,10 @@
 
 O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas e peças que impressionam:
 
-- **Algoritmos:** 29 módulos e 235 funções puras.
+- **Algoritmos:** 30 módulos e 261 funções puras.
 - **Skills:** 9.
-- **Guias:** 34.
-- **Receitas:** 54.
+- **Guias:** 36.
+- **Receitas:** 56.
 - **Stack:** completa e moderna.
 
 Tudo se organiza numa taxonomia de nove domínios, sem ambiguidade nem duplicação.

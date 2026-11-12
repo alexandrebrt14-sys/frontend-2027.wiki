@@ -23,7 +23,7 @@ Depois de qualquer mudança:
 
 ```bash
 npm run indices    # regenera TAXONOMIA.md e os índices das pastas
-npm test           # 77 testes, incluindo a consistência da taxonomia
+npm test           # 83 testes, incluindo a consistência da taxonomia
 ```
 
 O teste de taxonomia falha se houver:

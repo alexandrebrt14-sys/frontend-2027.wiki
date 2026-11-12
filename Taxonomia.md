@@ -10,7 +10,7 @@ Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`l
 |---|---|---|---|---|
 | [Direção](Dominio-Direcao) | O que esta peça precisa provocar, para quem, e qual ousadia a torna própria da marca? | `direcao-de-arte` | - | 3 |
 | [Fundamentos visuais](Dominio-Fundamentos) | Que cor, tipografia, tokens, movimento e ícones dão potência à peça? | `sistema-visual` | `tokens-tema`, `movimento`, `icones` | 7 |
-| [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta da tela larga ao celular? | `layout-e-navegacao` | `paginas`, `componentes-ui` | 2 |
+| [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta da tela larga ao celular? | `layout-e-navegacao` | `paginas`, `componentes-ui` | 3 |
 | [Dados e painéis](Dominio-Dados) | Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela? | `dados-e-paineis` | `graficos`, `paineis-densos` | 3 |
 | [Diagramas e formatos visuais](Dominio-Diagramas) | É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós? | `diagramas-e-formatos` | `diagramas`, `formatos-visuais`, `grafos-rede` | 5 |
 | [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou simulação mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` | `cenas-imersivas` | 1 |

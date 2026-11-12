@@ -15,6 +15,7 @@ Gatilhos que acionam o domínio no `plano`: cor, paleta, gradiente, tipografia, 
 5. Escalonar entradas pelo perfil (interface ou painel) — `stagger`
 6. Ligar revelação, profundidade e scrub à rolagem — `parallaxCss`
 7. Escolher entrega e traço dos ícones — `iconDelivery`
+8. Derivar da marca os estados, o rótulo legível, o raio e o movimento dos botões — `buttonStateTokens`
 
 ## Como a skill conduz
 
@@ -55,6 +56,14 @@ Domínio `fundamentos`. Módulos em `src/algoritmos/fundamentos/`: `cor`, `palet
    - rótulo por `iconLabel`;
    - família de arquivos de marca (`ARQUIVOS_ICONE_MARCA`) e maskable em 40% (`maskableSafe`);
    - emoji por canal (`emojiCheck`).
+8. **Botão visual** (guia 36):
+   - **Estados da marca** (`buttonStateTokens`): hover com 86% da marca misturada a preto no tema claro (a branco no escuro), pressionado em 74% (72% no escuro) e desabilitado em 40% da marca sobre a página. Use `color-mix`, nunca hex fixo.
+   - **Rótulo legível** (`readableLabel`): branco ou quase-preto `#16202c`, como faz o `contrast-color()`, com reserva em `@supports`.
+   - **Marca ajustada** (`brandForLabel`): quando a marca não destaca o rótulo, escureça em passos de 0,02.
+   - **Forma** (`buttonRadius`): o raio segue o tom (2 px sério, 8 a 12 px neutro, 999 px amigável), com squircle de 28 px sob `@supports`. As alturas do Material 3 Expressive estão em `ESCALA_EXPRESSIVE`, e o L e o XL ficam só para a ação principal.
+   - **Tokens** (`buttonTokensCss`): oito tokens de componente em `@layer tokens`.
+   - **Movimento** (`MOVIMENTO_BOTAO`, `buttonMotionCheck`): pressão de 80 a 120 ms com `scale(.97)`, hover de 150 ms, menu de 160 a 200 ms e sucesso de 300 ms, com teto de 500 ms.
+   - **Tendências 2026** (versão exuberante): vidro com fundo opaco de reserva, gradiente vivo com `@property` e brilho de IA em até 2 passadas de 1,6 s.
 
 ### Executar
 
@@ -69,10 +78,10 @@ Use as categorias `tokens-tema`, `movimento` e `icones`: `node src/cli.mjs gerar
 | Módulo | O que faz | Funções |
 |---|---|---|
 | [`fundamentos/cor.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/cor.mjs) | Color math: hex parsing, luminance and contrast ratio, OKLCH <-> sRGB, gamut edge, OKLab distance. OKLCH (L 0..1, C >= 0, h in degrees) to linear sRGB, Björn Ottosson matrices. | `hexToRgb`, `rgbToHex`, `relativeLuminance`, `contrastRatio`, `inSrgbGamut`, `oklchToHex`, `maxChroma`, `oklchCss`, `hexToOklab`, `deltaEOK` |
-| [`fundamentos/paleta.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/paleta.mjs) | Palettes: tonal and vivid scales, harmonies, gradients and glow, categorical series, status and series hues, neighbor distance check and the gallery palette. Every color comes out as OKLCH CSS and hex. | `tonalScale`, `categoricalSeries`, `paletteToCss`, `vividColor`, `vividScale`, `ESQUEMAS`, `harmony`, `vividPalette`, `linearGradient`, `mulberry32`, `meshGradient`, `glow`, `vividPaletteToCss`, `paletteNeighbors`, `statusPalette`, `seriesHues`, `PALETA_GALERIA` |
+| [`fundamentos/paleta.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/paleta.mjs) | Palettes: tonal and vivid scales, harmonies, gradients and glow, categorical series, status and series hues, neighbor distance check and the gallery palette. Every color comes out as OKLCH CSS and hex. | `tonalScale`, `categoricalSeries`, `paletteToCss`, `vividColor`, `vividScale`, `ESQUEMAS`, `harmony`, `vividPalette`, `linearGradient`, `mulberry32`, `meshGradient`, `glow`, `vividPaletteToCss`, `paletteNeighbors`, `statusPalette`, `seriesHues`, `PALETA_GALERIA`, `mixHex`, `buttonStateTokens`, `readableLabel`, `brandForLabel` |
 | [`fundamentos/tipografia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tipografia.mjs) | Typography: one ratio table, one fluid clamp, the body scale and the dramatic display scale, with line height, tracking and weight that follow the size. | `RAZOES`, `fluidClamp`, `lineHeightFor`, `trackingFor`, `weightFor`, `fluidScale`, `displayScale`, `sizeContrast`, `displayScaleToCss` |
-| [`fundamentos/tokens.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tokens.mjs) | Tokens and CSS architecture: DTCG aliases, DESIGN.md to Tailwind 4 @theme, cascade winner, Baseline adoption policy and the cost of hand-written states. | `resolveDtcg`, `designTokensToTheme`, `cascadeWinner`, `baselinePolicy`, `derivedStatesCost` |
-| [`fundamentos/movimento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/movimento.mjs) | Motion: durations by role, easing curves, springs and cubic-bezier sampled into CSS linear(), choreography and the single stagger used by interface, dashboards and video. | `CURVAS`, `durationMs`, `transition`, `springSamples`, `springEasing`, `MOLAS`, `ORCAMENTO_MS`, `durationFor`, `choreograph`, `cubicBezier`, `bezierToLinear`, `actionPanelMotion`, `PERFIS_ESCALONAMENTO`, `stagger`, `durationCheck` |
+| [`fundamentos/tokens.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tokens.mjs) | Tokens and CSS architecture: DTCG aliases, DESIGN.md to Tailwind 4 @theme, cascade winner, Baseline adoption policy and the cost of hand-written states. | `resolveDtcg`, `designTokensToTheme`, `cascadeWinner`, `baselinePolicy`, `derivedStatesCost`, `RAIO_POR_TOM`, `RAIO_POR_TAMANHO`, `buttonRadius`, `ESCALA_EXPRESSIVE`, `buttonTokensCss` |
+| [`fundamentos/movimento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/movimento.mjs) | Motion: durations by role, easing curves, springs and cubic-bezier sampled into CSS linear(), choreography and the single stagger used by interface, dashboards and video. | `CURVAS`, `durationMs`, `transition`, `springSamples`, `springEasing`, `MOLAS`, `ORCAMENTO_MS`, `durationFor`, `choreograph`, `cubicBezier`, `bezierToLinear`, `actionPanelMotion`, `PERFIS_ESCALONAMENTO`, `stagger`, `durationCheck`, `MOVIMENTO_BOTAO`, `buttonMotionCheck` |
 | [`fundamentos/rolagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/rolagem.mjs) | Scroll: reveal and progress with scroll-driven animations, five-layer parallax, contact-sheet points and the exponential scrub used when motion follows the scroll. | `scrollRevealCss`, `scrollProgressCss`, `CAMADAS_PROFUNDIDADE`, `parallaxCss`, `PONTOS_CAPTURA_ROLAGEM`, `scrubStep`, `scrubSettleSeconds`, `ATRASOS_SCRUB`, `scrubDelay`, `scrubDelayForRole` |
 | [`fundamentos/icones.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/icones.mjs) | Icons: stroke by size, delivery by count, sprite gate and SVGO settings, label matrix, brand icon files, maskable safe zone, emoji per channel and two-tone area. | `strokeForSize`, `iconDelivery`, `spriteGate`, `SVGO_SPRITE`, `symbolsKept`, `iconLabel`, `ARQUIVOS_ICONE_MARCA`, `maskableSafe`, `EMOJI_POR_CANAL`, `emojiCheck`, `twoToneCheck` |
 
@@ -93,7 +102,8 @@ Use as categorias `tokens-tema`, `movimento` e `icones`: `node src/cli.mjs gerar
 | principal | [Movimento, assinatura e rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/07-movimento-assinatura-e-rolagem.md) |
 | principal | [Ícones, ilustração e identidade visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/05-icones-e-ilustracao.md) |
 | complementar | [Ícones do leadlovers2026: coleções, grade, sprite, favicon, emoji e estados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) |
+| complementar | [Botões do leadlovers2026: cor, tokens, forma, movimento e tendências](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/36-botoes-visual-e-movimento-leadlovers.md) |
 
-## Receitas (5)
+## Receitas (6)
 
-Índice em [`receitas/fundamentos/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/README.md): `animacao-midia-moderna.txt`, `css-moderno-tailwind.txt`, `icones-leadlovers.md`, `ilustracao-icones-identidade.txt`, `tailwind-leadlovers.md`.
+Índice em [`receitas/fundamentos/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/README.md): `animacao-midia-moderna.txt`, `botoes-visual-leadlovers.md`, `css-moderno-tailwind.txt`, `icones-leadlovers.md`, `ilustracao-icones-identidade.txt`, `tailwind-leadlovers.md`.

@@ -10,7 +10,8 @@ Gatilhos que acionam o domínio no `plano`: auditar, revisar, qualidade, desempe
 
 1. Medir potência e cara de IA, mirando 80 ou mais — `auditExuberance` — `node src/cli.mjs exuberancia <arquivo>`
 2. Limpar cor solta e classe dinâmica — `auditCss`
-3. Conferir SVG: viewBox, fill e letra efetiva — `auditSvg`
+3. Varrer CSS e HTML dos botões: hex cru no hover, disabled no envio, animação de layout, vidro sem reserva — `auditButtonCss`
+4. Conferir SVG: viewBox, fill e letra efetiva — `auditSvg`
 
 ## Como a skill conduz
 
@@ -40,7 +41,7 @@ Missão: exuberância e profundidade tecnológica em visual, layout e design. Ac
 3. **Decisões.** Resolva as decisões na ordem do plano, chamando a função indicada (importe de `src/algoritmos/index.mjs`) ou o comando de linha. Cada resultado alimenta a decisão seguinte: a paleta entra nos tokens, a escala no herói, o tamanho na peça.
 4. **Profundidade sob demanda.** Abra um guia de `orientacoes/<dominio>/` só quando a decisão pedir número ou receita que a skill não traz. Abra as receitas de `receitas/<dominio>/` só para copiar código pronto.
 5. **Geração.** Use `node src/cli.mjs gerar <categoria> --brief briefing.md --simular` para ver modelos e custo, e depois sem `--simular`. Ou implemente direto no projeto com a stack de `stacks/exuberante.json`.
-6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Use também `auditar-css` e `auditar-svg` quando houver CSS ou SVG. Aplique as sugestões; nada bloqueia.
+6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Use também `auditar-css` e `auditar-svg` quando houver CSS ou SVG, e `auditButtonCss` e `auditButtonMarkup` quando houver botões. Aplique as sugestões; nada bloqueia.
 7. **Crítica com print.** Capture 390 e 1440 px, compare com o briefing, acrescente uma ousadia e retire um enfeite.
 
 ### Escolha da categoria quando o plano hesitar
@@ -69,7 +70,7 @@ As fronteiras ficam em `TAXONOMIA.md`. As mais comuns:
 | Módulo | O que faz | Funções |
 |---|---|---|
 | [`qualidade/exuberancia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/exuberancia.mjs) | Exuberance audit: power score in seven axes and the AI look in seven dimensions. Advisory, never blocks. | `auditExuberance` |
-| [`qualidade/css.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/css.mjs) | CSS and code hygiene (advisory): loose colors outside the theme, dynamic Tailwind classes and emoji in visible text. | `looseColors`, `dynamicClasses`, `auditCss` |
+| [`qualidade/css.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/css.mjs) | CSS and code hygiene (advisory): loose colors outside the theme, dynamic Tailwind classes and emoji in visible text. | `looseColors`, `dynamicClasses`, `auditCss`, `auditButtonCss` |
 | [`qualidade/svg.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/svg.mjs) | SVG gate (advisory): viewBox, explicit fill on every <text> and effective font size at the screen width. | `auditSvg` |
 
 ## Guias

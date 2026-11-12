@@ -5,7 +5,7 @@ Requer Node 22 ou superior. Não há dependências para instalar.
 ```bash
 gh repo clone alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test                       # 77 testes, sem rede
+npm test                       # 83 testes, sem rede
 npm run skills                 # copia as 9 skills para ~/.claude/skills e remove as aposentadas
 npm run plano -- "Painel de mídia paga com 12 KPIs"
 ```

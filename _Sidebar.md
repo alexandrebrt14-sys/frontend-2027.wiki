@@ -1,30 +1,36 @@
 **frontend-2027**
 
+**Começar aqui**
 - [Início](Home)
 - [Missão](Missao)
 - [Começar](Comecar)
 - [Protocolo do agente](Protocolo-do-Agente)
-- [Taxonomia](Taxonomia)
+
+**Fluxos de trabalho**
+- [Evoluir por link](Fluxo-Evoluir-por-Link)
+- [Waves por pedido](Fluxo-Waves-por-Pedido)
+- [Gerar pelo pipeline](Fluxo-Gerar-pelo-Pipeline)
 
 **Domínios**
-
 1. [Direção](Dominio-Direcao)
 2. [Fundamentos visuais](Dominio-Fundamentos)
 3. [Layout e navegação](Dominio-Layout)
 4. [Dados e painéis](Dominio-Dados)
-5. [Diagramas e formatos](Dominio-Diagramas)
+5. [Diagramas e formatos visuais](Dominio-Diagramas)
 6. [Cenas imersivas](Dominio-Imersivo)
-7. [Mídia](Dominio-Midia)
+7. [Mídia: vídeo, imagem e peças](Dominio-Midia)
 8. [Código e stack](Dominio-Codigo)
 9. [Qualidade](Dominio-Qualidade)
 
-**Executar**
-
-- [Categorias e pipeline](Categorias-e-Pipeline)
+**Referência**
+- [Taxonomia](Taxonomia)
+- [Comandos](Comandos)
+- [Categorias e portões](Categorias-e-Pipeline)
 - [Skills](Skills)
 - [Stack e bibliotecas](Stack-e-Bibliotecas)
+- [Boa escrita](Boa-Escrita)
+- [Orquestrador de LLMs](Orquestrador)
 
 **Manter**
-
 - [Fontes](Fontes)
 - [Contribuir](Contribuir)

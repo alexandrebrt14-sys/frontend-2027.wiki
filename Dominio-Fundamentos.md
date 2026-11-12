@@ -2,9 +2,9 @@
 
 **Que cor, tipografia, tokens, movimento e ícones dão potência à peça?**
 
-Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md).
+Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md). 13 decisões, 8 módulos, 7 guias, 6 receitas.
 
-Gatilhos que acionam o domínio no `plano`: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro.
+Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro.
 
 ## Decisões em ordem
 
@@ -97,24 +97,31 @@ Os tokens de tom valem para o texto: um verbo por rótulo, uma exclamação por 
 
 ## Categorias do pipeline
 
-| Categoria | Título | Gatilhos | Portões |
+| Categoria | Título | Formato | Portões |
 |---|---|---|---|
-| [`tokens-tema`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/tokens-tema/README.md) | Tokens de design e temas | tokens, tema, paleta, tipografia, design.md, tailwind, fonte, escala tipografica, variaveis css, regras visuais, gradiente, contraste, modo escuro | css |
-| [`movimento`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/movimento/README.md) | Movimento e microinterações | animacao, movimento, microinteracao, transicao, mola, motion, shimmer, skeleton, hover, parallax, rolagem, scroll, easing, animac, revelacao, transicoes | css, exuberancia |
-| [`icones`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/icones/README.md) | Ícones, sprites e favicons | icone, sprite, favicon, pictograma, emoji, biblioteca de icones | svg |
+| [`tokens-tema`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/tokens-tema/README.md) | Tokens de design e temas | bloco @theme do Tailwind 4 e tokens DTCG em JSON | css |
+| [`movimento`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/movimento/README.md) | Movimento e microinterações | CSS de transição e animação, ou componente com motion | css, exuberancia |
+| [`icones`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/icones/README.md) | Ícones, sprites e favicons | SVG otimizado por SVGO, sprite com ids prefixados ou pacote de favicon | svg |
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Identidade: tokens, CSS moderno e DESIGN.md](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/03-identidade-tokens-css-moderno.md) |
-| complementar | [Tailwind do leadlovers2026: @theme, tokens, tema, plataforma e sites densos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/32-tailwind-leadlovers.md) |
-| principal | [Movimento, assinatura e rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/07-movimento-assinatura-e-rolagem.md) |
-| principal | [Ícones, ilustração e identidade visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/05-icones-e-ilustracao.md) |
-| complementar | [Ícones do leadlovers2026: coleções, grade, sprite, favicon, emoji e estados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) |
-| complementar | [Botões do leadlovers2026: cor, tokens, forma, movimento e tendências](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/36-botoes-visual-e-movimento-leadlovers.md) |
-| complementar | [Plataforma web 2026: CSS novo, imagem e 3D com reserva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/38-plataforma-web-2026.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Identidade: tokens, CSS moderno e DESIGN.md](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/03-identidade-tokens-css-moderno.md) | curso Frontends com Vibecoding, capítulo 7 (revisão de 26/10/2026), com os códigos práticos de CSS moderno e de React com Tailwind do mesmo curso. |
+| complementar | [Tailwind do leadlovers2026: @theme, tokens, tema, plataforma e sites densos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/32-tailwind-leadlovers.md) | guia Tailwind do leadlovers2026, brasilgeo.ai/leadlovers2026/design/tailwind/ (2026). |
+| principal | [Movimento, assinatura e rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/07-movimento-assinatura-e-rolagem.md) | curso Frontends com Vibecoding, capítulos 12 e 14 (revisão de 26/10/2026). |
+| principal | [Ícones, ilustração e identidade visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/05-icones-e-ilustracao.md) | curso Frontends com Vibecoding, capítulo 9 (revisão de 26/10/2026). |
+| complementar | [Ícones do leadlovers2026: coleções, grade, sprite, favicon, emoji e estados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) | guia Ícones do leadlovers2026, brasilgeo.ai/leadlovers2026/design/icones/ (2026). Orientação complementar a `orientacoes/fundamentos/05-icones-e-ilustracao.md`; código em `receitas/fundamentos/icones-leadlovers.md`. |
+| complementar | [Botões do leadlovers2026: cor, tokens, forma, movimento e tendências](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/36-botoes-visual-e-movimento-leadlovers.md) | guia Botões do leadlovers2026, brasilgeo.ai/leadlovers2026/design/botoes/ (2026). |
+| complementar | [Plataforma web 2026: CSS novo, imagem e 3D com reserva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/38-plataforma-web-2026.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026), com links para os anúncios oficiais. |
 
 ## Receitas (6)
 
-Índice em [`receitas/fundamentos/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/README.md): `animacao-midia-moderna.txt`, `botoes-visual-leadlovers.md`, `css-moderno-tailwind.txt`, `icones-leadlovers.md`, `ilustracao-icones-identidade.txt`, `tailwind-leadlovers.md`.
+Índice em [`receitas/fundamentos/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/README.md):
+
+- [`animacao-midia-moderna.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/animacao-midia-moderna.txt)
+- [`botoes-visual-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/botoes-visual-leadlovers.md)
+- [`css-moderno-tailwind.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/css-moderno-tailwind.txt)
+- [`icones-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/icones-leadlovers.md)
+- [`ilustracao-icones-identidade.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/ilustracao-icones-identidade.txt)
+- [`tailwind-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/tailwind-leadlovers.md)

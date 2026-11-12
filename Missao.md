@@ -1,22 +1,14 @@
 # Missão
 
-O frontend-2027 existe para **dar exuberância e profundidade tecnológica ao visual, ao layout e ao design** de tudo o que os agentes constroem.
+O frontend-2027 existe para **dar exuberância e profundidade tecnológica ao visual, ao layout e ao design** de tudo o que os agentes constroem. O texto integral está em [`MISSAO.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/MISSAO.md).
 
 ## O que é função do repositório
 
 - **Direção de arte forte e reconhecível**, longe da cara genérica de IA.
 - **Layout ambicioso:** bento denso, escala grande, ritmo de seções e um herói que ocupa a tela.
-- **Profundidade técnica:**
-  - CSS moderno: OKLCH, `@property`, container queries, scroll-driven animations e View Transitions.
-  - Renderização rica: WebGL, Three.js, React Flow, Sigma e ECharts.
-  - Movimento: GSAP e Motion.
-  - Processamento em paralelo: Web Workers.
-- **Algoritmos que geram:**
-  - paleta vibrante;
-  - escala display;
-  - molas de movimento e coreografia;
-  - layout de painel;
-  - a escolha da técnica de desenho pelo volume de dados.
+- **Comunicação que converte:** anatomia de landing, CTAs, prova, gatilhos com evidência e texto de tela com conclusão na frente.
+- **Profundidade técnica:** CSS de 2026 (OKLCH, `@property`, container queries, scroll-driven animations, View Transitions, `text-fit`, `random()`), renderização rica (WebGPU, Three.js, Gaussian Splatting, React Flow, Sigma, ECharts), movimento (GSAP, Motion), TypeScript 6 e 7.
+- **Algoritmos que decidem:** paleta vibrante, escala display, molas, layout de painel, técnica de desenho pelo volume, tsconfig pelo cenário, headline por fórmula.
 
 ## O que não é função do repositório
 
@@ -29,11 +21,12 @@ O frontend-2027 existe para **dar exuberância e profundidade tecnológica ao vi
 1. **Nunca é burocrático e nunca enche o caminho de travas.** Os portões apontam melhoria e não barram entrega.
 2. **Na dúvida entre conter e ousar, ousa.** A versão potente é o padrão.
 3. **Usa a stack completa por padrão.** O que é pesado carrega sob demanda.
-4. **Trata velocidade como parte do impacto.** Uma cena linda que engasga perde a força. Por isso o orçamento de desempenho continua valendo, como qualidade visual.
+4. **Trata velocidade como parte do impacto.** Uma cena linda que engasga perde a força; o orçamento de desempenho vale como qualidade visual.
+5. **Escreve bem.** O texto da tela é parte do design: conclusão na frente, número amarrado, botão com verbo e objeto, sem adjetivo vazio.
 
 ## As duas guardas
 
-- **Missão:** o teste `tests/repositorio.test.mjs` falha se algum prompt, categoria, skill ou o pipeline voltar a exigir acessibilidade, LGPD ou veredito de bloqueio. Ele existe para impedir que as travas voltem.
-- **Taxonomia:** o teste `tests/taxonomia.test.mjs` falha se a organização por domínio se desfizer: módulo fora do mapa, nome exportado duas vezes, categoria sem domínio, skill sobrando ou índice desatualizado. Veja [Taxonomia](Taxonomia).
+- **Missão:** `tests/repositorio.test.mjs` falha se algum prompt, categoria, skill ou o pipeline voltar a exigir acessibilidade, LGPD ou veredito de bloqueio.
+- **Taxonomia:** `tests/taxonomia.test.mjs` falha se a organização por domínio se desfizer: módulo fora do mapa, nome exportado duas vezes, decisão sem função, categoria sem domínio, skill sobrando, índice desatualizado ou roteamento errado. Veja [Taxonomia](Taxonomia).
 
 Quem precisar de acessibilidade, conformidade ou LGPD numa entrega específica trata isso no repositório do produto.

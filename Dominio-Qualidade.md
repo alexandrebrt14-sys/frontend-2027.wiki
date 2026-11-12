@@ -2,9 +2,9 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md).
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 6 decisões, 4 módulos, 1 guias, 3 receitas.
 
-Gatilhos que acionam o domínio no `plano`: auditar, revisar, qualidade, desempenho, lcp, publicar.
+Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar.
 
 ## Decisões em ordem
 
@@ -87,10 +87,14 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Desempenho, publicação e cara de IA](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/12-desempenho-publicacao-e-cara-de-ia.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Desempenho, publicação e cara de IA](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/12-desempenho-publicacao-e-cara-de-ia.md) | curso Frontends com Vibecoding, capítulos 23, 24 e 25 (revisão de 26/10/2026). |
 
 ## Receitas (3)
 
-Índice em [`receitas/qualidade/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/qualidade/README.md): `acessibilidade-contraste-performance.txt`, `do-prototipo-ao-deploy.txt`, `ondas-melhoria-agentes.txt`.
+Índice em [`receitas/qualidade/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/qualidade/README.md):
+
+- [`acessibilidade-contraste-performance.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/qualidade/acessibilidade-contraste-performance.txt)
+- [`do-prototipo-ao-deploy.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/qualidade/do-prototipo-ao-deploy.txt)
+- [`ondas-melhoria-agentes.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/qualidade/ondas-melhoria-agentes.txt)

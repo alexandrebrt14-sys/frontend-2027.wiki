@@ -1,37 +1,24 @@
 # Skills
 
-São 9 skills: o orquestrador e uma por domínio, sem sobreposição. Todas seguem o mesmo formato:
+9 skills: o orquestrador `frontend-exuberante` e uma por domínio. Instalação: `npm run skills` copia para `~/.claude/skills` e remove skills aposentadas. Cada skill carrega sozinha o domínio dela; o agente carrega só a da wave da vez.
 
-- quando entra;
-- sequência de decisões, com a função de cada uma;
-- regras com números;
-- como executar;
-- onde está a profundidade;
-- fronteiras com as categorias vizinhas.
+| Skill | Domínio | Quando entra | Seções |
+|---|---|---|---|
+| [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md) | [Direção](Dominio-Direcao) | briefing, direcao de arte, identidade, marca, referencia, rodada | Sequência · Cara de IA em sete dimensões · DESIGN.md · Conversão · Boa escrita · Profundidade |
+| [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md) | [Fundamentos visuais](Dominio-Fundamentos) | cor, paleta, gradiente, tipografia, fonte, titulo | Sequência · Executar · Boa escrita · Profundidade |
+| [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md) | [Layout e navegação](Dominio-Layout) | pagina, landing, site, layout, grade, grid | Sequência · Regras de página · Botões · Executar · Conversão · Boa escrita · Profundidade |
+| [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md) | [Dados e painéis](Dominio-Dados) | grafico, painel, dashboard, kpi, indicador, metrica | Sequência · Acabamento de painel · Executar · Boa escrita · Profundidade |
+| [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md) | [Diagramas e formatos visuais](Dominio-Diagramas) | diagrama, fluxograma, fluxo, arquitetura, c4, mermaid | Sequência · Executar · Boa escrita · Profundidade |
+| [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md) | [Cenas imersivas](Dominio-Imersivo) | 3d, three, webgl, cena 3d, imersivo, imersiva | Sequência · Regras de peso · Executar · Boa escrita · Profundidade |
+| [`video-e-pecas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/video-e-pecas/SKILL.md) | [Mídia: vídeo, imagem e peças](Dominio-Midia) | video, reels, shorts, tiktok, youtube, legenda | Sequência · Executar · Boa escrita · Profundidade |
+| [`stack-moderna-2027`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/SKILL.md) | [Código e stack](Dominio-Codigo) | stack, react, next, biblioteca, instalar, dependencia | Sequência · Regras · Boa escrita · Profundidade |
+| [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md) | [Qualidade](Dominio-Qualidade) | auditar, revisar, qualidade, desempenho, lcp, publicar | Entrada por link · Protocolo (pedido sem link) · Escolha da categoria quando o plano hesitar · Proibido por padrão · Mapa · Conversão · Boa escrita |
 
-```bash
-npm run skills                                              # instala em ~/.claude/skills
-node scripts/instalar-skills.mjs --destino .claude/skills   # instala só num projeto
-```
+## O que toda skill traz
 
-O instalador remove do destino as seis skills aposentadas, para o agente nunca carregar duas skills do mesmo domínio.
+- **Sequência:** as decisões do domínio na ordem, com a função ou o comando de cada uma.
+- **Regras:** os números que valem (tamanhos, limites, razões).
+- **Boa escrita:** como o texto da tela daquele domínio se escreve (ver [Boa escrita](Boa-Escrita)).
+- **Profundidade:** quais guias e receitas abrir, e só quando a decisão pedir.
 
-| Skill | Domínio | Quando entra |
-|---|---|---|
-| `frontend-exuberante` | orquestrador e qualidade | Todo pedido visual: monta o plano, chama as outras e fecha com a auditoria |
-| `direcao-de-arte` | [Direção](Dominio-Direcao) | Sempre primeiro: briefing, referências, direção, foto, coleção, rodadas, rubrica |
-| `sistema-visual` | [Fundamentos](Dominio-Fundamentos) | Base de todo plano: paleta, escala display, tokens, movimento, rolagem, ícones |
-| `layout-e-navegacao` | [Layout](Dominio-Layout) | Página, componente, menu, abas, sumário, celular |
-| `dados-e-paineis` | [Dados](Dominio-Dados) | Gráfico, painel, KPI, tabela, planilha |
-| `diagramas-e-formatos` | [Diagramas](Dominio-Diagramas) | Diagrama técnico, 18 formatos visuais, quadros, grafos |
-| `cenas-da-maquina` | [Imersivo](Dominio-Imersivo) | 3D, WebGL, simulação, orquestrador, agentes |
-| `video-e-pecas` | [Mídia](Dominio-Midia) | Vídeo, legenda, storyboard, carrossel, card, capa, deck |
-| `stack-moderna-2027` | [Código](Dominio-Codigo) | Stack, instalação, estado, React |
-
-O que mudou:
-
-- `guias-leadlovers`, que atravessava seis domínios, foi dividida entre `sistema-visual`, `layout-e-navegacao`, `dados-e-paineis`, `diagramas-e-formatos` e `stack-moderna-2027`.
-- `iteracao-visual-dirigida` entrou em `direcao-de-arte`.
-- `painel-denso` virou `dados-e-paineis`.
-- `formatos-visuais` virou `diagramas-e-formatos`.
-- `video-exuberante` e `pacote-de-pecas` viraram `video-e-pecas`.
+O orquestrador `frontend-exuberante` traz ainda a entrada por link, a escolha da categoria quando o plano hesita, a lista do que é proibido por padrão (cor de fábrica, Inter sozinha, enfeite sem função) e a conversão.

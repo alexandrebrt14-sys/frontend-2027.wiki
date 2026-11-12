@@ -2,9 +2,9 @@
 
 **Com que stack, onde mora cada estado e como o código fica limpo?**
 
-Domínio `codigo`. Entra no plano quando o pedido o aciona. Skill: [`stack-moderna-2027`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/SKILL.md).
+Domínio `codigo`. Entra no plano quando o pedido o aciona. Skill: [`stack-moderna-2027`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/SKILL.md). 12 decisões, 2 módulos, 3 guias, 11 receitas.
 
-Gatilhos que acionam o domínio no `plano`: stack, react, next, biblioteca, instalar, dependencia, estado, zustand, tanstack, projeto novo, versao, pwa, tailwind, echarts, three.js, typescript, npm, framework, nextjs, next.js, tsconfig, tsc, strict, enum, satisfies, as const, tipar, tipos, uniao discriminada, maquina de estados, type stripping, migrar para typescript.
+Gatilhos que acionam o domínio: stack, react, next, biblioteca, instalar, dependencia, estado, zustand, tanstack, projeto novo, versao, pwa, tailwind, echarts, three.js, typescript, npm, framework, nextjs, next.js, tsconfig, tsc, strict, enum, satisfies, as const, tipar, tipos, uniao discriminada, maquina de estados, type stripping, migrar para typescript.
 
 ## Decisões em ordem
 
@@ -82,12 +82,24 @@ Ao pedir texto a um LLM, material em cima e pedido embaixo; descreva o alvo em v
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Stack e dependências: escolher a base, projetar a árvore e ler a stack dos outros](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/02-stack-e-dependencias.md) |
-| complementar | [React do Leadlovers: componente, estado, dado, movimento, portal denso e scrub de rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/33-react-leadlovers.md) |
-| complementar | [TypeScript do Leadlovers: tsconfig, tokens e variantes tipados, dados de painel validados e compilador nativo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/40-typescript-leadlovers.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Stack e dependências: escolher a base, projetar a árvore e ler a stack dos outros](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/02-stack-e-dependencias.md) | curso Frontends com Vibecoding, capítulos 5 e 6 (revisão de 26/10/2026). |
+| complementar | [React do Leadlovers: componente, estado, dado, movimento, portal denso e scrub de rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/33-react-leadlovers.md) | guia React do leadlovers2026, brasilgeo.ai/leadlovers2026/design/react/ (2026). |
+| complementar | [TypeScript do Leadlovers: tsconfig, tokens e variantes tipados, dados de painel validados e compilador nativo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/40-typescript-leadlovers.md) | guia TypeScript do leadlovers2026, brasilgeo.ai/leadlovers2026/design/typescript/ (2026). |
 
 ## Receitas (11)
 
-Índice em [`receitas/codigo/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/README.md): `ambiente-claude-code-mcp.txt`, `benchmark-stacks-frontend.txt`, `comparativo-claude-gemini.txt`, `comparativo-claude-openai.txt`, `pwa-mobile-avancado.txt`, `react-leadlovers.md`, `react-tailwind-na-pratica.txt`, `seguranca-autenticacao.txt`, `stacks-complementares-ecossistema.txt`, `stacks-e-frameworks.txt`, `typescript-interface-exuberante.md`.
+Índice em [`receitas/codigo/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/README.md):
+
+- [`ambiente-claude-code-mcp.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/ambiente-claude-code-mcp.txt)
+- [`benchmark-stacks-frontend.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/benchmark-stacks-frontend.txt)
+- [`comparativo-claude-gemini.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/comparativo-claude-gemini.txt)
+- [`comparativo-claude-openai.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/comparativo-claude-openai.txt)
+- [`pwa-mobile-avancado.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/pwa-mobile-avancado.txt)
+- [`react-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/react-leadlovers.md)
+- [`react-tailwind-na-pratica.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/react-tailwind-na-pratica.txt)
+- [`seguranca-autenticacao.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/seguranca-autenticacao.txt)
+- [`stacks-complementares-ecossistema.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/stacks-complementares-ecossistema.txt)
+- [`stacks-e-frameworks.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/stacks-e-frameworks.txt)
+- [`typescript-interface-exuberante.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/codigo/typescript-interface-exuberante.md)

@@ -2,9 +2,9 @@
 
 **É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós?**
 
-Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md).
+Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md). 7 decisões, 5 módulos, 4 guias, 5 receitas.
 
-Gatilhos que acionam o domínio no `plano`: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint.
+Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint.
 
 ## Decisões em ordem
 
@@ -91,21 +91,27 @@ O formato nasce da dificuldade do leitor: parágrafo para causa, lista para iten
 
 ## Categorias do pipeline
 
-| Categoria | Título | Gatilhos | Portões |
+| Categoria | Título | Formato | Portões |
 |---|---|---|---|
-| [`diagramas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/diagramas/README.md) | Diagramas de fluxo, arquitetura e processo | diagrama, arquitetura, c4, sequencia, mermaid, d2, er , estados | svg |
-| [`formatos-visuais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/formatos-visuais/README.md) | Formatos visuais: quadros, infográficos e diagramas de negócio | infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, blueprint, swimlane, raias, fluxograma | svg, exuberancia |
-| [`grafos-rede`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/grafos-rede/README.md) | Grafos, redes e fluxos vivos | grafo, rede, nos, entidades, conhecimento, conexoes, network, cluster, nos , rede de relacionamento, citacoes, layout de forca, centralidade | exuberancia |
+| [`diagramas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/diagramas/README.md) | Diagramas de fluxo, arquitetura e processo | SVG inline compilado a partir de Mermaid, D2 ou Graphviz | svg |
+| [`formatos-visuais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/formatos-visuais/README.md) | Formatos visuais: quadros, infográficos e diagramas de negócio | SVG ou HTML com 2.400 px ou mais de largura, 16:9 quando for slide, em um dos 18 formatos da galeria | svg, exuberancia |
+| [`grafos-rede`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/grafos-rede/README.md) | Grafos, redes e fluxos vivos | Componente React com @xyflow/react, sigma com graphology ou @cosmos.gl/graph, conforme o número de nós | exuberancia |
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Galeria de 18 formatos visuais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/19-galeria-de-18-formatos-visuais.md) |
-| principal | [Diagramas do leadlovers2026: escolha da ferramenta, SVG legível, tema e densidade](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) |
-| complementar | [Mapas, diagramas, grafos e cenas espaciais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/10-mapas-diagramas-e-cenas-espaciais.md) |
-| complementar | [Quadros, whiteboards e mapas visuais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/18-quadros-whiteboards-e-mapas-visuais.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Galeria de 18 formatos visuais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/19-galeria-de-18-formatos-visuais.md) | curso Claude Sheets, Whiteboards e Data, capítulo 12 (11/11/2026). |
+| principal | [Diagramas do leadlovers2026: escolha da ferramenta, SVG legível, tema e densidade](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) | guia Diagramas do leadlovers2026, brasilgeo.ai/leadlovers2026/design/diagramas/ (2026). |
+| complementar | [Mapas, diagramas, grafos e cenas espaciais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/10-mapas-diagramas-e-cenas-espaciais.md) | curso Frontends com Vibecoding, capítulo 19 (revisão de 26/10/2026), mais o guia de bibliotecas (22/09/2026) e os capítulos bônus de cenas 3D e grafos. |
+| complementar | [Quadros, whiteboards e mapas visuais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/18-quadros-whiteboards-e-mapas-visuais.md) | curso Claude Sheets, Whiteboards e Data, capítulos 1, 2, 5, 6 e 9 (11/11/2026). |
 
 ## Receitas (5)
 
-Índice em [`receitas/diagramas/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/README.md): `diagramas-canvas-grafos.txt`, `diagramas-leadlovers.md`, `formatos-prompts-galeria.md`, `formatos.json`, `mapas-geoespacial.txt`.
+Índice em [`receitas/diagramas/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/README.md):
+
+- [`diagramas-canvas-grafos.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/diagramas-canvas-grafos.txt)
+- [`diagramas-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/diagramas-leadlovers.md)
+- [`formatos-prompts-galeria.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/formatos-prompts-galeria.md)
+- [`formatos.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/formatos.json)
+- [`mapas-geoespacial.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/mapas-geoespacial.txt)

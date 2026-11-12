@@ -2,46 +2,34 @@
 
 ## Stack exuberante em 11 camadas
 
-Arquivo: `stacks/exuberante.json`. As versões vêm do curso e foram conferidas no npm em 22/09/2026 e 25/09/2026. Reconfira com `npm view <pacote> version` antes de fixar.
+[`stacks/exuberante.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/stacks/exuberante.json), Node >=22. `node src/cli.mjs stack --camadas base,movimento` devolve os comandos npm.
 
-| Camada | Pacotes principais |
-|---|---|
-| base | next 16.4.1, react 19.3, react-dom 19.3, typescript |
-| estilo-e-identidade | tailwindcss 4.3.3, @tailwindcss/postcss, class-variance-authority, tailwind-merge, fonte variável própria |
-| componentes | shadcn 4.21.0 sobre @base-ui/react 1.8.0, cmdk 1.1.1, @floating-ui/react, sonner, vaul |
-| movimento | motion 13.4.1, gsap 3.15.0, lenis, Rive, Lottie |
-| dados-e-paineis | echarts 6.1.0, @number-flow/react 0.6.2, uplot, @observablehq/plot, d3, TanStack Table, Virtual e Query, zustand, nuqs |
-| grafos-e-fluxos | @xyflow/react 12.11, sigma 3.0.3, graphology 0.26.0, graphology-layout-forceatlas2 0.10.1, @cosmos.gl/graph 3.4.2 |
-| 3d-e-imersao | three 0.184, @react-three/fiber 9.6, @react-three/drei 10.7, @react-three/rapier 2.2, @react-three/xr 6.6, pós-processamento |
-| mapas | maplibre-gl, deck.gl, pmtiles |
-| formularios | react-hook-form, zod, valibot |
-| icones-e-midia | lucide-react 1.47.0, @iconify/react 6.0.2, @phosphor-icons/react, @vidstack/react 1.15.6; sharp 0.35.4 e svgo 4.1.0 em desenvolvimento |
-| qualidade | @playwright/test 1.61, vitest, @biomejs/biome, storybook |
-
-```bash
-node src/cli.mjs stack                                        # tudo
-node src/cli.mjs stack --camadas base,estilo-e-identidade,componentes,movimento
-```
+| Camada | Pacotes | Papel |
+|---|---|---|
+| `base` | next 16.4.1, react 19.3, react-dom 19.3, typescript | Framework de aplicação, React Server Components, View Transitions nativas do React 19.3 |
+| `estilo-e-identidade` | tailwindcss 4.3.3, @tailwindcss/postcss 4.3.3, class-variance-authority, tailwind-merge, @fontsource-variable/inter | Tokens em @theme, OKLCH, container queries, @layer; variantes por cva; fonte variável própria (troque Inter por uma display com personalidade) |
+| `componentes` | shadcn 4.21.0, @base-ui/react 1.8.0, cmdk 1.1.1, @floating-ui/react, sonner, vaul | Registro shadcn sobre Base UI, paleta de comandos, popovers, toasts e gavetas |
+| `movimento` | motion 13.4.1, gsap 3.15.0, lenis, @rive-app/react-canvas, lottie-web | Escada: CSS e nativo, depois Motion (mola, gesto, presença), depois GSAP com ScrollTrigger (cinco ou mais peças amarradas à rolagem) |
+| `dados-e-paineis` | echarts 6.1.0, @number-flow/react 0.6.2, uplot, @observablehq/plot, d3, @tanstack/react-table, @tanstack/react-virtual, @tanstack/react-query, zustand, nuqs | Gráficos pela pergunta, KPI animado, série ao vivo, tabela virtualizada, dado de servidor, estado compartilhado e estado na URL |
+| `grafos-e-fluxos` | @xyflow/react 12.11, sigma 3.0.3, graphology 0.26.0, graphology-layout-forceatlas2 0.10.1, @cosmos.gl/graph 3.4.2 | Orquestrador com harness, grafo de conhecimento em WebGL e modo massivo na GPU |
+| `3d-e-imersao` | three 0.184, @react-three/fiber 9.6, @react-three/drei 10.7, @react-three/rapier 2.2, @react-three/xr 6.6, @react-three/postprocessing | Herói 3D, vitrine, física e realidade virtual, sempre sob demanda |
+| `mapas` | maplibre-gl, deck.gl, pmtiles | Mapa vetorial com PMTiles e camadas de centenas de milhares de pontos |
+| `formularios` | react-hook-form, zod, valibot | Regra do campo escrita uma vez para navegador e servidor |
+| `icones-e-midia` | lucide-react 1.47.0, @iconify/react 6.0.2, @phosphor-icons/react, @vidstack/react 1.15.6, sharp 0.35.4 (dev), svgo 4.1.0 (dev) | Uma família de ícones por projeto, Iconify para o que falta, vídeo com player próprio, esteira AVIF e SVG otimizado |
+| `qualidade` | @playwright/test 1.61 (dev), vitest (dev), @biomejs/biome (dev), storybook (dev) | Captura em 390 e 1440 px, testes de peça e catálogo visual |
 
 ### Regras de carregamento
 
-- **Carregam por `import()` só quando chegam na tela:** three, R3F, GSAP, ECharts, Sigma, cosmos.gl, MapLibre, deck.gl e React Flow. Nenhum entra no First Load.
-- **Uma assinatura de movimento por página,** no herói.
-- **Física e realidade virtual só depois do botão.** A física sozinha tem 1,4 MB de WebAssembly.
-- **ECharts:** `dispose` ao sair da tela e `echarts.connect` entre visões com o mesmo eixo de tempo.
+- Tudo o que é pesado entra por import() ao chegar na tela, nunca no First Load.
+- Uma assinatura de movimento por página, no herói.
+- Física e realidade virtual só depois do botão.
+- ECharts com dispose ao sair da tela; echarts.connect entre visões com o mesmo eixo de tempo.
 
-## Base por tipo de página
-
-| Página | Base |
-|---|---|
-| Conteúdo, campanha, relatório estático | Astro, com ilhas React nas peças vivas |
-| Login, painel, dado fresco, app | Next.js 16 sobre React 19.3 |
-| Relatório offline de duplo clique | HTML único com as bibliotecas embutidas |
-| Público e painel juntos | Astro no público, Next.js no painel, mesmo arquivo de tokens |
+Carregam por `import()` só quando chegam na tela: three, @react-three/fiber, @react-three/drei, @react-three/rapier, @react-three/xr, gsap, echarts, sigma, @cosmos.gl/graph, maplibre-gl, deck.gl, @xyflow/react.
 
 ## Catálogo de 159 bibliotecas
 
-O arquivo `bibliotecas/catalogo.json` traz os 146 recursos do curso mais 13 do guia das dez bibliotecas e do capítulo bônus. Cada recurso vem com id, nome, categoria, URL oficial, pacote npm, versão quando conferida e nível.
+[`bibliotecas/catalogo.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/bibliotecas/catalogo.json): id, nome, categoria, URL oficial, pacote npm, versão quando conferida e nível.
 
 | Nível | Quantidade | Significado |
 |---|---|---|
@@ -49,20 +37,8 @@ O arquivo `bibliotecas/catalogo.json` traz os 146 recursos do curso mais 13 do g
 | quando-a-tela-pedir | 45 | Entra quando a peça pede: painel pesado, mapa, cena, editor, offline |
 | alternativa | 72 | Equivalente de outra família; escolha de projeto |
 
-O guia `bibliotecas/guia-dez-bibliotecas-20260922.md` traz, para cada uma das dez bibliotecas principais, o que ela faz, por que entra, o comando de instalação e um prompt pronto para colar no agente.
+O guia [`bibliotecas/guia-dez-bibliotecas-20260922.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/bibliotecas/guia-dez-bibliotecas-20260922.md) traz, para cada uma das dez bibliotecas principais, o que faz, por que entra, o comando de instalação e um prompt pronto.
 
-## Receitas de código
+## TypeScript 6 e 7
 
-As receitas ficam em `receitas/<dominio>/`, com um índice gerado em cada pasta. Os laboratórios maiores:
-
-| Arquivo | Conteúdo |
-|---|---|
-| `receitas/dados/lab-painel-denso.txt` | Painel grande e denso completo |
-| `receitas/imersivo/lab-orquestrador-fluxo.txt` | Orquestrador com harness em React Flow |
-| `receitas/imersivo/lab-paralelismo-corrida.txt` | Mil tarefas em Web Workers e a corrida de tokens em GSAP |
-| `receitas/imersivo/lab-robo-cena-3d.txt` | Braço robótico com física e VR |
-| `receitas/imersivo/lab-agentes-swimlane.txt` | Agentes em raias trocando mensagens |
-| `receitas/imersivo/lab-gravar-cena-video.txt` | Medidor de quadros e gravação da cena em vídeo |
-| `receitas/imersivo/lab-grafo-conhecimento.txt` | Grafo de conhecimento em Sigma e cosmos.gl |
-
-Os estudos de caso de Stripe e Apple ficam em `receitas/direcao/`, e os de Booking e LATAM, em `receitas/layout/`. A stack é escolhida no domínio [Código e stack](Dominio-Codigo).
+O domínio [Código e stack](Dominio-Codigo) traz `tsconfigFor` (seis cenários, catorze chaves de rigor), `deprecatedOptions` (o que o 7.0 removeu), `runStrategy` (`node arquivo.ts` ou tsx), `tokensToTypes`, `variantPropsType`, `buttonStateMachine`, `agentTypeLoop` e `preDeployChecks`. Guia 40 e receita `typescript-interface-exuberante.md`.

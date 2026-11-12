@@ -2,9 +2,9 @@
 
 **Em que tamanho, ritmo e série a peça de mídia sai, e o que se deriva dela?**
 
-Domínio `midia`. Entra no plano quando o pedido o aciona. Skill: [`video-e-pecas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/video-e-pecas/SKILL.md).
+Domínio `midia`. Entra no plano quando o pedido o aciona. Skill: [`video-e-pecas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/video-e-pecas/SKILL.md). 7 decisões, 4 módulos, 8 guias, 5 receitas.
 
-Gatilhos que acionam o domínio no `plano`: video, reels, shorts, tiktok, youtube, legenda, storyboard, miniatura, thumbnail, carrossel, card, capa, apresentacao, deck, imagem, podcast, cortes, pdf, foto, gerada, ilustra, mascote, personagem, aquarela, thumb, post , posts, story, stories, feed , instagram, linkedin, reel, roteiro, webinar, trilha, episodio, redes sociais, palestra, pitch, slide.
+Gatilhos que acionam o domínio: video, reels, shorts, tiktok, youtube, legenda, storyboard, miniatura, thumbnail, carrossel, card, capa, apresentacao, deck, imagem, podcast, cortes, pdf, foto, gerada, ilustra, mascote, personagem, aquarela, thumb, post , posts, story, stories, feed , instagram, linkedin, reel, roteiro, webinar, trilha, episodio, redes sociais, palestra, pitch, slide.
 
 ## Decisões em ordem
 
@@ -83,26 +83,32 @@ Legenda e roteiro abrem com o resultado nos 3 primeiros segundos (3 a 12 palavra
 
 ## Categorias do pipeline
 
-| Categoria | Título | Gatilhos | Portões |
+| Categoria | Título | Formato | Portões |
 |---|---|---|---|
-| [`video`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/video/README.md) | Vídeo | video, reels, shorts, tiktok, storyboard, legenda, cortes, reel, roteiro, webinar, trilha, render, edicao de video | nenhum |
-| [`pecas-sociais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/pecas-sociais/README.md) | Peças sociais | carrossel, card, capa, miniatura, post, thumb, post , posts, story, stories, feed , instagram, linkedin, thumbnail | css, exuberancia, texto |
-| [`apresentacoes`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/apresentacoes/README.md) | Apresentações e slides | apresentacao, deck, palestra, slide, pitch, convencao | css, texto |
-| [`ilustracao-imagem`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/ilustracao-imagem/README.md) | Ilustrações e imagens geradas | imagem, foto, fotografia, arte gerada, ilustra, mascote, personagem, aquarela, gerada, prompt de imagem | nenhum |
+| [`video`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/video/README.md) | Vídeo | composição em código (Remotion ou HyperFrames) ou prompt de cena em cinco partes, com roteiro e storyboard de cenas | nenhum |
+| [`pecas-sociais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/pecas-sociais/README.md) | Peças sociais | HTML ou SVG por peça (carrossel, card, capa, miniatura), exportável em PNG no tamanho do catálogo TAMANHOS | css, exuberancia, texto |
+| [`apresentacoes`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/apresentacoes/README.md) | Apresentações e slides | deck em HTML com um slide por section, exportável para PDF | css, texto |
+| [`ilustracao-imagem`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/ilustracao-imagem/README.md) | Ilustrações e imagens geradas | prompt de imagem estruturado e SVG vetorial quando a peça for simples | nenhum |
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Direção visual de vídeo: storyboard, miniatura e cena em cinco partes](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/20-direcao-visual-de-video-storyboard-e-cena.md) |
-| principal | [Montagem, legenda, formatos e revisão visual de vídeo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/21-montagem-legenda-formatos-e-revisao-visual.md) |
-| complementar | [Vídeo programático com Remotion e HyperFrames](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/22-video-programatico-remotion-e-hyperframes.md) |
-| principal | [NotebookLM: infográfico, mapa mental, itens de texto, derivados de vídeo, carrossel e cards](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/27-notebooklm-infografico-mapa-mental-carrossel-e-cards.md) |
-| complementar | [NotebookLM: estilos, pedido visual, slides e vídeo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/26-notebooklm-estilos-slides-e-video.md) |
-| complementar | [NotebookLM: peça principal, derivados e distribuição visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/28-notebooklm-peca-principal-derivados-e-distribuicao.md) |
-| complementar | [Mídia e direção visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/08-midia-e-direcao-visual.md) |
-| complementar | [App instalável, apresentações e PDF](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/14-app-instalavel-apresentacoes-e-pdf.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Direção visual de vídeo: storyboard, miniatura e cena em cinco partes](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/20-direcao-visual-de-video-storyboard-e-cena.md) | curso Vídeo com IA: Claude Code, Codex e ElevenLabs, capítulos 01, 03, 06, 10 e 11 (revisão de outubro de 2026), com leitura de termos visuais dos capítulos 05 e 27. |
+| principal | [Montagem, legenda, formatos e revisão visual de vídeo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/21-montagem-legenda-formatos-e-revisao-visual.md) | curso Vídeo com IA: Claude Code, Codex e ElevenLabs, capítulos 12 a 14, 17 e 20 (24/10/2026). |
+| complementar | [Vídeo programático com Remotion e HyperFrames](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/22-video-programatico-remotion-e-hyperframes.md) | curso Vídeo com IA: Claude Code, Codex e ElevenLabs, capítulos 21 a 23 (24/10/2026), com apoio visual dos capítulos 19, 20, 26 e 28. |
+| principal | [NotebookLM: infográfico, mapa mental, itens de texto, derivados de vídeo, carrossel e cards](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/27-notebooklm-infografico-mapa-mental-carrossel-e-cards.md) | curso NotebookLM: criar conteúdo, capítulos 15, 16, 26 e 27 (2026). |
+| complementar | [NotebookLM: estilos, pedido visual, slides e vídeo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/26-notebooklm-estilos-slides-e-video.md) | curso NotebookLM: criar conteúdo, capítulos 10, 11, 13 e 14 (2026). |
+| complementar | [NotebookLM: peça principal, derivados e distribuição visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/28-notebooklm-peca-principal-derivados-e-distribuicao.md) | curso NotebookLM: criar conteúdo, capítulos 8, 9, 22, 23 e 31 (2026). |
+| complementar | [Mídia e direção visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/08-midia-e-direcao-visual.md) | curso Frontends com Vibecoding, capítulos 13 e 20 (revisão de 26/10/2026), com os códigos de imagens-formato-peso, use-case-stripe, use-case-apple e benchmark-sites-alto-padrao. |
+| complementar | [App instalável, apresentações e PDF](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/14-app-instalavel-apresentacoes-e-pdf.md) | curso Frontends com Vibecoding, capítulos 31 e 32 (revisão de 26/10/2026). |
 
 ## Receitas (5)
 
-Índice em [`receitas/midia/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/README.md): `apresentacoes-decks-web.txt`, `encomenda-imagens-e-video-gerados.txt`, `imagens-formato-peso.txt`, `pecas-codigos.md`, `video-codigos.md`.
+Índice em [`receitas/midia/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/README.md):
+
+- [`apresentacoes-decks-web.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/apresentacoes-decks-web.txt)
+- [`encomenda-imagens-e-video-gerados.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/encomenda-imagens-e-video-gerados.txt)
+- [`imagens-formato-peso.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/imagens-formato-peso.txt)
+- [`pecas-codigos.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/pecas-codigos.md)
+- [`video-codigos.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/midia/video-codigos.md)

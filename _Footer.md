@@ -1,1 +1,1 @@
-Exuberância e profundidade tecnológica em visual, layout e design. Base de conhecimento: curso [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), revisão de 26/10/2026.
+[frontend-2027](https://github.com/alexandrebrt14-sys/frontend-2027) · exuberância e profundidade tecnológica em visual, layout e design · 38 módulos, 334 funções, 42 guias, 58 receitas, 132 testes · Wiki gerada do repositório em 12/11/2026

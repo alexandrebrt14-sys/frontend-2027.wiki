@@ -2,9 +2,9 @@
 
 **Como a página se organiza, se navega e se adapta da tela larga ao celular?**
 
-Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md).
+Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md). 16 decisões, 4 módulos, 6 guias, 10 receitas.
 
-Gatilhos que acionam o domínio no `plano`: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual, conversao, landing page, heroi, prova social, gatilho mental, gatilhos, escassez, urgencia, preco, tabela de planos, pricing, quiz, calculadora, whatsapp, barra fixa, popup, faq, pagina de agradecimento, taxa de conversao, oferta, depoimento, marketing.
+Gatilhos que acionam o domínio: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual, conversao, landing page, heroi, prova social, gatilho mental, gatilhos, escassez, urgencia, preco, tabela de planos, pricing, quiz, calculadora, whatsapp, barra fixa, popup, faq, pagina de agradecimento, taxa de conversao, oferta, depoimento, marketing.
 
 ## Decisões em ordem
 
@@ -119,22 +119,33 @@ Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reserva
 
 ## Categorias do pipeline
 
-| Categoria | Título | Gatilhos | Portões |
+| Categoria | Título | Formato | Portões |
 |---|---|---|---|
-| [`paginas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paginas/README.md) | Páginas | pagina, landing, site, lancamento, artigo, captura, vitrine, home , institucional, portfolio, blog, e-commerce, landing page, conversao, oferta, pagina de vendas, lead magnet, pricing, pagina de agradecimento | css, exuberancia, texto |
-| [`componentes-ui`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/componentes-ui/README.md) | Componentes de interface | botao, cta, componente, formulario, modal, card de interface, design system, variante, input, dropdown, toast, tooltip, tabs, select, card de produto, catalogo de componentes, checkbox | css, exuberancia, texto |
+| [`paginas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paginas/README.md) | Páginas | Página Next.js 16 com Tailwind 4, Motion e GSAP, ou HTML único com CSS moderno | css, exuberancia, texto |
+| [`componentes-ui`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/componentes-ui/README.md) | Componentes de interface | componente React 19 com Tailwind 4 e Base UI | css, exuberancia, texto |
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Navegação, overlays e layout por contêiner](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/06-navegacao-overlays-e-layout.md) |
-| complementar | [Navegação do leadlovers2026: menus, abas, paginação, sumário, paleta, tabela longa, tour e movimento](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/29-navegacao-leadlovers.md) |
-| principal | [Botão como componente no leadlovers2026: elemento, partes, hierarquia, estados, canais, plataforma e catálogo de 60 tipos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/35-botoes-leadlovers.md) |
-| principal | [Componentes, design system e catálogo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/04-componentes-e-catalogo.md) |
-| complementar | [Formulários, estados de interação e comércio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/11-formularios-estados-e-comercio.md) |
-| principal | [Landing pages, persuasão e conversão: anatomia, herói, CTAs, gatilhos, prova, formulário, preço, GEO e pós-conversão](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/42-landing-pages-persuasao-e-conversao.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Navegação, overlays e layout por contêiner](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/06-navegacao-overlays-e-layout.md) | curso Frontends com Vibecoding, capítulos 10 e 11 (revisão de 26/10/2026). |
+| complementar | [Navegação do leadlovers2026: menus, abas, paginação, sumário, paleta, tabela longa, tour e movimento](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/29-navegacao-leadlovers.md) | guia Navegação do leadlovers2026, brasilgeo.ai/leadlovers2026/design/navegacao/ (2026). |
+| principal | [Botão como componente no leadlovers2026: elemento, partes, hierarquia, estados, canais, plataforma e catálogo de 60 tipos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/35-botoes-leadlovers.md) | guia Botões do leadlovers2026, brasilgeo.ai/leadlovers2026/design/botoes/ (2026). |
+| principal | [Componentes, design system e catálogo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/04-componentes-e-catalogo.md) | curso Frontends com Vibecoding, capítulo 8 (revisão de 26/10/2026), com o código prático de componentes e design systems do mesmo curso. |
+| complementar | [Formulários, estados de interação e comércio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/11-formularios-estados-e-comercio.md) | curso Frontends com Vibecoding, capítulos 15, 21 e trecho do 16 (revisão de 26/10/2026). |
+| principal | [Landing pages, persuasão e conversão: anatomia, herói, CTAs, gatilhos, prova, formulário, preço, GEO e pós-conversão](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/42-landing-pages-persuasao-e-conversao.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026), cinco levantamentos sobre anatomia e benchmarks, gatilhos mentais, copy e comunicação visual, CTAs, formulários e preços, e tendências de 2026 (GEO, demos, UGC, pós-conversão). |
 
 ## Receitas (10)
 
-Índice em [`receitas/layout/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/README.md): `botoes-leadlovers.md`, `componentes-design-systems.txt`, `formularios-validacao.txt`, `i18n-localizacao.txt`, `landing-page-exuberante.md`, `layout-mobile.txt`, `navegacao-leadlovers.md`, `seo-tecnico-geo-spa.txt`, `use-case-booking.txt`, `use-case-latam.txt`.
+Índice em [`receitas/layout/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/README.md):
+
+- [`botoes-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/botoes-leadlovers.md)
+- [`componentes-design-systems.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/componentes-design-systems.txt)
+- [`formularios-validacao.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/formularios-validacao.txt)
+- [`i18n-localizacao.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/i18n-localizacao.txt)
+- [`landing-page-exuberante.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/landing-page-exuberante.md)
+- [`layout-mobile.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/layout-mobile.txt)
+- [`navegacao-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/navegacao-leadlovers.md)
+- [`seo-tecnico-geo-spa.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/seo-tecnico-geo-spa.txt)
+- [`use-case-booking.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/use-case-booking.txt)
+- [`use-case-latam.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/use-case-latam.txt)

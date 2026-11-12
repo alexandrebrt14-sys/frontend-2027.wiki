@@ -2,9 +2,9 @@
 
 **Que cena 3D ou simulação mostra a máquina trabalhando e roda lisa?**
 
-Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md).
+Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md). 8 decisões, 3 módulos, 4 guias, 7 receitas.
 
-Gatilhos que acionam o domínio no `plano`: 3d, three, webgl, cena 3d, imersivo, imersiva, realidade virtual, vr, fisica, robo, orquestrador, agentes, simulacao, particulas, blender, showroom virtual, tour virtual, modelo 3d, orbit, shader, particula, three.js, threejs, cenario 3d.
+Gatilhos que acionam o domínio: 3d, three, webgl, cena 3d, imersivo, imersiva, realidade virtual, vr, fisica, robo, orquestrador, agentes, simulacao, particulas, blender, showroom virtual, tour virtual, modelo 3d, orbit, shader, particula, three.js, threejs, cenario 3d.
 
 ## Decisões em ordem
 
@@ -70,19 +70,27 @@ Texto em cena é curto: uma ideia por quadro, resultado na frente, número em de
 
 ## Categorias do pipeline
 
-| Categoria | Título | Gatilhos | Portões |
+| Categoria | Título | Formato | Portões |
 |---|---|---|---|
-| [`cenas-imersivas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/cenas-imersivas/README.md) | Cenas imersivas 3D e WebGL | 3d, webgl, imersiv, realidade virtual, robo, fisica, orquestrador, simulacao, blender, three, particula, showroom, vr , orbit, shader, cena 3d, cena imersiv | exuberancia |
+| [`cenas-imersivas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/cenas-imersivas/README.md) | Cenas imersivas 3D e WebGL | Componente React com @react-three/fiber, drei e, quando pedido, rapier e xr; ou cena Three.js pura em módulo ES | exuberancia |
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Cenas da máquina: orquestrador, paralelismo, robô, agentes em raias, medidor de quadros e mídia gerada](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/15-cenas-da-maquina.md) |
-| complementar | [Grafo de conhecimento em movimento: layout de força em worker, WebGL com Sigma e modo massivo na GPU](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/16-grafo-de-conhecimento-em-movimento.md) |
-| complementar | [Astra: movimento, profundidade, 3D, jogo, vídeo, painel e portfólio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/25-astra-movimento-3d-jogo-video-e-painel.md) |
-| complementar | [WebGPU, Gaussian Splatting, HTML-in-Canvas e assets 3D](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/37-webgpu-splats-e-assets-3d.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Cenas da máquina: orquestrador, paralelismo, robô, agentes em raias, medidor de quadros e mídia gerada](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/15-cenas-da-maquina.md) | curso Frontends com Vibecoding, capítulos 33 e 34 (revisão de 26/10/2026). |
+| complementar | [Grafo de conhecimento em movimento: layout de força em worker, WebGL com Sigma e modo massivo na GPU](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/16-grafo-de-conhecimento-em-movimento.md) | curso Frontends com Vibecoding, capítulo 35 (revisão de 26/10/2026). |
+| complementar | [Astra: movimento, profundidade, 3D, jogo, vídeo, painel e portfólio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/25-astra-movimento-3d-jogo-video-e-painel.md) | curso Astra Profundo, capítulos 17 a 24, 29 (esteira de geração, reaproveitamento e aprovação visual), 30 e 31 (visual do portfólio e da página no ar) (2026). |
+| complementar | [WebGPU, Gaussian Splatting, HTML-in-Canvas e assets 3D](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/37-webgpu-splats-e-assets-3d.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026) e documentação oficial do Three.js, Khronos e WebKit. |
 
 ## Receitas (7)
 
-Índice em [`receitas/imersivo/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/README.md): `ficha-de-cena-da-maquina.txt`, `lab-agentes-swimlane.txt`, `lab-grafo-conhecimento.txt`, `lab-gravar-cena-video.txt`, `lab-orquestrador-fluxo.txt`, `lab-paralelismo-corrida.txt`, `lab-robo-cena-3d.txt`.
+Índice em [`receitas/imersivo/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/README.md):
+
+- [`ficha-de-cena-da-maquina.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/ficha-de-cena-da-maquina.txt)
+- [`lab-agentes-swimlane.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-agentes-swimlane.txt)
+- [`lab-grafo-conhecimento.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-grafo-conhecimento.txt)
+- [`lab-gravar-cena-video.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-gravar-cena-video.txt)
+- [`lab-orquestrador-fluxo.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-orquestrador-fluxo.txt)
+- [`lab-paralelismo-corrida.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-paralelismo-corrida.txt)
+- [`lab-robo-cena-3d.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-robo-cena-3d.txt)

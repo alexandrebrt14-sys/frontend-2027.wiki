@@ -2,9 +2,9 @@
 
 **O que esta peça precisa provocar, para quem, e qual ousadia a torna própria da marca?**
 
-Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md).
+Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md). 11 decisões, 5 módulos, 6 guias, 7 receitas.
 
-Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto.
+Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto.
 
 ## Decisões em ordem
 
@@ -91,15 +91,23 @@ O briefing nomeia a promessa, a conclusão que abre o texto e a lista de provas;
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Briefing e direção do agente: do pedido de tela ao critério de aceite](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/01-briefing-e-direcao.md) |
-| complementar | [Direção de arte, fotografia, edição, coleção, entrega editável e documentos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/24-astra-direcao-de-arte-imagem-e-colecao.md) |
-| complementar | [Composição, tipografia, cor e interface pela tarefa do visitante](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/23-astra-composicao-tipografia-e-interface.md) |
-| complementar | [Ambiente, skills, direção de arte e escolha de modelo para frontend](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/13-ambiente-skills-e-direcao-de-arte.md) |
-| complementar | [Tendências visuais 2026: doze direções para o briefing](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/39-tendencias-visuais-2026.md) |
-| complementar | [Escrever bem na tela: texto de herói, botão, KPI, legenda, vazio, erro e prompt ao redator](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/41-escrever-bem-na-tela.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Briefing e direção do agente: do pedido de tela ao critério de aceite](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/01-briefing-e-direcao.md) | curso Frontends com Vibecoding, capítulos 1 a 4 (revisão de 26/10/2026). |
+| complementar | [Direção de arte, fotografia, edição, coleção, entrega editável e documentos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/24-astra-direcao-de-arte-imagem-e-colecao.md) | curso Astra Profundo, capítulos 11 a 16 (2026). |
+| complementar | [Composição, tipografia, cor e interface pela tarefa do visitante](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/23-astra-composicao-tipografia-e-interface.md) | curso Astra Profundo, capítulos 1 e 3 a 10 (2026). |
+| complementar | [Ambiente, skills, direção de arte e escolha de modelo para frontend](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/13-ambiente-skills-e-direcao-de-arte.md) | curso Frontends com Vibecoding, capítulos 26 a 30 (revisão de 26/10/2026). |
+| complementar | [Tendências visuais 2026: doze direções para o briefing](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/39-tendencias-visuais-2026.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026), com links para os anúncios oficiais. |
+| complementar | [Escrever bem na tela: texto de herói, botão, KPI, legenda, vazio, erro e prompt ao redator](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/41-escrever-bem-na-tela.md) | curso Frontends com Vibecoding e curso Escrever Bem com IA (alexandrecaramaschi.com/educacao/escrever-bem-com-ia, 2026). |
 
 ## Receitas (7)
 
-Índice em [`receitas/direcao/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/README.md): `benchmark-sites-alto-padrao.txt`, `escrita-de-tela.md`, `plugins-design-visual-claude.txt`, `prompt-conteiner-cena.txt`, `prompt-de-frontend.txt`, `use-case-apple.txt`, `use-case-stripe.txt`.
+Índice em [`receitas/direcao/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/README.md):
+
+- [`benchmark-sites-alto-padrao.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/benchmark-sites-alto-padrao.txt)
+- [`escrita-de-tela.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/escrita-de-tela.md)
+- [`plugins-design-visual-claude.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/plugins-design-visual-claude.txt)
+- [`prompt-conteiner-cena.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/prompt-conteiner-cena.txt)
+- [`prompt-de-frontend.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/prompt-de-frontend.txt)
+- [`use-case-apple.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/use-case-apple.txt)
+- [`use-case-stripe.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/use-case-stripe.txt)

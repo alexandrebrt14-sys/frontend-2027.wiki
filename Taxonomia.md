@@ -4,23 +4,33 @@ Tudo no repositório se organiza em nove domínios. A mesma pasta de domínio ap
 
 A fonte única da verdade é [`taxonomia.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/taxonomia.json). O mapa completo, gerado dela por `npm run indices`, é [`TAXONOMIA.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/TAXONOMIA.md).
 
-Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`layout`](Dominio-Layout) > [`dados`](Dominio-Dados) > [`diagramas`](Dominio-Diagramas) > [`imersivo`](Dominio-Imersivo) > [`midia`](Dominio-Midia) > [`codigo`](Dominio-Codigo) > [`qualidade`](Dominio-Qualidade).
+Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`layout`](Dominio-Layout) > [`dados`](Dominio-Dados) > [`diagramas`](Dominio-Diagramas) > [`imersivo`](Dominio-Imersivo) > [`midia`](Dominio-Midia) > [`codigo`](Dominio-Codigo) > [`qualidade`](Dominio-Qualidade). `direcao` abre todo plano, `fundamentos` entra como base visual e `qualidade` fecha.
 
-| Domínio | Pergunta | Skill | Categorias | Módulos |
-|---|---|---|---|---|
-| [Direção](Dominio-Direcao) | O que esta peça precisa provocar, para quem, e qual ousadia a torna própria da marca? | `direcao-de-arte` | - | 5 |
-| [Fundamentos visuais](Dominio-Fundamentos) | Que cor, tipografia, tokens, movimento e ícones dão potência à peça? | `sistema-visual` | `tokens-tema`, `movimento`, `icones` | 8 |
-| [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta da tela larga ao celular? | `layout-e-navegacao` | `paginas`, `componentes-ui` | 4 |
-| [Dados e painéis](Dominio-Dados) | Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela? | `dados-e-paineis` | `graficos`, `paineis-densos` | 3 |
-| [Diagramas e formatos visuais](Dominio-Diagramas) | É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós? | `diagramas-e-formatos` | `diagramas`, `formatos-visuais`, `grafos-rede` | 5 |
-| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou simulação mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` | `cenas-imersivas` | 3 |
-| [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série a peça de mídia sai, e o que se deriva dela? | `video-e-pecas` | `video`, `pecas-sociais`, `apresentacoes`, `ilustracao-imagem` | 4 |
-| [Código e stack](Dominio-Codigo) | Com que stack, onde mora cada estado e como o código fica limpo? | `stack-moderna-2027` | - | 2 |
-| [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 4 |
+| Domínio | Pergunta | Skill | Categorias | Decisões | Módulos | Guias |
+|---|---|---|---|---|---|---|
+| [Direção](Dominio-Direcao) | O que esta peça precisa provocar, para quem, e qual ousadia a torna própria da marca? | `direcao-de-arte` | - | 11 | 5 | 6 |
+| [Fundamentos visuais](Dominio-Fundamentos) | Que cor, tipografia, tokens, movimento e ícones dão potência à peça? | `sistema-visual` | `tokens-tema`, `movimento`, `icones` | 13 | 8 | 7 |
+| [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta da tela larga ao celular? | `layout-e-navegacao` | `paginas`, `componentes-ui` | 16 | 4 | 6 |
+| [Dados e painéis](Dominio-Dados) | Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela? | `dados-e-paineis` | `graficos`, `paineis-densos` | 6 | 3 | 3 |
+| [Diagramas e formatos visuais](Dominio-Diagramas) | É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós? | `diagramas-e-formatos` | `diagramas`, `formatos-visuais`, `grafos-rede` | 7 | 5 | 4 |
+| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou simulação mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` | `cenas-imersivas` | 8 | 3 | 4 |
+| [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série a peça de mídia sai, e o que se deriva dela? | `video-e-pecas` | `video`, `pecas-sociais`, `apresentacoes`, `ilustracao-imagem` | 7 | 4 | 8 |
+| [Código e stack](Dominio-Codigo) | Com que stack, onde mora cada estado e como o código fica limpo? | `stack-moderna-2027` | - | 12 | 2 | 3 |
+| [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 6 | 4 | 1 |
+
+## Como a taxonomia aparece na prática
+
+| Camada | Onde | Lido por |
+|---|---|---|
+| Decisões | `taxonomia.json` → `dominios.<id>.decisoes` | `plano`, `waves`, `evoluir` (ordem das decisões em cada wave) |
+| Funções | `src/algoritmos/<dominio>/*.mjs`, reexportadas por `src/algoritmos/index.mjs` | o agente, na hora de decidir |
+| Skills | `skills/<nome>/SKILL.md`, uma por domínio e o orquestrador | o agente, uma por wave |
+| Guias | `orientacoes/<dominio>/<nn>-*.md`, principal ou complementar | só quando a decisão pede |
+| Receitas | `receitas/<dominio>/` | para copiar código |
+| Categorias | `categorias/<nome>/` com `dominio` e `gatilhos` | o pipeline `gerar` |
+| Áreas do diagnóstico | `src/evolucao.mjs` → `AREAS`, cada uma com domínio e wave | `diagnosticar` e `evoluir` |
 
 ## Fronteiras entre categorias vizinhas
-
-Quando duas categorias parecem servir ao mesmo pedido, a regra abaixo decide.
 
 | Entre | Regra |
 |---|---|
@@ -34,29 +44,6 @@ Quando duas categorias parecem servir ao mesmo pedido, a regra abaixo decide.
 | `ilustracao-imagem` e `pecas-sociais` | Imagem gerada ou ilustração isolada é ilustracao-imagem; a peça montada com texto, grade e tamanho de canal é pecas-sociais. |
 | `cenas-imersivas` e `grafos-rede` | Cena 3D, física e simulação são cenas-imersivas; grafo de conhecimento em WebGL é grafos-rede. |
 
-## O que a reorganização desfez
+## A guarda
 
-Antes, os módulos tinham o nome da fonte de onde vieram, e a mesma regra aparecia em vários lugares. Ficou assim:
-
-| Antes | Agora |
-|---|---|
-| `tableStrategy`, `longTable` e `listLadder`, que discordavam (virtualizar acima de 300 ou de 2.000 linhas) | `tableStrategy` único: nativa com corte até 300 linhas, nativa até 2.000, virtualizada até 100 mil, depois servidor ou canvas |
-| `staggerDelays`, `entryChain` e outros escalonamentos | `stagger(n, { perfil })` com os perfis interface e painel; `staggerFrames` só para quadros do Remotion |
-| `rateCell` e `occupancy` | `rate`, que separa ausência, zero e base zero e mantém o rótulo 30/40 |
-| `tipografia.mjs` e `escala-display.mjs` com duas entrelinhas e duas tabelas de razões | `fundamentos/tipografia.mjs`, com uma tabela `RAZOES`, um `fluidClamp` e um `lineHeightFor` |
-| Cinco tabelas de tamanhos, com a miniatura definida duas vezes | `TAMANHOS` único; tamanhos de geração com o sufixo `-geracao` |
-| Dois verificadores de cor solta e dois leitores de letra em SVG | `auditCss` sobre `looseColors`; `auditSvg` sobre `resolveFontPx` |
-| "cena" para vídeo e para 3D; "formato" para peça e para proporção | `PARTES_CENA_VIDEO`, `CAMPOS_FICHA_CENA_3D`, `FORMATOS_VISUAIS`, `PROPORCOES` |
-| Três ordens de briefing | Um briefing em sete partes, com `referenceRoles` para as referências |
-| 15 categorias com `landing-exuberante` repetindo `layout-paginas` | 15 categorias com domínio e gatilhos: `paginas` une as duas, `video-motion` vira `video`, entra `pecas-sociais` |
-| 10 skills, uma delas atravessando seis assuntos | 9 skills, o orquestrador e uma por domínio |
-
-O teste `tests/taxonomia.test.mjs` impede a volta da ambiguidade. Ele falha se houver:
-
-- módulo fora do mapa;
-- nome exportado duas vezes;
-- decisão sem função;
-- categoria sem domínio;
-- skill sobrando;
-- índice desatualizado;
-- roteamento errado num dos nove pedidos típicos.
+O teste `tests/taxonomia.test.mjs` impede a volta da ambiguidade. Ele falha se houver módulo fora do mapa, nome exportado duas vezes, decisão sem função ou comando, categoria sem domínio, skill sobrando, índice desatualizado ou roteamento errado num dos pedidos típicos. `tests/avaliacao-roteador.test.mjs` exige acerto de 0,9 ou mais nos 120 pedidos de avaliação.

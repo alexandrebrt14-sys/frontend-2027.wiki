@@ -2,77 +2,37 @@
 
 **Exuberância e profundidade tecnológica em visual, layout e design.**
 
-O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas e peças que impressionam:
+O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com decisões prontas, algoritmos, guias e receitas para construir telas e peças que impressionam. Tudo se organiza numa [taxonomia de nove domínios](Taxonomia), sem ambiguidade nem duplicação.
 
-- **Algoritmos:** 38 módulos e 334 funções puras.
-- **Skills:** 9.
-- **Guias:** 42.
-- **Receitas:** 58.
-- **Stack:** completa e moderna.
-
-Tudo se organiza numa taxonomia de nove domínios, sem ambiguidade nem duplicação.
+| O que há | Quanto |
+|---|---|
+| Algoritmos | 38 módulos e 334 funções puras, sem dependência |
+| Decisões mapeadas | 86, cada uma com a função que a responde |
+| Skills | 9: o orquestrador e uma por domínio |
+| Guias | 42, de seis cursos, oito guias de design e pesquisas de 2026 |
+| Receitas | 58 arquivos de código e prompts prontos |
+| Categorias do pipeline | 15 |
+| Bibliotecas catalogadas | 159 |
+| Testes | 132, sem rede |
 
 > Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
 
-## Entrada normal: um link
+## Três portas de entrada
 
-```bash
-node src/cli.mjs evoluir https://seusite.com --repo ../codigo
-```
+| Porta | Quando | Comando | Página |
+|---|---|---|---|
+| **Link** | Você tem a URL de uma página ou portal e quer evoluir o que existe | `node src/cli.mjs evoluir <url> --repo <código>` | [Evoluir um site pelo link](Fluxo-Evoluir-por-Link) |
+| **Pedido** | Você vai criar ou ajustar algo e tem o pedido em texto | `node src/cli.mjs waves "<pedido>"` | [Trabalhar por waves](Fluxo-Waves-por-Pedido) |
+| **Peça** | Você quer uma peça gerada pelos LLMs do orquestrador | `node src/cli.mjs gerar <categoria> --brief <arquivo>` | [Gerar uma peça pelo pipeline](Fluxo-Gerar-pelo-Pipeline) |
 
-O Chromium abre o site, segue a navegação, mede onze áreas (cor, tipografia, consistência, layout, fluxos, conversão e comunicação, dados, movimento, profundidade, CSS moderno, desempenho) e devolve nota, perfil, stack e gaps. Daí sai o plano fixo de 5 waves incrementais com prompt pronto para Codex ou Claude Code; com `--executar`, cada wave implementa, builda, publica e mede de novo, e a wave 6 fecha os gaps que sobraram. Detalhes em [Protocolo do agente](Protocolo-do-Agente).
+Em qualquer porta, o agente segue o [Protocolo do agente](Protocolo-do-Agente) e carrega só a skill do domínio da vez.
 
-## Para um agente começar sem link
+## Mapa da Wiki
 
-```bash
-node src/cli.mjs waves "Landing do curso com herói 3D"
-```
+- **Começar aqui:** [Missão](Missao), [Começar](Comecar), [Protocolo do agente](Protocolo-do-Agente).
+- **Fluxos de trabalho:** [Evoluir por link](Fluxo-Evoluir-por-Link), [Waves por pedido](Fluxo-Waves-por-Pedido), [Gerar pelo pipeline](Fluxo-Gerar-pelo-Pipeline).
+- **Domínios (a taxonomia):** [Direção](Dominio-Direcao), [Fundamentos visuais](Dominio-Fundamentos), [Layout e navegação](Dominio-Layout), [Dados e painéis](Dominio-Dados), [Diagramas e formatos visuais](Dominio-Diagramas), [Cenas imersivas](Dominio-Imersivo), [Mídia: vídeo, imagem e peças](Dominio-Midia), [Código e stack](Dominio-Codigo), [Qualidade](Dominio-Qualidade).
+- **Referência:** [Taxonomia](Taxonomia), [Comandos](Comandos), [Categorias e portões](Categorias-e-Pipeline), [Skills](Skills), [Stack e bibliotecas](Stack-e-Bibliotecas), [Boa escrita](Boa-Escrita), [Orquestrador de LLMs](Orquestrador).
+- **Manter:** [Fontes](Fontes), [Contribuir](Contribuir).
 
-O algoritmo lê como o pedido foi feito (intenção, escopo, arquivos citados, stack do projeto e pressa) e divide o trabalho em waves por etapa do frontend, cada uma dentro da janela de contexto. Pedido focado, como "ajustar os botões do cabeçalho", vira duas waves estreitas; pedido amplo vira uma wave por etapa. O agente executa uma wave por vez, com um resumo de passagem entre elas. Detalhes em [Protocolo do agente](Protocolo-do-Agente).
-
-Quem quiser a lista inteira de uma vez usa `plano`, que devolve:
-
-- os domínios na ordem;
-- a categoria do pipeline;
-- as skills a carregar;
-- as decisões numeradas, com a função de cada uma;
-- os guias principais e os comandos.
-
-O passo a passo está em [Protocolo do agente](Protocolo-do-Agente).
-
-## Os nove domínios
-
-| Domínio | Pergunta | Skill |
-|---|---|---|
-| [Direção](Dominio-Direcao) | O que a peça provoca e qual ousadia a torna própria? | `direcao-de-arte` |
-| [Fundamentos visuais](Dominio-Fundamentos) | Que cor, tipografia, tokens, movimento e ícones dão potência? | `sistema-visual` |
-| [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta? | `layout-e-navegacao` |
-| [Dados e painéis](Dominio-Dados) | Que gráfico, que técnica e quantos números por tela? | `dados-e-paineis` |
-| [Diagramas e formatos visuais](Dominio-Diagramas) | Diagrama técnico, peça de comunicação ou rede de nós? | `diagramas-e-formatos` |
-| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` |
-| [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série sai a mídia? | `video-e-pecas` |
-| [Código e stack](Dominio-Codigo) | Que stack, onde mora o estado, código limpo? | `stack-moderna-2027` |
-| [Qualidade](Dominio-Qualidade) | Ficou potente e sem cara de IA? | `frontend-exuberante` |
-
-A ordem do plano é sempre a mesma:
-
-1. **Direção** abre.
-2. **Fundamentos** entram como base visual.
-3. **Domínios do pedido** vêm no meio.
-4. **Qualidade** fecha.
-
-O mapa completo e as fronteiras entre categorias estão em [Taxonomia](Taxonomia).
-
-## Por onde seguir
-
-| Quero | Página |
-|---|---|
-| Entender o propósito e os limites | [Missão](Missao) |
-| Rodar os comandos | [Começar](Comecar) |
-| Saber como um agente usa o repositório | [Protocolo do agente](Protocolo-do-Agente) |
-| Ver o mapa e o que a reorganização desfez | [Taxonomia](Taxonomia) |
-| Escolher a categoria do pipeline | [Categorias e pipeline](Categorias-e-Pipeline) |
-| Instalar as skills | [Skills](Skills) |
-| Montar a stack | [Stack e bibliotecas](Stack-e-Bibliotecas) |
-| Saber de onde veio cada guia | [Fontes](Fontes) |
-| Acrescentar algo sem quebrar a taxonomia | [Contribuir](Contribuir) |
+Gerada do repositório em 12/11/2026.

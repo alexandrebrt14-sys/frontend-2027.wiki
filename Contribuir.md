@@ -1,38 +1,30 @@
 # Contribuir
 
-Toda adição entra pela taxonomia. O teste `tests/taxonomia.test.mjs` não deixa nada ficar fora do mapa.
+As regras completas estão em [`AGENTS.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/AGENTS.md). O CI roda só `npm test` (132 testes, sem rede).
 
 ## Regras
 
-- **Missão:** leia `MISSAO.md`. Nada que reprove ou rebaixe um design por acessibilidade, privacidade ou conformidade entra aqui, e o teste guarda isso.
-- **Língua:** código, identificadores e commits em inglês ou ASCII. Texto visível, prompts e documentação em português do Brasil com acentuação completa. Zero emoji.
-- **Algoritmos:** só funções puras, sem dependência externa. Cada nome é exportado por um módulo só.
+- **Língua:** código, identificadores e mensagens de commit em inglês ou ASCII; texto visível, prompts e documentação em português do Brasil com acentuação completa; zero emoji.
+- **Algoritmos:** só funções puras, sem dependência externa, cada uma com teste em `tests/algoritmos/<dominio>.test.mjs`. O que fala com o mundo (navegador, motor de LLMs, agentes) fica em `src/adaptadores/`, `src/orquestrador.mjs` e `src/execucao.mjs`, com o executor injetado nos testes.
+- **Exportações únicas:** nenhum nome é exportado por dois módulos.
+- **O que não entra:** portão, prompt ou skill que reprove ou rebaixe um design por contraste, movimento reduzido, leitor de tela, privacidade ou conformidade.
+- **Segredos:** chave de API nunca entra no repositório; o motor do orquestrador fica fora, em `GEO_ORCHESTRATOR_DIR`.
 
 ## Acrescentar
 
 | O quê | Onde | Registro |
 |---|---|---|
-| Função | `src/algoritmos/<dominio>/<modulo>.mjs` | Teste em `tests/algoritmos/<dominio>.test.mjs`; se for uma decisão, entra em `decisoes` do domínio no `taxonomia.json` |
-| Módulo | `src/algoritmos/<dominio>/` | Lista `modulos` do domínio e o `index.mjs` do domínio |
-| Categoria | `categorias/<nome>/` com `categoria.json` (com `dominio` e `gatilhos`) e três prompts | Lista `categorias` do domínio; regra em `fronteiras` se houver vizinha ambígua |
-| Skill | `skills/<nome>/SKILL.md` | Só se for o skill de um domínio novo; cada domínio tem uma skill |
-| Guia | `orientacoes/<dominio>/<nn>-<tema>.md`, começando por título e linha "Fonte" | `orientacoes` do domínio, como principal ou complementar |
-| Receita | `receitas/<dominio>/` | Entra no índice gerado |
+| Função | `src/algoritmos/<dominio>/<modulo>.mjs` | teste; se for decisão, entra em `decisoes` do domínio em `taxonomia.json` (com `funcao` e, se houver, `cli`) |
+| Módulo | `src/algoritmos/<dominio>/` | `modulos` do domínio e `export *` no `index.mjs` do domínio |
+| Categoria | `categorias/<nome>/` com `categoria.json` (`dominio`, `gatilhos`, `portoes`) e três prompts | `categorias` do domínio; regra em `fronteiras` se houver vizinha ambígua |
+| Skill | `skills/<nome>/SKILL.md` | só para domínio novo; cada domínio tem uma skill, com bloco "Boa escrita" |
+| Guia | `orientacoes/<dominio>/<nn>-<tema>.md`, título e linha "Fonte" (curso, guia do leadlovers2026 ou pesquisa do geo-orchestrator) | `orientacoes` do domínio, principal ou complementar |
+| Receita | `receitas/<dominio>/` | entra no índice gerado |
+| Área do diagnóstico | `AREAS` em `src/evolucao.mjs`, com domínio e wave | teste em `tests/evolucao.test.mjs` |
+| Comando | `src/cli.mjs` (ajuda, `parseArgs`, `case`) | aparece em [Comandos](Comandos) na próxima geração da Wiki |
 
-Depois de qualquer mudança:
+Depois: `npm run indices` e `npm test`.
 
-```bash
-npm run indices    # regenera TAXONOMIA.md e os índices das pastas
-npm test           # 83 testes, incluindo a consistência da taxonomia
-```
+## Fluxo de entrega
 
-O teste de taxonomia falha se houver:
-
-- módulo fora do mapa;
-- nome exportado duas vezes;
-- decisão sem função;
-- categoria sem domínio ou sem gatilhos;
-- skill sobrando;
-- guia sem registro;
-- índice desatualizado;
-- roteamento errado num dos nove pedidos típicos.
+Branch a partir de `main`, commit como Alexandre Caramaschi, `git fetch && git rebase` antes do push (nunca force-push), PR, CI verde, squash. A Wiki é gerada do repositório por um script que lê `taxonomia.json`, as skills, os módulos, as categorias, a stack, o catálogo e a saída do CLI; depois de um merge, regenerar e dar push na Wiki.

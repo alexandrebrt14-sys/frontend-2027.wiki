@@ -2,9 +2,9 @@
 
 **Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela?**
 
-Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md).
+Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md). 6 decisões, 3 módulos, 3 guias, 4 receitas.
 
-Gatilhos que acionam o domínio no `plano`: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica.
+Gatilhos que acionam o domínio: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica.
 
 ## Decisões em ordem
 
@@ -86,19 +86,24 @@ O título do gráfico é a conclusão ("pedidos no prazo subiram de 11 para 18")
 
 ## Categorias do pipeline
 
-| Categoria | Título | Gatilhos | Portões |
+| Categoria | Título | Formato | Portões |
 |---|---|---|---|
-| [`graficos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/graficos/README.md) | Gráficos e painéis de dados | grafico, barra, linha, dispersao, chart, histograma, rosca, pizza, donut, plot, barras, heatmap, mapa de calor, echarts, sparkline, serie temporal, series temporais | nenhum |
-| [`paineis-densos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paineis-densos/README.md) | Painéis densos de dados | painel, dashboard, kpi, indicadores, cockpit, metricas, dash, okr, painel executivo, acompanhamento de indicadores, tempo real | css, exuberancia, texto |
+| [`graficos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/graficos/README.md) | Gráficos e painéis de dados | option do ECharts 6 em JSON, ou SVG estático para peças sem interação | nenhum |
+| [`paineis-densos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paineis-densos/README.md) | Painéis densos de dados | Página Next.js 16 ou HTML único com ECharts 6, grade bento de 12 colunas e KPIs animados | css, exuberancia, texto |
 
 ## Guias
 
-| Papel | Guia |
-|---|---|
-| principal | [Gráficos e painéis densos, tabelas pesadas e data grids](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/09-graficos-e-paineis-densos.md) |
-| complementar | [Gráficos do Leadlovers: catálogo de 54 formas, paleta calculada, galeria densa e oficinas](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) |
-| complementar | [Planilhas visuais e painéis de dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/17-planilhas-visuais-e-paineis-de-dados.md) |
+| Papel | Guia | Fonte |
+|---|---|---|
+| principal | [Gráficos e painéis densos, tabelas pesadas e data grids](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/09-graficos-e-paineis-densos.md) | curso Frontends com Vibecoding, capítulos 17 e 18 (revisão de 26/10/2026), mais o laboratório "painel-denso" e os nove pedidos do painel grande (05/11/2026). |
+| complementar | [Gráficos do Leadlovers: catálogo de 54 formas, paleta calculada, galeria densa e oficinas](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) | guia Gráficos do leadlovers2026, brasilgeo.ai/leadlovers2026/design/graficos/ (2026). |
+| complementar | [Planilhas visuais e painéis de dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/17-planilhas-visuais-e-paineis-de-dados.md) | curso Claude Sheets, Whiteboards e Data, capítulos 3, 4, 7, 8, 10 e 11 (11/11/2026). |
 
 ## Receitas (4)
 
-Índice em [`receitas/dados/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/README.md): `graficos-leadlovers.md`, `lab-painel-denso.txt`, `painel-denso-prompts.txt`, `tabelas-data-grids.txt`.
+Índice em [`receitas/dados/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/README.md):
+
+- [`graficos-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/graficos-leadlovers.md)
+- [`lab-painel-denso.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/lab-painel-denso.txt)
+- [`painel-denso-prompts.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/painel-denso-prompts.txt)
+- [`tabelas-data-grids.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/tabelas-data-grids.txt)

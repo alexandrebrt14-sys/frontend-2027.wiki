@@ -37,6 +37,10 @@ O conhecimento foi destilado com a lente exuberante de seis cursos de alexandrec
 
 Perplexity, 12/11/2026: plataforma web e tendências de 2026 (guias 37 a 39) e landing pages, persuasão, CTAs e marketing digital (guia 42). Detalhes em [Orquestrador](Orquestrador).
 
+## Página pública
+
+O décimo material do hub de design do leadlovers2026, [frontend-2027](https://brasilgeo.ai/leadlovers2026/design/frontend2027/), descreve o repositório em 24 capítulos na ordem de execução, com paleta, escala, molas e exemplos gerados pelas funções que ele explica. Foi publicado em 12/11/2026 e é gerado do repositório por um montador fora dele.
+
 ## Como um guia novo entra
 
 Destile por domínio, escreva o guia em `orientacoes/<dominio>/` com título e linha "Fonte", registre em `taxonomia.json` como principal ou complementar e rode `npm run indices`. Veja [Contribuir](Contribuir).

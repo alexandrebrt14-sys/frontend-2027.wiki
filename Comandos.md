@@ -69,6 +69,6 @@ Esquemas de cor: complementar, complementar-dividido, triade, tetrade, analoga, 
 | [Waves por pedido](Fluxo-Waves-por-Pedido) | `waves`, `plano`, `taxonomia`, `dominio` |
 | [Gerar pelo pipeline](Fluxo-Gerar-pelo-Pipeline) | `categorias`, `gerar` |
 | Decisões de domínio | `vibrante`, `paleta`, `display`, `tipografia`, `mola`, `painel`, `decidir`, `formato`, `video`, `stack`, `tsconfig`, `ts-erro`, `headlines` |
-| Qualidade (só sugere) | `exuberancia`, `auditar-css`, `auditar-svg`, `auditar-texto`, `tela` |
+| Qualidade (só sugere) | `exuberancia`, `auditar-css`, `auditar-svg`, `auditar-texto`, `tela` (com rolagem até o fim e seis estados interativos) |
 
 Scripts npm: `npm test`, `npm run indices` (regenera TAXONOMIA.md e os índices de guias e receitas), `npm run skills` (instala as skills).

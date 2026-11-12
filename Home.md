@@ -6,7 +6,7 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 
 - **Algoritmos:** cor no limite do gamut, tipografia em escala dramática, molas de movimento, layout de painel denso e decisões de visualização pelo volume de dados.
 - **Skills:** dez skills prontas para instalar no agente.
-- **Orientações:** 31 guias, destilados dos cursos [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), [Claude Sheets, Whiteboards e Data](https://alexandrecaramaschi.com/educacao/claude-sheets-whiteboards-data), [Vídeo com IA](https://alexandrecaramaschi.com/educacao/video-com-ia-claude-code-codex-elevenlabs) [Astra Profundo](https://alexandrecaramaschi.com/educacao/astra-profundo) [NotebookLM: criar conteúdo](https://alexandrecaramaschi.com/educacao/notebooklm-criar-conteudo) e dos [guias de design do leadlovers2026](https://brasilgeo.ai/leadlovers2026/design/).
+- **Orientações:** 34 guias, destilados dos cursos [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), [Claude Sheets, Whiteboards e Data](https://alexandrecaramaschi.com/educacao/claude-sheets-whiteboards-data), [Vídeo com IA](https://alexandrecaramaschi.com/educacao/video-com-ia-claude-code-codex-elevenlabs) [Astra Profundo](https://alexandrecaramaschi.com/educacao/astra-profundo) [NotebookLM: criar conteúdo](https://alexandrecaramaschi.com/educacao/notebooklm-criar-conteudo) e dos [guias de design do leadlovers2026](https://brasilgeo.ai/leadlovers2026/design/).
 - **Stack:** completa e moderna, em 11 camadas, com as versões já conferidas.
 - **Receitas:** os 46 códigos práticos do curso de frontends e os 54 prompts da galeria de formatos visuais.
 
@@ -28,7 +28,7 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 | Dirigir vídeo, storyboard, cena gerada e legenda | [Vídeo exuberante](Video-Exuberante) |
 | Melhorar um projeto visual em rodadas, com direção de arte, foto, coleção e 3D | [Iteração visual dirigida](Iteracao-Visual-Dirigida) |
 | Derivar slides, carrossel, cards, capas, legendas e cortes de uma peça principal | [Pacote de peças](Pacote-de-Pecas) |
-| Aplicar os guias de navegação, diagramas e gráficos do leadlovers2026 | [Guias do leadlovers2026](Guias-Leadlovers) |
+| Aplicar os guias de navegação, diagramas, gráficos, Tailwind, React e ícones do leadlovers2026 | [Guias do leadlovers2026](Guias-Leadlovers) |
 | Gerar com o pipeline multi-LLM | [Categorias e pipeline](Categorias-e-Pipeline) |
 | Ler o conhecimento do curso por tema | [Orientações do curso](Orientacoes-do-Curso) |
 | Acrescentar algo ao repositório | [Contribuir](Contribuir) |
@@ -37,12 +37,12 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 
 | Item | Quantidade |
 |---|---|
-| Guias de orientação | 31, cobrindo cinco cursos e os guias de design do leadlovers2026 |
-| Módulos de algoritmo | 22, funções puras sem dependência |
+| Guias de orientação | 34, cobrindo cinco cursos e os seis guias de design do leadlovers2026 |
+| Módulos de algoritmo | 25, funções puras sem dependência |
 | Skills de agente | 10 |
 | Categorias do pipeline | 15 |
 | Bibliotecas catalogadas | 159 (146 do curso e 13 do bônus) |
 | Camadas da stack | 11 |
 | Receitas | 46 códigos de frontend, 54 prompts de formatos visuais e 20 códigos de vídeo |
 | Formatos visuais | 18 |
-| Testes | 64, sem chamada de rede |
+| Testes | 69, sem chamada de rede |

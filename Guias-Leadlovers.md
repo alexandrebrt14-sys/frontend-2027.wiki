@@ -1,12 +1,15 @@
 # Guias de design do leadlovers2026
 
-Esta parte vem dos guias publicados em [brasilgeo.ai/leadlovers2026/design](https://brasilgeo.ai/leadlovers2026/design/). Cada guia foi lido por um especialista, que trouxe só o que o repositório ainda não tinha, além dos blocos de código das oficinas interativas.
+Esta parte vem dos seis guias publicados em [brasilgeo.ai/leadlovers2026/design](https://brasilgeo.ai/leadlovers2026/design/). Cada guia foi lido por um especialista, que trouxe só o que o repositório ainda não tinha, além dos blocos de código das oficinas interativas.
 
 | Guia | Orientação | Receitas | Algoritmo |
 |---|---|---|---|
 | [Navegação](https://brasilgeo.ai/leadlovers2026/design/navegacao/) | `orientacoes/29-navegacao-leadlovers.md` | `receitas/leadlovers/navegacao.md` | `navegacao.mjs` |
 | [Diagramas](https://brasilgeo.ai/leadlovers2026/design/diagramas/) | `orientacoes/30-diagramas-leadlovers.md` | `receitas/leadlovers/diagramas.md` | `diagramas.mjs` |
 | [Gráficos](https://brasilgeo.ai/leadlovers2026/design/graficos/) | `orientacoes/31-graficos-leadlovers.md` | `receitas/leadlovers/graficos.md` | `graficos-avancados.mjs` |
+| [Tailwind](https://brasilgeo.ai/leadlovers2026/design/tailwind/) | `orientacoes/32-tailwind-leadlovers.md` | `receitas/leadlovers/tailwind.md` | `tailwind-tokens.mjs` |
+| [React](https://brasilgeo.ai/leadlovers2026/design/react/) | `orientacoes/33-react-leadlovers.md` | `receitas/leadlovers/react.md` | `react-tecnicas.mjs` |
+| [Ícones](https://brasilgeo.ai/leadlovers2026/design/icones/) | `orientacoes/34-icones-leadlovers.md` | `receitas/leadlovers/icones.md` | `icones.mjs` |
 
 Skill: `skills/guias-leadlovers/SKILL.md`.
 
@@ -46,3 +49,38 @@ Skill: `skills/guias-leadlovers/SKILL.md`.
 | `rateCell` e `chartState` | Separa ausência, zero e base zero, e classifica o estado: carregando, sem credencial, fonte fora do ar, sem série, sem massa ou dado atrasado |
 | `axisCheck` | Barra e área partem de zero; eixo duplo, invertido e tempo irregular são recusados, salvo o Pareto |
 | `entryChain` | 60 a 90 ms entre itens, até 12 itens, com teto de 1.600 ms, ou de 800 ms com até 6 itens |
+
+## Tailwind e tokens
+
+| Função | Regra |
+|---|---|
+| `resolveDtcg` | Resolve aliases `{a.b}` em até 8 saltos e acusa ciclo ou token ausente |
+| `designTokensToTheme` | `colors` vira `--color-*`, `typography` vira `--font-*`, `--text-*`, `--text-*--line-height` e `--font-weight-*`, `rounded` vira `--radius-*` e `spacing` vira `--spacing-*`; nome repetido é recusado |
+| `looseColors` | Acusa hex fora do tema e literal igual a um token, com a linha |
+| `dynamicClasses` | Acusa `bg-${cor}`, que o Tailwind nunca compila; a troca é por um mapa de variantes |
+| `cascadeWinner` | `!important` inverte as camadas, a regra fora de camada vence a regra em camada, depois vence a última camada, depois a especificidade |
+| `baselinePolicy` | Widely entra livre, Newly entra atrás de `@supports` com reserva e fora do Baseline só sob pedido, sempre com data de revisão |
+| `derivedStatesCost` | 8 matizes com 4 estados custam 32 valores à mão, ou 8 tokens e uma função com `color-mix` |
+| `containerBento` | 6 colunas, com cartão de 2 e destaque de 4; até 640 px do contêiner, 2 colunas; até 400 px, 1 coluna |
+| `skeletonPolicy` | Nada abaixo de 1 s, esqueleto de 1 a 10 s e progresso com etapa acima disso |
+
+## React
+
+| Função | Regra |
+|---|---|
+| `scrubStep` e `scrubSettleSeconds` | Suavização exponencial com `tau` igual a um terço do atraso; cobre 95% do caminho dentro do atraso |
+| `scrubDelay` e `scrubDelayForRole` | Atrasos de 0, 0,5, 1, 2 e 3 s. Conteúdo usa 0,5 a 1 s e fundo, 1,5 a 2 s |
+| `stateHome` | O estado mora em: derivado, servidor (TanStack Query), URL (nuqs), fonte externa, Zustand, Jotai, Context ou estado local |
+| `listLadder` | Nativa até 2 mil linhas, virtualizada até 100 mil e fatias do servidor acima disso |
+| `leakAudit` | Recursos criados e desfeitos batem, e 10 montagens deixam 1 ouvinte |
+
+## Ícones
+
+| Função | Regra |
+|---|---|
+| `strokeForSize` | Traço = px reais vezes 24, dividido pelo tamanho: 2,25 em 16 px e 2 em 24 px. Na extensão exuberante, 2,5 px reais em 96 px e 3 em 128 px |
+| `iconDelivery` | Inline até cerca de 10 símbolos que mudam de estado, sprite para dezenas de repetições, `<img>` para logotipo e máscara CSS para marcador |
+| `spriteGate`, `SVGO_SPRITE` e `symbolsKept` | Todo `<use>` aponta para um `<symbol>`, os ids levam prefixo, o sprite não fica em `display:none` e o endereço é da mesma origem. O SVGO roda sem `cleanupIds` e sem `removeHiddenElems` |
+| `iconLabel` | Ícone sozinho só quando é frequente e familiar |
+| `ARQUIVOS_ICONE_MARCA` e `maskableSafe` | Família do ICO de 16, 32 e 48 ao PNG de 1024. No maskable, o desenho cabe num círculo de 40% da largura |
+| `emojiCheck` e `twoToneCheck` | Emoji no fim da frase, nunca como marcador e nunca repetido. Nas duas tonalidades, a cor primária ocupa até 40% da área |

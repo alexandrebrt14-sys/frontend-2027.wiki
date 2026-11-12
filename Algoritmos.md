@@ -165,6 +165,10 @@ Limites de infográfico, fonte mínima para o feed, carrossel e fatias de infogr
 
 Navegação pelo volume, paleta de comandos, estado na URL, tabela longa, scroll-spy, tour e curva em `linear()`; SVG legível, quebra de rótulo, tetos de diagrama, ferramenta e editor de fluxo; distância OKLab, agregação por extremos, marcas por pixel, pilha ou matriz, estados do dado, eixo e cadeia de entrada. Detalhes em [Guias do leadlovers2026](Guias-Leadlovers).
 
+## `tailwind-tokens.mjs`, `react-tecnicas.mjs` e `icones.mjs`: guias do leadlovers2026
+
+Alias DTCG, DESIGN.md para `@theme`, cor solta, classe dinâmica, cascata, Baseline, bento por contêiner e esqueleto; scrub de rolagem, lugar do estado, escada de lista e vazamento; traço por tamanho, entrega, sprite, SVGO, rótulo, ícone de marca, maskable e emoji. Detalhes em [Guias do leadlovers2026](Guias-Leadlovers).
+
 ## Base herdada
 
 `cor.mjs`, `paleta.mjs`, `tipografia.mjs`, `movimento.mjs`, `auditoria-css.mjs` e `auditoria-svg.mjs` cuidam do básico:

@@ -69,6 +69,9 @@ Os 35 capítulos do curso [Frontends com Vibecoding](https://alexandrecaramaschi
 | `29-navegacao-leadlovers.md` | Mega menu com atraso, lote por carga, estado na URL, gaveta com histórico, página densa em oito camadas, oficina de curva |
 | `30-diagramas-leadlovers.md` | Catálogo de 36 tipos com tetos, ferramenta pelo teste de fronteira, SVG legível, cor por token, editor de fluxo |
 | `31-graficos-leadlovers.md` | Catálogo de 54 fichas, paleta validada em OKLab, série densa, camadas de destaque, estados do dado, auditoria de eixo |
+| `32-tailwind-leadlovers.md` | Tailwind 4 com `@theme`, oficina de DESIGN.md, tokens DTCG, cascata, nove técnicas de site denso, Baseline |
+| `33-react-leadlovers.md` | Lugar do estado, View Transitions, GSAP e Motion, popover e anchor, portal denso, scrub de rolagem |
+| `34-icones-leadlovers.md` | Coleções, traço por tamanho, sprite e SVGO, favicon e ícone de app, emoji por canal, ícone-herói e estados |
 
 ## Onde a lente exuberante mudou o curso
 

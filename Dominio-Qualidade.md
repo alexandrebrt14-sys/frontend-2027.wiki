@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 10 decisões, 5 módulos, 2 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 12 decisões, 5 módulos, 2 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento.
 
@@ -18,6 +18,8 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 8. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
 9. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
 10. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
+11. Medir na tela a cobertura visual: seções com fluxo, gráfico, ícones, painel ou diagrama, ícones e gráficos desenhados — `scoreVisualCoverage`
+12. Medir o thumb (presença, pixels reais, genérico ou próprio, texto alternativo) e o conjunto de favicons (vetor, PNG, apple-touch, manifesto) — `scoreSharePreview`
 
 ## Como a skill conduz
 
@@ -61,6 +63,13 @@ As fronteiras ficam em `TAXONOMIA.md`. As mais comuns:
 - **Diagrama técnico ou peça de comunicação:** `diagramas` para o que vira código (arquitetura, C4, sequência), `formatos-visuais` para o que é feito para ser visto (infográfico, roadmap, funil).
 - **Página ou componente:** `paginas` para a página inteira, `componentes-ui` para a peça reutilizável.
 - **Peça social ou deck:** `pecas-sociais` para carrossel, card e capa, `apresentacoes` para slides.
+
+### Sempre presente
+
+- **Elemento visual em toda seção** (`visualPlan`, guia 45 de dados): fluxo, gráfico, grade de ícones, painel denso, diagrama, linha do tempo ou comparação, pelo conteúdo da seção; ícone em todo título, cartão e item de lista. Seção só com texto é lacuna de severidade 3.
+- **Navegação, menus e botões melhorados a cada rodada** (`scoreNavigation`, `navigationPlan`, guia 46 de layout): o que existe fica e entram os próximos itens por peso (CTA no herói, sumário com scroll-spy, progresso, voltar ao topo, breadcrumb, busca ou paleta de comandos, menu fixo que encolhe, menu do celular em popover, botão com estados, rótulo com verbo e objeto).
+- **Parágrafos justificados** com `hyphens: auto` e `lang` no html.
+- **Thumb e favicon em alta definição** (`thumbSvg`, `thumbTags`, `faviconPlan`, guia 47 de fundamentos): thumb próprio em 2400 x 1260 e favicon completo em vetor em toda página aprimorada.
 
 ### Proibido por padrão
 

@@ -2,33 +2,35 @@
 
 **Como a página se organiza, se navega e se adapta da tela larga ao celular?**
 
-Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md). 17 decisões, 4 módulos, 6 guias, 10 receitas.
+Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md). 19 decisões, 5 módulos, 7 guias, 11 receitas.
 
-Gatilhos que acionam o domínio: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual, conversao, landing page, heroi, prova social, gatilho mental, gatilhos, escassez, urgencia, preco, tabela de planos, pricing, quiz, calculadora, whatsapp, barra fixa, popup, faq, pagina de agradecimento, taxa de conversao, oferta, depoimento, marketing.
+Gatilhos que acionam o domínio: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual, conversao, landing page, heroi, prova social, gatilho mental, gatilhos, escassez, urgencia, preco, tabela de planos, pricing, quiz, calculadora, whatsapp, barra fixa, popup, faq, pagina de agradecimento, taxa de conversao, oferta, depoimento, marketing, navegabilidade, submenu, botao moderno, voltar ao topo.
 
 ## Decisões em ordem
 
 1. Escolher a forma da navegação pelo número de destinos — `navForm`
-2. Montar a grade: bento de 12 colunas para painel, grade pelo contêiner para cartões — `bentoLayout` — `node src/cli.mjs painel itens.json`
-3. Emitir a marcação do bento pelo contrato do CSS gerado (data-id), nunca grid-area à mão — `bentoHtml`
-4. Definir cada botão: elemento (botão ou link), nível na hierarquia, tamanho, dez estados e rótulo com verbo e objeto — `buttonElement`
-5. Dar paleta de comandos e estado na URL quando houver muitos destinos ou filtros — `commandSearch`
-6. Guiar a leitura longa com sumário que acompanha a rolagem — `scrollSpyPick`
-7. Limitar o tour a 3 passos e menos de 30 s — `tourCheck`
-8. Montar a sequência de seções da landing pela oferta, pelo nível de consciência e pelo canal — `landingAnatomy`
-9. Compor o herói na ordem headline, subheadline, CTA, prova e mídia, visível em 390 e 1440 px — `heroSpec`
-10. Contar, posicionar e colorir os CTAs, com barra fixa no celular — `ctaPlan`
-11. Escolher 3 a 4 gatilhos mentais com componente, evidência e o que desgasta a marca — `persuasionLayer`
-12. Distribuir a prova social por tipo, posição e densidade — `socialProofPlan`
-13. Dimensionar o formulário: campos, etapas, inline ou modal, WhatsApp, quiz ou calculadora — `formPlan`
-14. Montar a tabela de planos com um destaque, âncora e alternância mensal e anual — `pricingTable`
-15. Preparar a página para ser citada por motores generativos: resposta no topo, FAQ e schema.org — `geoReadiness`
-16. Desenhar o pós-conversão: agradecimento, próximos passos e continuação por e-mail e WhatsApp — `postConversion`
-17. Pontuar a conversão da página por eixo e comparar com a mediana do setor (só sugere) — `conversionAudit`
+2. Medir a navegação, os menus e os CTAs e listar o que falta, por peso — `scoreNavigation`
+3. Melhorar a navegação de forma incremental: manter o que existe e acrescentar os próximos itens por peso a cada rodada — `navigationPlan`
+4. Montar a grade: bento de 12 colunas para painel, grade pelo contêiner para cartões — `bentoLayout` — `node src/cli.mjs painel itens.json`
+5. Emitir a marcação do bento pelo contrato do CSS gerado (data-id), nunca grid-area à mão — `bentoHtml`
+6. Definir cada botão: elemento (botão ou link), nível na hierarquia, tamanho, dez estados e rótulo com verbo e objeto — `buttonElement`
+7. Dar paleta de comandos e estado na URL quando houver muitos destinos ou filtros — `commandSearch`
+8. Guiar a leitura longa com sumário que acompanha a rolagem — `scrollSpyPick`
+9. Limitar o tour a 3 passos e menos de 30 s — `tourCheck`
+10. Montar a sequência de seções da landing pela oferta, pelo nível de consciência e pelo canal — `landingAnatomy`
+11. Compor o herói na ordem headline, subheadline, CTA, prova e mídia, visível em 390 e 1440 px — `heroSpec`
+12. Contar, posicionar e colorir os CTAs, com barra fixa no celular — `ctaPlan`
+13. Escolher 3 a 4 gatilhos mentais com componente, evidência e o que desgasta a marca — `persuasionLayer`
+14. Distribuir a prova social por tipo, posição e densidade — `socialProofPlan`
+15. Dimensionar o formulário: campos, etapas, inline ou modal, WhatsApp, quiz ou calculadora — `formPlan`
+16. Montar a tabela de planos com um destaque, âncora e alternância mensal e anual — `pricingTable`
+17. Preparar a página para ser citada por motores generativos: resposta no topo, FAQ e schema.org — `geoReadiness`
+18. Desenhar o pós-conversão: agradecimento, próximos passos e continuação por e-mail e WhatsApp — `postConversion`
+19. Pontuar a conversão da página por eixo e comparar com a mediana do setor (só sugere) — `conversionAudit`
 
 ## Como a skill conduz
 
-Domínio `layout`. Módulos: `src/algoritmos/layout/bento.mjs` e `navegacao.mjs`.
+Domínio `layout`. Módulos: `src/algoritmos/layout/bento.mjs`, `navegacao.mjs` e `navegabilidade.mjs`.
 
 ### Sequência
 
@@ -38,20 +40,21 @@ Domínio `layout`. Módulos: `src/algoritmos/layout/bento.mjs` e `navegacao.mjs`
    - mega menu acima de uma dúzia de destinos, com atraso de 300 a 500 ms (`MEGA_MENU_ATRASO_MS`);
    - mega menu com paleta acima de 50 páginas;
    - barra inferior com 3 a 5 seções no celular.
-2. **Grade:**
+2. **Navegabilidade incremental** (`navegabilidade.mjs`): `scoreNavigation(m.navegacao, { perfil, largura })` pontua de 0 a 1 e lista o que falta por peso; `navigationPlan({ perfil, presentes, faltam, destinos, ousadia, rodada })` mantém o que existe e acrescenta 3, 4 ou 5 itens por rodada, com CSS moderno e reserva em `@supports`. Botões e menus pelas receitas `BOTAO_MODERNO` e `MENU_MODERNO` (guia 46).
+3. **Grade:**
    - painel com prioridade no topo esquerdo: `bentoLayout`, em 12 colunas a partir de 1.280 px, com o CSS de `bentoCss` (`node src/cli.mjs painel itens.json`);
    - cartões dentro de um bloco: `containerBento`, com 6 colunas, cartão de 2 e destaque de 4; até 640 px do contêiner são 2 colunas, e até 400 px, 1 coluna.
-3. **Busca e estado:**
+4. **Busca e estado:**
    - paleta de comandos (`commandSearch`), com nota de prefixo, trecho e subsequência, sem acento, até 14 resultados;
    - estado na URL validado (`validateUrlState`), corrigido com `replaceState`;
    - lote por carga (`batchSize`): 100 a 150 em catálogo visual e 15 a 30 no celular.
-4. **Leitura longa:**
+5. **Leitura longa:**
    - tempo de leitura (`readingMinutes`) em palavras divididas por 200;
    - sumário com scroll-spy (`scrollSpyPick`, limiares em `LIMIARES_SCROLL_SPY`), só com 2 ou mais títulos (`readingMapEnabled`);
    - resumo só em seção com mais de 600 palavras (`RESUMO_ACIMA_DE_PALAVRAS`).
 
    Tabela longa é decisão do domínio `dados` (`tableStrategy`), que vira cartões abaixo de 600 px.
-5. **Tour** (`tourCheck`): até 3 passos e menos de 30 s. Com 3 passos, 73% concluem; com 4, só 38%.
+6. **Tour** (`tourCheck`): até 3 passos e menos de 30 s. Com 3 passos, 73% concluem; com 4, só 38%.
 
 ### Regras de página
 
@@ -121,6 +124,7 @@ Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reserva
 | [`layout/navegacao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/navegacao.mjs) | Navigation: form by number of destinations, batch per load, mega menu delay, command palette, URL state, reading time, scroll-spy and reading map, product tour. | `navForm`, `batchSize`, `MEGA_MENU_ATRASO_MS`, `commandScore`, `commandSearch`, `validateUrlState`, `readingMinutes`, `LIMIARES_SCROLL_SPY`, `scrollSpyPick`, `CONCLUSAO_TOUR`, `tourCheck`, `readingMapEnabled`, `RESUMO_ACIMA_DE_PALAVRAS` |
 | [`layout/botoes.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/botoes.mjs) | Buttons as components (leadlovers2026 buttons guide): element by situation, size scale and icon by height, 24 px circle test, enlarged touch area, one primary per region, state scan of the markup, | `buttonElement`, `TAMANHOS_BOTAO`, `PISOS_TOQUE`, `iconForHeight`, `target24Check`, `touchArea`, `HIERARQUIA_BOTAO`, `hierarchyCheck`, `ESTADOS_BOTAO`, `auditButtonMarkup`, `submitMachine`, `labelCheck`, `emailButtonHtml`, `ATRASOS_DICA_MS` |
 | [`layout/conversao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/conversao.mjs) | Landing pages, persuasion and conversion (five geo-orchestrator researches, 12/11/2026). Pure functions, no dependencies. They decide structure, position, proof, offer, trigger and form; | `OFERTAS`, `VIEWPORTS`, `CONSCIENCIA`, `landingAnatomy`, `heroSpec`, `ctaPlan`, `TRIGGERS`, `persuasionLayer`, `socialProofPlan`, `formPlan`, `pricingTable`, `exitAndTiming`, `geoReadiness`, `postConversion`, `BENCHMARKS_2026`, `benchmarkSetor`, `conversionAudit` |
+| [`layout/navegabilidade.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/navegabilidade.mjs) | Incremental navigability: scores the navigation, menus and buttons a page already has (the `navegacao` block of MEDIR) and plans the next items by weight, a few per round, so every wave keeps | `PERFIS_NAVEGACAO`, `BOTAO_MODERNO`, `MENU_MODERNO`, `ITENS_NAVEGACAO`, `scoreNavigation`, `navigationPlan` |
 
 ## Categorias do pipeline
 
@@ -136,11 +140,12 @@ Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reserva
 | principal | [Navegação, overlays e layout por contêiner](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/06-navegacao-overlays-e-layout.md) | curso Frontends com Vibecoding, capítulos 10 e 11 (revisão de 26/10/2026). |
 | complementar | [Navegação do leadlovers2026: menus, abas, paginação, sumário, paleta, tabela longa, tour e movimento](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/29-navegacao-leadlovers.md) | guia Navegação do leadlovers2026, brasilgeo.ai/leadlovers2026/design/navegacao/ (2026). |
 | principal | [Botão como componente no leadlovers2026: elemento, partes, hierarquia, estados, canais, plataforma e catálogo de 60 tipos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/35-botoes-leadlovers.md) | guia Botões do leadlovers2026, brasilgeo.ai/leadlovers2026/design/botoes/ (2026). |
+| complementar | [Navegabilidade incremental: medir navegação, menus e botões e acrescentar o que falta a cada rodada](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/46-navegabilidade-incremental.md) | guia de navegação do leadlovers2026, guia de botões do leadlovers2026 e vistoria de 12/11/2026 |
 | principal | [Componentes, design system e catálogo](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/04-componentes-e-catalogo.md) | curso Frontends com Vibecoding, capítulo 8 (revisão de 26/10/2026), com o código prático de componentes e design systems do mesmo curso. |
 | complementar | [Formulários, estados de interação e comércio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/11-formularios-estados-e-comercio.md) | curso Frontends com Vibecoding, capítulos 15, 21 e trecho do 16 (revisão de 26/10/2026). |
 | principal | [Landing pages, persuasão e conversão: anatomia, herói, CTAs, gatilhos, prova, formulário, preço, GEO e pós-conversão](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/42-landing-pages-persuasao-e-conversao.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026), cinco levantamentos sobre anatomia e benchmarks, gatilhos mentais, copy e comunicação visual, CTAs, formulários e preços, e tendências de 2026 (GEO, demos, UGC, pós-conversão). |
 
-## Receitas (10)
+## Receitas (11)
 
 Índice em [`receitas/layout/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/README.md):
 
@@ -150,6 +155,7 @@ Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reserva
 - [`i18n-localizacao.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/i18n-localizacao.txt)
 - [`landing-page-exuberante.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/landing-page-exuberante.md)
 - [`layout-mobile.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/layout-mobile.txt)
+- [`navegacao-e-botoes-modernos.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/navegacao-e-botoes-modernos.md)
 - [`navegacao-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/navegacao-leadlovers.md)
 - [`seo-tecnico-geo-spa.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/seo-tecnico-geo-spa.txt)
 - [`use-case-booking.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/layout/use-case-booking.txt)

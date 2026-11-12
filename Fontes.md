@@ -14,7 +14,10 @@ O conhecimento foi destilado com a lente exuberante de seis cursos de alexandrec
 | curso Frontends com Vibecoding e curso Escrever Bem com IA | [41-escrever-bem-na-tela](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/41-escrever-bem-na-tela.md) |
 | guia Tailwind do leadlovers2026 | [32-tailwind-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/32-tailwind-leadlovers.md) |
 | guia Ícones do leadlovers2026 | [34-icones-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) |
+| guia de ícones do leadlovers2026 | [47-thumb-e-favicon](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/47-thumb-e-favicon.md) |
 | guia Navegação do leadlovers2026 | [29-navegacao-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/29-navegacao-leadlovers.md) |
+| guia de navegação do leadlovers2026 | [46-navegabilidade-incremental](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/46-navegabilidade-incremental.md) |
+| guia de gráficos do leadlovers2026 | [45-elemento-visual-em-toda-secao](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/45-elemento-visual-em-toda-secao.md) |
 | guia Gráficos do leadlovers2026 | [31-graficos-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) |
 | guia Diagramas do leadlovers2026 | [30-diagramas-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) |
 | guia React do leadlovers2026 | [33-react-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/33-react-leadlovers.md) |

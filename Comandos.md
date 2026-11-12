@@ -37,6 +37,9 @@ fundamentos:
   display [--hero 168] [--razao aurea|oitava|sexta-menor] [--vars]
   tipografia [--base 16,18] [--razao terca-menor,terca-maior]
   mola [--tipo suave|firme|elastica|explosiva|pesada]
+  thumb --titulo <texto> [--subtitulo <texto>] [--rotulo <texto>] [--marca <texto>] [--numeros "93:decisões,356:funções"] [--saida thumb.jpg] [--url <url pública>]
+                                         thumb de compartilhamento 1200 x 630 em 2x (JPEG 88) e as meta tags; sem Playwright, grava o SVG
+  favicon [--base /]                     links do conjunto completo de favicons e os arquivos que ele pede
   assinatura [--perfil landing|vitrine|portal|painel|aplicativo|leitura] [--ousadia 1..3] [--semente n] [--tecnicas]
                                          assinatura do herói e técnicas de apoio pelas referências de vanguarda; --tecnicas lista o catálogo
 

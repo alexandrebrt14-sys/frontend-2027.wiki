@@ -11,7 +11,7 @@ node scripts/instalar-skills.mjs --destino .claude/skills   # instala só num pr
 
 O Codex e outros agentes leem os mesmos arquivos Markdown: aponte o agente para a pasta `skills/` ou cole o corpo da skill no contexto.
 
-## As seis
+## As sete
 
 | Skill | Quando entra | O que faz |
 |---|---|---|
@@ -20,6 +20,7 @@ O Codex e outros agentes leem os mesmos arquivos Markdown: aponte o agente para 
 | `cenas-da-maquina` | 3D, WebGL, cena, grafo, simulação, visualização de agentes | Ficha de dez campos, motor pelo tamanho, orçamento de quadro, tiers base e vitrine |
 | `direcao-de-arte` | Tela genérica, "template", "feita por IA", identidade nova | Plano de tokens antes do código, DESIGN.md em oito seções, sete dimensões da cara de IA |
 | `formatos-visuais` | Infográfico, quadro, whiteboard, roadmap, matriz, funil, fluxograma, canvas, linha do tempo, planilha visual | Escolhe um dos 18 formatos pela intenção, monta o prompt em seis blocos e aplica as regras de composição da galeria |
+| `video-exuberante` | Vídeo, Reels, Shorts, TikTok, storyboard, miniatura, cena gerada, legenda animada | Storyboard de 6 painéis, cena em cinco partes com bloco fixo, ritmo, vertical, legenda acesa, revisão quadro a quadro, Remotion e HyperFrames |
 | `stack-moderna-2027` | "Qual stack", projeto novo, modernizar, biblioteca faltando | Comandos por camada, base por tipo de página, regras de carregamento sob demanda |
 
 O fluxo da `frontend-exuberante`, em nove passos:

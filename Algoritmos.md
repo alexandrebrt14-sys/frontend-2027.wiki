@@ -137,6 +137,22 @@ O briefing tem sete partes: objetivo, público, tokens, layout, estados, ousadia
 
 Detalhes em [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros).
 
+## `video.mjs`: vídeo
+
+| Função | O que faz |
+|---|---|
+| `safeArea`, `FORMATOS_VIDEO` | Área segura de 10% nos formatos 16:9, 9:16 e 1:1 |
+| `LEGENDA_ACESA`, `captionPages`, `srtBlocks`, `toSrt` | Legenda de palavra acesa (72 px, peso 800, `#FFD400`, páginas de 800 ms) e SRT em blocos de até 42 caracteres |
+| `pauseCuts`, `pacingCheck` | Cortes nas pausas acima de 0,6 s (1,0 s no vertical) e ritmo de 3 a 5 s por plano, nenhum acima de 8 s |
+| `verticalWindow`, `smoothFaceTrack`, `reframeStrategy` | Janela 9:16 sobre o 16:9, rosto suavizado e árvore de recorte |
+| `remotionScale`, `durationInFrames`, `staggerFrames` | Escala do Remotion pela largura e entrada escalonada de 10 quadros por item |
+| `EXPORTACAO`, `ffmpegExport` | Comando de exportação H.264 com legenda queimada |
+| `frameSampling`, `RUBRICA_VISUAL`, `triageFrame`, `frameTokens` | Amostragem de quadros para revisão, seis defeitos com gravidade e custo em tokens por quadro |
+| `buildScenePrompt`, `PARTES_CENA`, `BLOCO_FIXO` | Cena em cinco partes com bloco fixo de identidade, com avisos do que falta |
+| `storyboard`, `DIMENSOES_IMAGEM`, `snapTo16`, `sampleScript` | Storyboard de 6 painéis, dimensões múltiplas de 16 e amostra de 20 s |
+
+Detalhes em [Vídeo exuberante](Video-Exuberante).
+
 ## Base herdada
 
 `cor.mjs`, `paleta.mjs`, `tipografia.mjs`, `movimento.mjs`, `auditoria-css.mjs` e `auditoria-svg.mjs` cuidam do básico:

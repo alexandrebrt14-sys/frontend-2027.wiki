@@ -36,7 +36,7 @@ A saída fica em `saida/<categoria>-<data>/artefato.<ext>` e `relatorio.json`. O
 | `diagramas` | SVG compilado de Mermaid, D2 ou Graphviz | svg |
 | `icones` | SVG e sprite | svg |
 | `ilustracao-imagem` | Prompt de imagem e composição | nenhum |
-| `video-motion` | HyperFrames ou Remotion | nenhum |
+| `video-motion` | HyperFrames, Remotion ou cena em cinco partes, com storyboard | nenhum |
 | `apresentacoes` | Slides em HTML | css |
 
 Cada categoria tem `README.md` (método, critérios, ferramentas), `categoria.json` e três prompts em `prompts/` (planejar, gerar, revisar).

@@ -5,8 +5,8 @@
 O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas que impressionam:
 
 - **Algoritmos:** cor no limite do gamut, tipografia em escala dramática, molas de movimento, layout de painel denso e decisões de visualização pelo volume de dados.
-- **Skills:** seis skills prontas para instalar no agente.
-- **Orientações:** 19 guias, destilados dos cursos [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding) e [Claude Sheets, Whiteboards e Data](https://alexandrecaramaschi.com/educacao/claude-sheets-whiteboards-data).
+- **Skills:** sete skills prontas para instalar no agente.
+- **Orientações:** 22 guias, destilados dos cursos [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), [Claude Sheets, Whiteboards e Data](https://alexandrecaramaschi.com/educacao/claude-sheets-whiteboards-data) e [Vídeo com IA](https://alexandrecaramaschi.com/educacao/video-com-ia-claude-code-codex-elevenlabs).
 - **Stack:** completa e moderna, em 11 camadas, com as versões já conferidas.
 - **Receitas:** os 46 códigos práticos do curso de frontends e os 54 prompts da galeria de formatos visuais.
 
@@ -25,6 +25,7 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 | Construir cena 3D, orquestrador ou grafo | [Cenas e grafos](Cenas-e-Grafos) |
 | Tirar a cara de IA de uma tela | [Direção de arte e cara de IA](Direcao-de-Arte-e-Cara-de-IA) |
 | Fazer infográfico, roadmap, funil, quadro ou planilha visual | [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros) |
+| Dirigir vídeo, storyboard, cena gerada e legenda | [Vídeo exuberante](Video-Exuberante) |
 | Gerar com o pipeline multi-LLM | [Categorias e pipeline](Categorias-e-Pipeline) |
 | Ler o conhecimento do curso por tema | [Orientações do curso](Orientacoes-do-Curso) |
 | Acrescentar algo ao repositório | [Contribuir](Contribuir) |
@@ -33,12 +34,12 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 
 | Item | Quantidade |
 |---|---|
-| Guias de orientação | 19, cobrindo os 35 capítulos de frontends e os 12 de Sheets, Whiteboards e Data |
-| Módulos de algoritmo | 16, funções puras sem dependência |
-| Skills de agente | 6 |
+| Guias de orientação | 22, cobrindo os cursos de frontends, de Sheets, Whiteboards e Data e de vídeo com IA |
+| Módulos de algoritmo | 17, funções puras sem dependência |
+| Skills de agente | 7 |
 | Categorias do pipeline | 15 |
 | Bibliotecas catalogadas | 159 (146 do curso e 13 do bônus) |
 | Camadas da stack | 11 |
-| Receitas | 46 códigos e 54 prompts de formatos visuais |
+| Receitas | 46 códigos de frontend, 54 prompts de formatos visuais e 20 códigos de vídeo |
 | Formatos visuais | 18 |
-| Testes | 41, sem chamada de rede |
+| Testes | 48, sem chamada de rede |

@@ -38,6 +38,14 @@ Os 35 capítulos do curso [Frontends com Vibecoding](https://alexandrecaramaschi
 | `18-quadros-whiteboards-e-mapas-visuais.md` | 1, 2, 5, 6 e 9 | Calendário editorial em 5 raias, retrospectiva, mapa de GEO, cartão de 5 campos |
 | `19-galeria-de-18-formatos-visuais.md` | 12 | Os 18 formatos, prompt em seis blocos, escala tipográfica e paleta da galeria |
 
+## Curso Vídeo com IA: Claude Code, Codex e ElevenLabs
+
+| Guia | Capítulos | Destaques |
+|---|---|---|
+| `20-direcao-visual-de-video-storyboard-e-cena.md` | 1, 3, 6, 10 e 11 | Amostra de 20 s, gerador por tipo de cena, storyboard de 6 painéis, miniatura, cena em cinco partes |
+| `21-montagem-legenda-formatos-e-revisao-visual.md` | 12, 13, 14, 17 e 20 | Corte por pausa, vertical pelo rosto, legenda acesa, rubrica de seis defeitos, ffmpeg |
+| `22-video-programatico-remotion-e-hyperframes.md` | 19, 21, 22 e 23 | Escala pela largura, entrada escalonada, cena como página web, ciclo de prévia |
+
 ## Onde a lente exuberante mudou o curso
 
 - No briefing, a parte de acessibilidade virou **ousadia**.

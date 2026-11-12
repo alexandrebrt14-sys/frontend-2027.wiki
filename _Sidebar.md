@@ -17,6 +17,7 @@
 - [Cenas e grafos](Cenas-e-Grafos)
 - [Direção de arte e cara de IA](Direcao-de-Arte-e-Cara-de-IA)
 - [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros)
+- [Vídeo exuberante](Video-Exuberante)
 - [Orientações do curso](Orientacoes-do-Curso)
 
 **Manter**

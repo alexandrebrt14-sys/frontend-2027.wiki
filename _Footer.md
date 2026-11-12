@@ -1,0 +1,1 @@
+Exuberância e profundidade tecnológica em visual, layout e design. Base de conhecimento: curso [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), revisão de 26/10/2026.

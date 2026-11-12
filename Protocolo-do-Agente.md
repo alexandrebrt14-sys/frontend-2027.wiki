@@ -31,7 +31,7 @@ O repositório foi preparado para que um agente leia em camadas e gaste contexto
 ## Proibido por padrão
 
 - **Cor:** azul-violeta de fábrica (`#3b82f6`, `from-indigo-500 to-purple-500`), creme com terracota e quase-preto com verde-ácido.
-- **Tipografia:** Inter sozinha.
+- **Tipografia:** Inter sozinha, qualquer fonte só de sistema, título de herói (120 a 168 px) em página de leitura, título com mais de duas linhas, parágrafo justificado ou hifenizado.
 - **Componentes e layout:** cartões com o mesmo raio e a mesma sombra, e herói centralizado com três cartões.
 - **Decoração:** eyebrow em caixa alta espaçada, ponto médio decorativo e seta no fim do botão.
 - **Texto:** "Eleve", "Desbloqueie", "Transforme".

@@ -9,9 +9,15 @@ Entrada normal: um link
   diagnosticar <url> [--paginas 5] [--json]  abre a página ou portal no Chromium, segue os links e
                                          diagnostica dez áreas (cor, tipografia, layout, fluxos, dados,
                                          movimento, profundidade, CSS moderno, desempenho, consistência)
-  evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--publicar cmd] [--executar]
-                                         diagnóstico + plano fixo de 5 waves incrementais + rodada final;
-                                         com --executar roda o agente no repo, builda, publica e revisa
+  mapa <pasta> [--json]                  mapa factual do código: stack, scripts, rotas, componentes, tokens,
+                                         fontes, design system, git, lacunas e próximos passos (só leitura)
+  evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--previa cmd] [--publicar cmd]
+          [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--git cmd]
+          [--ousadia 1..3] [--semente n] [--executar]
+                                         mapa do repo + diagnóstico + plano fixo de 5 waves + rodada final;
+                                         com --executar roda o agente no repo, builda (dois reparos, depois
+                                         reverte), publica a prévia por wave e a produção uma vez no fim,
+                                         espera a sentinela e mede de novo. --revisor só quando o dono pedir.
 
 Entrada para agentes:
   waves "<pedido>" [--wave n] [--janela 24000] [--repo pasta] [--json]
@@ -31,6 +37,8 @@ fundamentos:
   display [--hero 168] [--razao aurea|oitava|sexta-menor] [--vars]
   tipografia [--base 16,18] [--razao terca-menor,terca-maior]
   mola [--tipo suave|firme|elastica|explosiva|pesada]
+  assinatura [--perfil landing|vitrine|portal|painel|aplicativo|leitura] [--ousadia 1..3] [--semente n] [--tecnicas]
+                                         assinatura do herói e técnicas de apoio pelas referências de vanguarda; --tecnicas lista o catálogo
 
 layout:
   painel <itens.json> [--largura 1440]   bento de 12 colunas, CSS e densidade

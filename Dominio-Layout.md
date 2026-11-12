@@ -2,7 +2,7 @@
 
 **Como a página se organiza, se navega e se adapta da tela larga ao celular?**
 
-Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md). 16 decisões, 4 módulos, 6 guias, 10 receitas.
+Domínio `layout`. Entra no plano quando o pedido o aciona. Skill: [`layout-e-navegacao`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/layout-e-navegacao/SKILL.md). 17 decisões, 4 módulos, 6 guias, 10 receitas.
 
 Gatilhos que acionam o domínio: pagina, landing, site, layout, grade, grid, bento, menu, navegacao, abas, paginacao, sumario, componente, formulario, celular, mobile, cabecalho, rodape, paleta de comandos, botao, cta, chamada para acao, call to action, hero , home , portfolio, institucional, dropdown, toast, input, modal, variante, tooltip, tabs, select, design system, catalogo de componentes, card de produto, blog, e-commerce, loja virtual, conversao, landing page, heroi, prova social, gatilho mental, gatilhos, escassez, urgencia, preco, tabela de planos, pricing, quiz, calculadora, whatsapp, barra fixa, popup, faq, pagina de agradecimento, taxa de conversao, oferta, depoimento, marketing.
 
@@ -10,20 +10,21 @@ Gatilhos que acionam o domínio: pagina, landing, site, layout, grade, grid, ben
 
 1. Escolher a forma da navegação pelo número de destinos — `navForm`
 2. Montar a grade: bento de 12 colunas para painel, grade pelo contêiner para cartões — `bentoLayout` — `node src/cli.mjs painel itens.json`
-3. Definir cada botão: elemento (botão ou link), nível na hierarquia, tamanho, dez estados e rótulo com verbo e objeto — `buttonElement`
-4. Dar paleta de comandos e estado na URL quando houver muitos destinos ou filtros — `commandSearch`
-5. Guiar a leitura longa com sumário que acompanha a rolagem — `scrollSpyPick`
-6. Limitar o tour a 3 passos e menos de 30 s — `tourCheck`
-7. Montar a sequência de seções da landing pela oferta, pelo nível de consciência e pelo canal — `landingAnatomy`
-8. Compor o herói na ordem headline, subheadline, CTA, prova e mídia, visível em 390 e 1440 px — `heroSpec`
-9. Contar, posicionar e colorir os CTAs, com barra fixa no celular — `ctaPlan`
-10. Escolher 3 a 4 gatilhos mentais com componente, evidência e o que desgasta a marca — `persuasionLayer`
-11. Distribuir a prova social por tipo, posição e densidade — `socialProofPlan`
-12. Dimensionar o formulário: campos, etapas, inline ou modal, WhatsApp, quiz ou calculadora — `formPlan`
-13. Montar a tabela de planos com um destaque, âncora e alternância mensal e anual — `pricingTable`
-14. Preparar a página para ser citada por motores generativos: resposta no topo, FAQ e schema.org — `geoReadiness`
-15. Desenhar o pós-conversão: agradecimento, próximos passos e continuação por e-mail e WhatsApp — `postConversion`
-16. Pontuar a conversão da página por eixo e comparar com a mediana do setor (só sugere) — `conversionAudit`
+3. Emitir a marcação do bento pelo contrato do CSS gerado (data-id), nunca grid-area à mão — `bentoHtml`
+4. Definir cada botão: elemento (botão ou link), nível na hierarquia, tamanho, dez estados e rótulo com verbo e objeto — `buttonElement`
+5. Dar paleta de comandos e estado na URL quando houver muitos destinos ou filtros — `commandSearch`
+6. Guiar a leitura longa com sumário que acompanha a rolagem — `scrollSpyPick`
+7. Limitar o tour a 3 passos e menos de 30 s — `tourCheck`
+8. Montar a sequência de seções da landing pela oferta, pelo nível de consciência e pelo canal — `landingAnatomy`
+9. Compor o herói na ordem headline, subheadline, CTA, prova e mídia, visível em 390 e 1440 px — `heroSpec`
+10. Contar, posicionar e colorir os CTAs, com barra fixa no celular — `ctaPlan`
+11. Escolher 3 a 4 gatilhos mentais com componente, evidência e o que desgasta a marca — `persuasionLayer`
+12. Distribuir a prova social por tipo, posição e densidade — `socialProofPlan`
+13. Dimensionar o formulário: campos, etapas, inline ou modal, WhatsApp, quiz ou calculadora — `formPlan`
+14. Montar a tabela de planos com um destaque, âncora e alternância mensal e anual — `pricingTable`
+15. Preparar a página para ser citada por motores generativos: resposta no topo, FAQ e schema.org — `geoReadiness`
+16. Desenhar o pós-conversão: agradecimento, próximos passos e continuação por e-mail e WhatsApp — `postConversion`
+17. Pontuar a conversão da página por eixo e comparar com a mediana do setor (só sugere) — `conversionAudit`
 
 ## Como a skill conduz
 
@@ -100,6 +101,10 @@ A cor, os estados derivados, o raio e o movimento do botão ficam no domínio `f
 
 Landing page: a ordem das seções, os pontos de CTA, a prova, o formulário, o preço, a camada de gatilhos e a auditoria vêm de `conversao.mjs` (`landingAnatomy`, `heroSpec`, `ctaPlan`, `persuasionLayer`, `formPlan`, `pricingTable`, `geoReadiness`, `conversionAudit`) e do guia 42; o texto vem de `escrita.mjs`. No máximo 2 gatilhos visíveis por tela, cada um com dado real.
 
+### Contrato da grade
+
+O CSS gerado por `bentoCss` espera `data-id` em cada peça: emita a marcação com `bentoHtml`, nunca `grid-area` à mão. Sobreposição entre irmãos é lacuna de severidade 3 na auditoria da tela. Página de leitura cabe em 5 a 15 seções e até 14 mil px (faixa das referências); acima de 21 mil é página-muro. Transição entre páginas e seções que encaixam (`scroll-snap-type: y proximity`) são apoios do guia 44 de fundamentos, sempre com reserva.
+
 ### Boa escrita
 
 Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reservar aula", não "Clique aqui"). Título de seção que já diz a mensagem do bloco vale mais que "Contexto" (`ctaLabel`, `headlineVariants`).
@@ -112,7 +117,7 @@ Rótulo de botão e de menu abre com verbo e objeto, em 2 a 4 palavras ("Reserva
 
 | Módulo | O que faz | Funções |
 |---|---|---|
-| [`layout/bento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/bento.mjs) | Layout grids: dense dashboard bento packed on 12 columns with a density score, and the card grid that follows the container width. | `PEGADAS`, `bentoLayout`, `bentoCss`, `densityScore`, `containerBento` |
+| [`layout/bento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/bento.mjs) | Layout grids: dense dashboard bento packed on 12 columns with a density score, and the card grid that follows the container width. | `PEGADAS`, `bentoLayout`, `bentoCss`, `bentoHtml`, `densityScore`, `containerBento` |
 | [`layout/navegacao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/navegacao.mjs) | Navigation: form by number of destinations, batch per load, mega menu delay, command palette, URL state, reading time, scroll-spy and reading map, product tour. | `navForm`, `batchSize`, `MEGA_MENU_ATRASO_MS`, `commandScore`, `commandSearch`, `validateUrlState`, `readingMinutes`, `LIMIARES_SCROLL_SPY`, `scrollSpyPick`, `CONCLUSAO_TOUR`, `tourCheck`, `readingMapEnabled`, `RESUMO_ACIMA_DE_PALAVRAS` |
 | [`layout/botoes.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/botoes.mjs) | Buttons as components (leadlovers2026 buttons guide): element by situation, size scale and icon by height, 24 px circle test, enlarged touch area, one primary per region, state scan of the markup, | `buttonElement`, `TAMANHOS_BOTAO`, `PISOS_TOQUE`, `iconForHeight`, `target24Check`, `touchArea`, `HIERARQUIA_BOTAO`, `hierarchyCheck`, `ESTADOS_BOTAO`, `auditButtonMarkup`, `submitMachine`, `labelCheck`, `emailButtonHtml`, `ATRASOS_DICA_MS` |
 | [`layout/conversao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/layout/conversao.mjs) | Landing pages, persuasion and conversion (five geo-orchestrator researches, 12/11/2026). Pure functions, no dependencies. They decide structure, position, proof, offer, trigger and form; | `OFERTAS`, `VIEWPORTS`, `CONSCIENCIA`, `landingAnatomy`, `heroSpec`, `ctaPlan`, `TRIGGERS`, `persuasionLayer`, `socialProofPlan`, `formPlan`, `pricingTable`, `exitAndTiming`, `geoReadiness`, `postConversion`, `BENCHMARKS_2026`, `benchmarkSetor`, `conversionAudit` |

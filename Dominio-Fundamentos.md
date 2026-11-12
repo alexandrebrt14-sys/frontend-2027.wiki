@@ -2,25 +2,27 @@
 
 **Que cor, tipografia, tokens, movimento e ícones dão potência à peça?**
 
-Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md). 13 decisões, 8 módulos, 7 guias, 6 receitas.
+Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md). 15 decisões, 9 módulos, 8 guias, 7 receitas.
 
-Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro.
+Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro, assinatura, vanguarda, letreiro, marquee, cursor, preloader, scroll-snap, fonte variavel, som de interface.
 
 ## Decisões em ordem
 
 1. Gerar a paleta no limite do gamut, com harmonia, malha de gradiente e brilho — `vividPalette` — `node src/cli.mjs vibrante --matiz <h> --esquema neon --vars`
-2. Gerar a escala display com herói de 120 a 168 px e tracking negativo — `displayScale` — `node src/cli.mjs display --hero 168 --vars`
-3. Levar cor, tipografia, raio e espaço para tokens no @theme do Tailwind 4 — `designTokensToTheme`
-4. Dar a cada movimento a duração do seu papel e uma curva (mola ou bezier em linear()) — `durationFor` — `node src/cli.mjs mola --tipo elastica`
-5. Escalonar entradas pelo perfil (interface ou painel) — `stagger`
-6. Ligar revelação, profundidade e scrub à rolagem — `parallaxCss`
-7. Escolher entrega e traço dos ícones — `iconDelivery`
-8. Derivar da marca os estados, o rótulo legível, o raio e o movimento dos botões — `buttonStateTokens`
-9. Escolher os recursos de plataforma de 2026 que entram e a reserva de cada um, pelo selo Baseline — `platformAdoption`
-10. Emitir o bloco @supports com a reserva de cada recurso novo — `progressiveCss`
-11. Escalonar a entrada de irmãos em CSS puro com sibling-index() — `staggerCss`
-12. Título de pôster que preenche a largura com text-fit — `textFitHero`
-13. Variar posição e rotação de elementos com random() — `randomScatterCss`
+2. Gerar a escala display pelo tipo: herói de 120 a 168 px numa peça de uma linha; página de leitura com título de 48 a 96 px e seções até 48 px, pela coluna — `displayScale` — `node src/cli.mjs display --hero 168 --vars`
+3. Escolher a família display e a de texto pelo tom e pela ousadia, usando o que o projeto já carrega; nunca só fonte de sistema — `fontPairing`
+4. Levar cor, tipografia, raio e espaço para tokens no @theme do Tailwind 4 — `designTokensToTheme`
+5. Dar a cada movimento a duração do seu papel e uma curva (mola ou bezier em linear()) — `durationFor` — `node src/cli.mjs mola --tipo elastica`
+6. Escalonar entradas pelo perfil (interface ou painel) — `stagger`
+7. Ligar revelação, profundidade e scrub à rolagem — `parallaxCss`
+8. Escolher a assinatura de movimento do herói e duas a quatro técnicas de apoio pelas referências de vanguarda, pelo perfil e pela ousadia, cada uma com reserva — `signaturePlan` — `node src/cli.mjs assinatura --perfil landing --ousadia 3`
+9. Escolher entrega e traço dos ícones — `iconDelivery`
+10. Derivar da marca os estados, o rótulo legível, o raio e o movimento dos botões — `buttonStateTokens`
+11. Escolher os recursos de plataforma de 2026 que entram e a reserva de cada um, pelo selo Baseline — `platformAdoption`
+12. Emitir o bloco @supports com a reserva de cada recurso novo — `progressiveCss`
+13. Escalonar a entrada de irmãos em CSS puro com sibling-index() — `staggerCss`
+14. Título de pôster que preenche a largura com text-fit — `textFitHero`
+15. Variar posição e rotação de elementos com random() — `randomScatterCss`
 
 ## Como a skill conduz
 
@@ -78,9 +80,21 @@ Use as categorias `tokens-tema`, `movimento` e `icones`: `node src/cli.mjs gerar
 
 Os tokens de tom valem para o texto: um verbo por rótulo, uma exclamação por tela no máximo, sem travessão em série nem tríade de slogan. Cada estado (vazio, erro, carregando, sucesso) tem título e apoio no padrão "o que aconteceu + o que fazer", sem culpa (`microcopySet`).
 
+### Tipo pelo uso
+
+- `displayScale({ tipo: 'leitura', coluna })` para página que se lê: título de 48 a 96 px, seções até 48 px, nenhum título em mais de duas linhas. `tipo: 'heroi'` (120 a 168 px) só para uma linha de até três palavras.
+- `fontPairing({ tom, ousadia, disponiveis })` escolhe display, texto e mono; o que o host já carrega vence. Só fonte de sistema é lacuna de severidade 3; Inter nunca sozinha.
+- Parágrafo à esquerda, sem `hyphens: auto`, 60 a 75 caracteres por linha, 14 a 21 px: faixa das referências (guia 43 de qualidade).
+
+### Assinatura de vanguarda
+
+- `signaturePlan({ perfil, ousadia, semente, presentes })` escolhe a assinatura do herói (cena WebGL fixa, Rive, vídeo, narrativa fixa, tema por rolagem ou tipografia brutal) e dois a quatro apoios (fonte variável em movimento, título revelado por linha, transição de página, snap, letreiro, cursor, máscaras, som, atalhos) entre as 18 técnicas medidas nas referências de vanguarda (Lusion, Unseen, basement.studio, Rive, Runway, Framer, Arc, Daylight, Dropbox Brand, Linear), cada uma com peso, cuidado e reserva. `node src/cli.mjs assinatura --perfil landing --ousadia 3 --semente 7`; `--tecnicas` lista o catálogo.
+- O que a tela já tem fica e se aprofunda; o que entra respeita o perfil (nada de rolagem virtual, cursor ou abertura com progresso em painel, aplicativo ou leitura) e o orçamento de peso dos apoios.
+- `node src/cli.mjs tela <url>` devolve o eixo `assinatura` e a lista `faltam`, ordenada pelo uso nas referências. Guia 44 traz as dez medições e as regras; a receita `assinatura-de-vanguarda.md` traz o código de cada técnica.
+
 ### Profundidade
 
-`orientacoes/fundamentos/README.md`. Os principais são o 03 (tokens e CSS moderno), o 07 (movimento) e o 05 (ícones). Receitas: `receitas/fundamentos/`, com Tailwind, ícones e CSS moderno.
+`orientacoes/fundamentos/README.md`. Os principais são o 03 (tokens e CSS moderno), o 07 (movimento), o 44 (assinatura pelas referências de vanguarda) e o 05 (ícones). Receitas: `receitas/fundamentos/`, com Tailwind, ícones e CSS moderno.
 
 ## Módulos
 
@@ -88,10 +102,11 @@ Os tokens de tom valem para o texto: um verbo por rótulo, uma exclamação por 
 |---|---|---|
 | [`fundamentos/cor.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/cor.mjs) | Color math: hex parsing, luminance and contrast ratio, OKLCH <-> sRGB, gamut edge, OKLab distance. OKLCH (L 0..1, C >= 0, h in degrees) to linear sRGB, Björn Ottosson matrices. | `hexToRgb`, `rgbToHex`, `relativeLuminance`, `contrastRatio`, `inSrgbGamut`, `oklchToHex`, `maxChroma`, `oklchCss`, `hexToOklab`, `deltaEOK` |
 | [`fundamentos/paleta.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/paleta.mjs) | Palettes: tonal and vivid scales, harmonies, gradients and glow, categorical series, status and series hues, neighbor distance check and the gallery palette. Every color comes out as OKLCH CSS and hex. | `tonalScale`, `categoricalSeries`, `paletteToCss`, `vividColor`, `vividScale`, `ESQUEMAS`, `harmony`, `vividPalette`, `linearGradient`, `mulberry32`, `meshGradient`, `glow`, `vividPaletteToCss`, `paletteNeighbors`, `statusPalette`, `seriesHues`, `PALETA_GALERIA`, `mixHex`, `buttonStateTokens`, `readableLabel`, `brandForLabel` |
-| [`fundamentos/tipografia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tipografia.mjs) | Typography: one ratio table, one fluid clamp, the body scale and the dramatic display scale, with line height, tracking and weight that follow the size. | `RAZOES`, `fluidClamp`, `lineHeightFor`, `trackingFor`, `weightFor`, `fluidScale`, `displayScale`, `sizeContrast`, `displayScaleToCss` |
+| [`fundamentos/tipografia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tipografia.mjs) | Typography: one ratio table, one fluid clamp, the body scale and the dramatic display scale, with line height, tracking and weight that follow the size. | `RAZOES`, `fluidClamp`, `lineHeightFor`, `trackingFor`, `weightFor`, `fluidScale`, `displayScale`, `FONTES_DISPLAY`, `fontPairing`, `sizeContrast`, `displayScaleToCss` |
 | [`fundamentos/tokens.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tokens.mjs) | Tokens and CSS architecture: DTCG aliases, DESIGN.md to Tailwind 4 @theme, cascade winner, Baseline adoption policy and the cost of hand-written states. | `resolveDtcg`, `designTokensToTheme`, `cascadeWinner`, `baselinePolicy`, `derivedStatesCost`, `RAIO_POR_TOM`, `RAIO_POR_TAMANHO`, `buttonRadius`, `ESCALA_EXPRESSIVE`, `buttonTokensCss` |
 | [`fundamentos/movimento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/movimento.mjs) | Motion: durations by role, easing curves, springs and cubic-bezier sampled into CSS linear(), choreography and the single stagger used by interface, dashboards and video. | `CURVAS`, `durationMs`, `transition`, `springSamples`, `springEasing`, `MOLAS`, `ORCAMENTO_MS`, `durationFor`, `choreograph`, `cubicBezier`, `bezierToLinear`, `actionPanelMotion`, `PERFIS_ESCALONAMENTO`, `stagger`, `durationCheck`, `MOVIMENTO_BOTAO`, `buttonMotionCheck` |
 | [`fundamentos/rolagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/rolagem.mjs) | Scroll: reveal and progress with scroll-driven animations, five-layer parallax, contact-sheet points and the exponential scrub used when motion follows the scroll. | `scrollRevealCss`, `scrollProgressCss`, `CAMADAS_PROFUNDIDADE`, `parallaxCss`, `PONTOS_CAPTURA_ROLAGEM`, `scrubStep`, `scrubSettleSeconds`, `ATRASOS_SCRUB`, `scrubDelay`, `scrubDelayForRole` |
+| [`fundamentos/assinatura.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/assinatura.mjs) | Signature of motion by the vanguard references: the ten studios and product sites the owner holds as the bar for motion and depth (Lusion, Unseen, basement.studio, Rive, Runway, Framer, Arc, Daylight, | `PERFIS_ASSINATURA`, `TECNICAS`, `tecnicaPorId`, `techniquesOnScreen`, `techniqueUsage`, `eligibleTechniques`, `compareTechniques`, `signaturePlan`, `techniquesTable` |
 | [`fundamentos/icones.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/icones.mjs) | Icons: stroke by size, delivery by count, sprite gate and SVGO settings, label matrix, brand icon files, maskable safe zone, emoji per channel and two-tone area. | `strokeForSize`, `iconDelivery`, `spriteGate`, `SVGO_SPRITE`, `symbolsKept`, `iconLabel`, `ARQUIVOS_ICONE_MARCA`, `maskableSafe`, `EMOJI_POR_CANAL`, `emojiCheck`, `twoToneCheck` |
 | [`fundamentos/plataforma.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/plataforma.mjs) | Web platform 2026: catalog of 15 resources with per-engine support, Baseline seal, usage and fallback, plus generators that emit each feature behind @supports with a deterministic fallback. | `RECURSOS_PLATAFORMA_2026`, `platformFeature`, `platformAdoption`, `progressiveCss`, `staggerCss`, `textFitHero`, `randomScatterCss` |
 
@@ -110,16 +125,18 @@ Os tokens de tom valem para o texto: um verbo por rótulo, uma exclamação por 
 | principal | [Identidade: tokens, CSS moderno e DESIGN.md](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/03-identidade-tokens-css-moderno.md) | curso Frontends com Vibecoding, capítulo 7 (revisão de 26/10/2026), com os códigos práticos de CSS moderno e de React com Tailwind do mesmo curso. |
 | complementar | [Tailwind do leadlovers2026: @theme, tokens, tema, plataforma e sites densos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/32-tailwind-leadlovers.md) | guia Tailwind do leadlovers2026, brasilgeo.ai/leadlovers2026/design/tailwind/ (2026). |
 | principal | [Movimento, assinatura e rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/07-movimento-assinatura-e-rolagem.md) | curso Frontends com Vibecoding, capítulos 12 e 14 (revisão de 26/10/2026). |
+| principal | [Assinatura de movimento pelas referências de vanguarda](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/44-assinatura-pelas-referencias-de-vanguarda.md) | curso Frontends com Vibecoding, capítulos 12 e 14 (movimento e assinatura), com a medição no Chromium em 12/11/2026 dos dez sites da segunda lista do dono (Lusion, Unseen, basement.studio, Rive, Runway, Framer, Arc, Daylight, Dropbox Brand e Linear). |
 | principal | [Ícones, ilustração e identidade visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/05-icones-e-ilustracao.md) | curso Frontends com Vibecoding, capítulo 9 (revisão de 26/10/2026). |
 | complementar | [Ícones do leadlovers2026: coleções, grade, sprite, favicon, emoji e estados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) | guia Ícones do leadlovers2026, brasilgeo.ai/leadlovers2026/design/icones/ (2026). Orientação complementar a `orientacoes/fundamentos/05-icones-e-ilustracao.md`; código em `receitas/fundamentos/icones-leadlovers.md`. |
 | complementar | [Botões do leadlovers2026: cor, tokens, forma, movimento e tendências](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/36-botoes-visual-e-movimento-leadlovers.md) | guia Botões do leadlovers2026, brasilgeo.ai/leadlovers2026/design/botoes/ (2026). |
 | complementar | [Plataforma web 2026: CSS novo, imagem e 3D com reserva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/38-plataforma-web-2026.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026), com links para os anúncios oficiais. |
 
-## Receitas (6)
+## Receitas (7)
 
 Índice em [`receitas/fundamentos/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/README.md):
 
 - [`animacao-midia-moderna.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/animacao-midia-moderna.txt)
+- [`assinatura-de-vanguarda.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/assinatura-de-vanguarda.md)
 - [`botoes-visual-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/botoes-visual-leadlovers.md)
 - [`css-moderno-tailwind.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/css-moderno-tailwind.txt)
 - [`icones-leadlovers.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/icones-leadlovers.md)

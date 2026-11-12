@@ -15,7 +15,7 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 5. Medir a tela renderizada em 390 e 1440 px: cor viva, escala, profundidade, movimento e quadros por segundo — `auditRenderedExuberance` — `node src/cli.mjs tela <arquivo.html>`
 6. Mapear o repositório alvo antes da wave 1: stack, rotas, componentes, tokens, fontes e scripts — `node src/cli.mjs mapa <pasta>`
 7. Diagnosticar um site pelo link em dez áreas e montar o plano de cinco waves incrementais mais a rodada final — `node src/cli.mjs evoluir <url>`
-8. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, justificado, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
+8. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
 9. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
 10. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
 
@@ -50,7 +50,7 @@ Dois princípios: "Quem escreve não corrige a própria prova" (o veredito da wa
 3. **Decisões.** Resolva as decisões da wave na ordem, chamando a função indicada (importe de `src/algoritmos/index.mjs`) ou o comando de linha. Cada resultado alimenta a decisão seguinte: a paleta entra nos tokens, a escala no herói, o tamanho na peça.
 4. **Profundidade sob demanda.** Abra um guia de `orientacoes/<dominio>/` só quando a decisão pedir número ou receita que a skill não traz. Abra as receitas de `receitas/<dominio>/` só para copiar código pronto.
 5. **Geração.** Use `node src/cli.mjs gerar <categoria> --brief briefing.md --simular` para ver modelos e custo, e depois sem `--simular`. Ou implemente direto no projeto com a stack de `stacks/exuberante.json`.
-6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Para HTML, rode também `node src/cli.mjs tela <url servida ou prévia>`, que captura 390 e 1440 px no Chromium e mede, antes da cor, a composição (sobreposição, título com mais de duas linhas, justificado, fonte de sistema, texto cortado, página-muro, mídia na tela) pelas faixas das dez referências de produto, depois cor viva, escala, profundidade, movimento e quadros por segundo, e por fim a assinatura: quais das 18 técnicas das dez referências de vanguarda a tela tem (`presentes`) e quais faltam, por uso nas referências. Meça no host de verdade (bundle, especificidade e tema), nunca com CSS solto. Use `auditar-css` e `auditar-svg` quando houver CSS ou SVG, e `auditButtonCss` e `auditButtonMarkup` quando houver botões. Aplique as sugestões; nada bloqueia.
+6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Para HTML, rode também `node src/cli.mjs tela <url servida ou prévia>`, que captura 390 e 1440 px no Chromium e mede, antes da cor, a composição (sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro, mídia na tela) pelas faixas das dez referências de produto, depois cor viva, escala, profundidade, movimento e quadros por segundo, e por fim a assinatura: quais das 18 técnicas das dez referências de vanguarda a tela tem (`presentes`) e quais faltam, por uso nas referências. Meça no host de verdade (bundle, especificidade e tema), nunca com CSS solto. Use `auditar-css` e `auditar-svg` quando houver CSS ou SVG, e `auditButtonCss` e `auditButtonMarkup` quando houver botões. Aplique as sugestões; nada bloqueia.
 7. **Crítica com print, obrigatória.** Capture topo, meio e fim em 1440 e 390 px no host real e leia as capturas antes de abrir o PR; uma grade quebrada ou um título em quatro linhas não passa pela nota, passa pelo olho. Compare com o briefing, acrescente uma ousadia e retire um enfeite.
 
 ### Escolha da categoria quando o plano hesitar
@@ -65,7 +65,7 @@ As fronteiras ficam em `TAXONOMIA.md`. As mais comuns:
 ### Proibido por padrão
 
 - **Cor:** azul-violeta de fábrica (`#3b82f6`, `from-indigo-500 to-purple-500`), creme com terracota e quase-preto com verde-ácido.
-- **Tipografia:** Inter sozinha, qualquer fonte só de sistema, título de herói (120 a 168 px) em página de leitura, título com mais de duas linhas, parágrafo justificado ou hifenizado.
+- **Tipografia:** Inter sozinha, qualquer fonte só de sistema, título de herói (120 a 168 px) em página de leitura, título com mais de duas linhas, parágrafo sem justificar (todo texto corrido leva `text-align: justify` com `hyphens: auto`: regra do dono, 12/11/2026).
 - **Componentes e layout:** cartões com o mesmo raio e a mesma sombra, e herói centralizado com três cartões.
 - **Decoração:** eyebrow em caixa alta espaçada, ponto médio decorativo e seta no fim do botão.
 - **Texto:** "Eleve", "Desbloqueie", "Transforme".

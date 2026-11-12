@@ -19,6 +19,7 @@
 - [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros)
 - [Vídeo exuberante](Video-Exuberante)
 - [Iteração visual dirigida](Iteracao-Visual-Dirigida)
+- [Pacote de peças](Pacote-de-Pecas)
 - [Orientações do curso](Orientacoes-do-Curso)
 
 **Manter**

@@ -54,6 +54,14 @@ Os 35 capítulos do curso [Frontends com Vibecoding](https://alexandrecaramaschi
 | `24-astra-direcao-de-arte-imagem-e-colecao.md` | 11 a 16 | Ficha de direção, fotografia em cinco elementos, edição em quatro passos, coleção, entrega editável |
 | `25-astra-movimento-3d-jogo-video-e-painel.md` | 17 a 24, 29 a 31 | Painel de ação, profundidade em camadas, 3D pela pergunta, Blender, jogo, filme, painel, portfólio |
 
+## Curso NotebookLM: criar conteúdo
+
+| Guia | Capítulos | Destaques |
+|---|---|---|
+| `26-notebooklm-estilos-slides-e-video.md` | 10, 11, 13 e 14 | Pedido por formato, texto na tela por quadro, deck de até 10 slides com títulos afirmativos, seis vereditos de slide |
+| `27-notebooklm-infografico-mapa-mental-carrossel-e-cards.md` | 15, 16, 26 e 27 | Microtexto, fonte mínima no feed, carrossel 1080, cards, capas, legendas, cortes e folha de quadros |
+| `28-notebooklm-peca-principal-derivados-e-distribuicao.md` | 8, 9, 22, 23 e 31 | Árvore de derivação, composição por canal, identidade de série, pacote final |
+
 ## Onde a lente exuberante mudou o curso
 
 - No briefing, a parte de acessibilidade virou **ousadia**.

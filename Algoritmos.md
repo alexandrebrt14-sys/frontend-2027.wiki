@@ -157,6 +157,10 @@ Detalhes em [Vídeo exuberante](Video-Exuberante).
 
 Referências com papel, rodada de uma variável, nota de continuidade, seis funções de tipografia e cor, sete estados do fluxo, rubrica comparável, ficha de direção, prova de recorte, matriz de coleção, CSS de profundidade em cinco camadas, formato 3D pela pergunta, painel de ação com mola e ocupação. Detalhes em [Iteração visual dirigida](Iteracao-Visual-Dirigida).
 
+## `pecas-derivadas.mjs`: pacote do NotebookLM
+
+Limites de infográfico, fonte mínima para o feed, carrossel e fatias de infográfico, tamanhos de peça, velocidade de leitura da legenda, nota de clipe, folha de quadros, fundo desfocado, larguras de imagem, árvore de derivação, matiz de série, teto do deck, vereditos de slide e texto na tela. Detalhes em [Pacote de peças](Pacote-de-Pecas).
+
 ## Base herdada
 
 `cor.mjs`, `paleta.mjs`, `tipografia.mjs`, `movimento.mjs`, `auditoria-css.mjs` e `auditoria-svg.mjs` cuidam do básico:

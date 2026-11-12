@@ -4,7 +4,7 @@
 
 Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma.
+Gatilhos que acionam o domínio no `plano`: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint.
 
 ## Decisões em ordem
 
@@ -91,7 +91,7 @@ Editor de fluxo: `refuseConnection` recusa ciclo, duplicata e par proibido, e `i
 |---|---|---|---|
 | [`diagramas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/diagramas/README.md) | Diagramas de fluxo, arquitetura e processo | diagrama, arquitetura, c4, sequencia, mermaid, d2, er , estados | svg |
 | [`formatos-visuais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/formatos-visuais/README.md) | Formatos visuais: quadros, infográficos e diagramas de negócio | infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, blueprint, swimlane, raias, fluxograma | svg, exuberancia |
-| [`grafos-rede`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/grafos-rede/README.md) | Grafos, redes e fluxos vivos | grafo, rede, nos, entidades, conhecimento | exuberancia |
+| [`grafos-rede`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/grafos-rede/README.md) | Grafos, redes e fluxos vivos | grafo, rede, nos, entidades, conhecimento, conexoes, network, cluster, nos , rede de relacionamento, citacoes, layout de forca, centralidade | exuberancia |
 
 ## Guias
 

@@ -5,7 +5,7 @@ Requer Node 22 ou superior. Não há dependências para instalar.
 ```bash
 gh repo clone alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test                       # 83 testes, sem rede
+npm test                       # 100 testes, sem rede
 npm run skills                 # copia as 9 skills para ~/.claude/skills e remove as aposentadas
 npm run plano -- "Painel de mídia paga com 12 KPIs"
 ```
@@ -14,6 +14,7 @@ npm run plano -- "Painel de mídia paga com 12 KPIs"
 
 | Domínio | Comando | Saída |
 |---|---|---|
+| entrada | `waves "<pedido>" [--wave n] [--repo pasta]` | Trabalho em waves por etapa, cada uma na janela de contexto |
 | entrada | `plano "<pedido>" [--json]` | Domínios, categoria, skills, decisões em ordem, guias e comandos |
 | entrada | `taxonomia` e `dominio <id>` | Os nove domínios; o mapa de um domínio |
 | fundamentos | `vibrante --matiz 330 --esquema neon --vars` | Paleta no limite do gamut, malha de gradiente e brilho, em variáveis CSS |
@@ -26,6 +27,7 @@ npm run plano -- "Painel de mídia paga com 12 KPIs"
 | midia | `video --formato 9:16 --duracao 30` | Área segura, legenda, storyboard, exportação e revisão |
 | codigo | `stack --camadas base,movimento,3d-e-imersao` | Comandos npm |
 | qualidade | `exuberancia`, `auditar-css`, `auditar-svg` | Pontuação e sugestões; nada bloqueia |
+| qualidade | `tela <arquivo.html|url>` | Captura 390 e 1440 px no Chromium e mede o que foi pintado (Playwright opcional) |
 | pipeline | `categorias` e `gerar <categoria> --brief ...` | Geração com revisão cruzada e rodada de reforço |
 
 Todos os comandos rodam como `node src/cli.mjs <comando>`.

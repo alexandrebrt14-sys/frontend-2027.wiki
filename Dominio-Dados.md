@@ -4,7 +4,7 @@
 
 Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, serie, echarts, dados, relatorio de numeros.
+Gatilhos que acionam o domínio no `plano`: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica.
 
 ## Decisões em ordem
 
@@ -84,8 +84,8 @@ Domínio `dados`. Módulos: `src/algoritmos/dados/graficos.mjs`, `tabelas.mjs` e
 
 | Categoria | Título | Gatilhos | Portões |
 |---|---|---|---|
-| [`graficos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/graficos/README.md) | Gráficos e painéis de dados | grafico, serie, barra, linha, dispersao | nenhum |
-| [`paineis-densos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paineis-densos/README.md) | Painéis densos de dados | painel, dashboard, kpi, indicadores, cockpit, metricas | css, exuberancia |
+| [`graficos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/graficos/README.md) | Gráficos e painéis de dados | grafico, barra, linha, dispersao, chart, histograma, rosca, pizza, donut, plot, barras, heatmap, mapa de calor, echarts, sparkline, serie temporal, series temporais | nenhum |
+| [`paineis-densos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paineis-densos/README.md) | Painéis densos de dados | painel, dashboard, kpi, indicadores, cockpit, metricas, dash, okr, painel executivo, acompanhamento de indicadores, tempo real | css, exuberancia |
 
 ## Guias
 

@@ -4,7 +4,7 @@
 
 Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: 3d, three, webgl, cena 3d, imersivo, imersiva, realidade virtual, vr, fisica, robo, orquestrador, agentes, simulacao, particulas, blender.
+Gatilhos que acionam o domínio no `plano`: 3d, three, webgl, cena 3d, imersivo, imersiva, realidade virtual, vr, fisica, robo, orquestrador, agentes, simulacao, particulas, blender, showroom virtual, tour virtual, modelo 3d, orbit, shader, particula, three.js, threejs, cenario 3d.
 
 ## Decisões em ordem
 
@@ -12,6 +12,10 @@ Gatilhos que acionam o domínio no `plano`: 3d, three, webgl, cena 3d, imersivo,
 2. Escolher o formato 3D e o caminho de imersão pela pergunta — `explore3d`
 3. Escolher o tier do canvas e respeitar o orçamento de quadro — `canvasTier`
 4. Organizar palco do orquestrador, paralelismo e raias de agentes — `stageLayout`
+5. Escolher o backend de renderização (WebGPU com TSL ou WebGL 2) e o pós-processamento dentro de metade do quadro — `chooseRenderBackend`
+6. Dimensionar Gaussian Splatting por tier (1, 2, 4 ou 8 milhões de splats) — `gaussianSplatPlan`
+7. Comprimir malhas e texturas (Draco ou meshopt, KTX2 ETC1S ou UASTC) e caber no orçamento de VRAM — `gltfBudget`
+8. Usar HTML-in-Canvas e o elemento <model> onde o navegador já entrega — `htmlInCanvasPlan`
 
 ## Como a skill conduz
 
@@ -57,12 +61,14 @@ Domínio `imersivo`. Módulo: `src/algoritmos/imersivo/cena-3d.mjs`. Grafo de co
 | Módulo | O que faz | Funções |
 |---|---|---|
 | [`imersivo/cena-3d.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/cena-3d.mjs) | Immersive 3D scenes and scenes of the machine at work: ten-field spec, frame budget, orchestrator stage, parallel timing, worker pool, swimlanes, immersion route, canvas tiers and 3D format by question. | `CAMPOS_FICHA_CENA_3D`, `validate3dSceneSpec`, `frameBudget`, `stageLayout`, `parallelTiming`, `workerPool`, `laneLayout`, `immersionRoute`, `canvasTier`, `explore3d` |
+| [`imersivo/renderizacao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/renderizacao.mjs) | Decides the render backend (WebGPU or WebGL2), post-processing cut by frame budget, Gaussian splat caps, HTML-in-Canvas support and the linear color target of the WebGPU canvas. | `chooseRenderBackend`, `postProcessingPlan`, `gaussianSplatPlan`, `htmlInCanvasPlan`, `linearColorTarget` |
+| [`imersivo/assets-3d.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/assets-3d.mjs) | Decides 3D asset delivery: mesh compression, KTX2 texture target, VRAM estimate, glTF budgets and the <model> element plan with fallbacks. | `selectMeshCompression`, `textureTranscodeTarget`, `estimateVramBytes`, `gltfBudget`, `modelElementPlan` |
 
 ## Categorias do pipeline
 
 | Categoria | Título | Gatilhos | Portões |
 |---|---|---|---|
-| [`cenas-imersivas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/cenas-imersivas/README.md) | Cenas imersivas 3D e WebGL | 3d, webgl, cena, imersiv, realidade virtual, robo, fisica, orquestrador, simulacao | exuberancia |
+| [`cenas-imersivas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/cenas-imersivas/README.md) | Cenas imersivas 3D e WebGL | 3d, webgl, imersiv, realidade virtual, robo, fisica, orquestrador, simulacao, blender, three, particula, showroom, vr , orbit, shader, cena 3d, cena imersiv | exuberancia |
 
 ## Guias
 
@@ -71,6 +77,7 @@ Domínio `imersivo`. Módulo: `src/algoritmos/imersivo/cena-3d.mjs`. Grafo de co
 | principal | [Cenas da máquina: orquestrador, paralelismo, robô, agentes em raias, medidor de quadros e mídia gerada](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/15-cenas-da-maquina.md) |
 | complementar | [Grafo de conhecimento em movimento: layout de força em worker, WebGL com Sigma e modo massivo na GPU](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/16-grafo-de-conhecimento-em-movimento.md) |
 | complementar | [Astra: movimento, profundidade, 3D, jogo, vídeo, painel e portfólio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/25-astra-movimento-3d-jogo-video-e-painel.md) |
+| complementar | [WebGPU, Gaussian Splatting, HTML-in-Canvas e assets 3D](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/37-webgpu-splats-e-assets-3d.md) |
 
 ## Receitas (7)
 

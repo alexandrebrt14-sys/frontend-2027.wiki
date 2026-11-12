@@ -4,9 +4,9 @@
 
 O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas e peças que impressionam:
 
-- **Algoritmos:** 30 módulos e 261 funções puras.
+- **Algoritmos:** 35 módulos e 283 funções puras.
 - **Skills:** 9.
-- **Guias:** 36.
+- **Guias:** 39.
 - **Receitas:** 56.
 - **Stack:** completa e moderna.
 
@@ -17,10 +17,12 @@ Tudo se organiza numa taxonomia de nove domínios, sem ambiguidade nem duplicaç
 ## Para um agente começar
 
 ```bash
-node src/cli.mjs plano "Landing do curso com herói 3D"
+node src/cli.mjs waves "Landing do curso com herói 3D"
 ```
 
-O plano devolve:
+O algoritmo lê como o pedido foi feito (intenção, escopo, arquivos citados, stack do projeto e pressa) e divide o trabalho em waves por etapa do frontend, cada uma dentro da janela de contexto. Pedido focado, como "ajustar os botões do cabeçalho", vira duas waves estreitas; pedido amplo vira uma wave por etapa. O agente executa uma wave por vez, com um resumo de passagem entre elas. Detalhes em [Protocolo do agente](Protocolo-do-Agente).
+
+Quem quiser a lista inteira de uma vez usa `plano`, que devolve:
 
 - os domínios na ordem;
 - a categoria do pipeline;

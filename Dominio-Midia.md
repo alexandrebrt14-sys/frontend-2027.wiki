@@ -4,7 +4,7 @@
 
 Domínio `midia`. Entra no plano quando o pedido o aciona. Skill: [`video-e-pecas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/video-e-pecas/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: video, reels, shorts, tiktok, youtube, legenda, storyboard, miniatura, thumbnail, carrossel, card, capa, slides, apresentacao, deck, imagem, ilustracao, podcast, cortes, pdf.
+Gatilhos que acionam o domínio no `plano`: video, reels, shorts, tiktok, youtube, legenda, storyboard, miniatura, thumbnail, carrossel, card, capa, apresentacao, deck, imagem, podcast, cortes, pdf, foto, gerada, ilustra, mascote, personagem, aquarela, thumb, post , posts, story, stories, feed , instagram, linkedin, reel, roteiro, webinar, trilha, episodio, redes sociais, palestra, pitch, slide.
 
 ## Decisões em ordem
 
@@ -81,10 +81,10 @@ Vídeo programático: o Remotion usa `remotionScale`, `durationInFrames` e `stag
 
 | Categoria | Título | Gatilhos | Portões |
 |---|---|---|---|
-| [`video`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/video/README.md) | Vídeo | video, reels, shorts, tiktok, storyboard, legenda, cortes | nenhum |
-| [`pecas-sociais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/pecas-sociais/README.md) | Peças sociais | carrossel, card, capa, miniatura, thumbnail, post | css, exuberancia |
-| [`apresentacoes`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/apresentacoes/README.md) | Apresentações e slides | slides, apresentacao, deck, palestra | css |
-| [`ilustracao-imagem`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/ilustracao-imagem/README.md) | Ilustrações e imagens geradas | ilustracao, imagem, foto, fotografia, arte gerada | nenhum |
+| [`video`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/video/README.md) | Vídeo | video, reels, shorts, tiktok, storyboard, legenda, cortes, reel, roteiro, webinar, trilha, render, edicao de video | nenhum |
+| [`pecas-sociais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/pecas-sociais/README.md) | Peças sociais | carrossel, card, capa, miniatura, post, thumb, post , posts, story, stories, feed , instagram, linkedin, thumbnail | css, exuberancia |
+| [`apresentacoes`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/apresentacoes/README.md) | Apresentações e slides | apresentacao, deck, palestra, slide, pitch, convencao | css |
+| [`ilustracao-imagem`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/ilustracao-imagem/README.md) | Ilustrações e imagens geradas | imagem, foto, fotografia, arte gerada, ilustra, mascote, personagem, aquarela, gerada, prompt de imagem | nenhum |
 
 ## Guias
 

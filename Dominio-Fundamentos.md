@@ -4,7 +4,7 @@
 
 Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, animacao, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji.
+Gatilhos que acionam o domínio no `plano`: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro.
 
 ## Decisões em ordem
 
@@ -16,6 +16,11 @@ Gatilhos que acionam o domínio no `plano`: cor, paleta, gradiente, tipografia, 
 6. Ligar revelação, profundidade e scrub à rolagem — `parallaxCss`
 7. Escolher entrega e traço dos ícones — `iconDelivery`
 8. Derivar da marca os estados, o rótulo legível, o raio e o movimento dos botões — `buttonStateTokens`
+9. Escolher os recursos de plataforma de 2026 que entram e a reserva de cada um, pelo selo Baseline — `platformAdoption`
+10. Emitir o bloco @supports com a reserva de cada recurso novo — `progressiveCss`
+11. Escalonar a entrada de irmãos em CSS puro com sibling-index() — `staggerCss`
+12. Título de pôster que preenche a largura com text-fit — `textFitHero`
+13. Variar posição e rotação de elementos com random() — `randomScatterCss`
 
 ## Como a skill conduz
 
@@ -84,14 +89,15 @@ Use as categorias `tokens-tema`, `movimento` e `icones`: `node src/cli.mjs gerar
 | [`fundamentos/movimento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/movimento.mjs) | Motion: durations by role, easing curves, springs and cubic-bezier sampled into CSS linear(), choreography and the single stagger used by interface, dashboards and video. | `CURVAS`, `durationMs`, `transition`, `springSamples`, `springEasing`, `MOLAS`, `ORCAMENTO_MS`, `durationFor`, `choreograph`, `cubicBezier`, `bezierToLinear`, `actionPanelMotion`, `PERFIS_ESCALONAMENTO`, `stagger`, `durationCheck`, `MOVIMENTO_BOTAO`, `buttonMotionCheck` |
 | [`fundamentos/rolagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/rolagem.mjs) | Scroll: reveal and progress with scroll-driven animations, five-layer parallax, contact-sheet points and the exponential scrub used when motion follows the scroll. | `scrollRevealCss`, `scrollProgressCss`, `CAMADAS_PROFUNDIDADE`, `parallaxCss`, `PONTOS_CAPTURA_ROLAGEM`, `scrubStep`, `scrubSettleSeconds`, `ATRASOS_SCRUB`, `scrubDelay`, `scrubDelayForRole` |
 | [`fundamentos/icones.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/icones.mjs) | Icons: stroke by size, delivery by count, sprite gate and SVGO settings, label matrix, brand icon files, maskable safe zone, emoji per channel and two-tone area. | `strokeForSize`, `iconDelivery`, `spriteGate`, `SVGO_SPRITE`, `symbolsKept`, `iconLabel`, `ARQUIVOS_ICONE_MARCA`, `maskableSafe`, `EMOJI_POR_CANAL`, `emojiCheck`, `twoToneCheck` |
+| [`fundamentos/plataforma.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/plataforma.mjs) | Web platform 2026: catalog of 15 resources with per-engine support, Baseline seal, usage and fallback, plus generators that emit each feature behind @supports with a deterministic fallback. | `RECURSOS_PLATAFORMA_2026`, `platformFeature`, `platformAdoption`, `progressiveCss`, `staggerCss`, `textFitHero`, `randomScatterCss` |
 
 ## Categorias do pipeline
 
 | Categoria | Título | Gatilhos | Portões |
 |---|---|---|---|
-| [`tokens-tema`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/tokens-tema/README.md) | Tokens de design e temas | tokens, tema, paleta, tipografia, design.md, tailwind | css |
-| [`movimento`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/movimento/README.md) | Movimento e microinterações | animacao, movimento, microinteracao, transicao, mola | css, exuberancia |
-| [`icones`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/icones/README.md) | Ícones, sprites e favicons | icone, sprite, favicon, pictograma | svg |
+| [`tokens-tema`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/tokens-tema/README.md) | Tokens de design e temas | tokens, tema, paleta, tipografia, design.md, tailwind, fonte, escala tipografica, variaveis css, regras visuais, gradiente, contraste, modo escuro | css |
+| [`movimento`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/movimento/README.md) | Movimento e microinterações | animacao, movimento, microinteracao, transicao, mola, motion, shimmer, skeleton, hover, parallax, rolagem, scroll, easing, animac, revelacao, transicoes | css, exuberancia |
+| [`icones`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/icones/README.md) | Ícones, sprites e favicons | icone, sprite, favicon, pictograma, emoji, biblioteca de icones | svg |
 
 ## Guias
 
@@ -103,6 +109,7 @@ Use as categorias `tokens-tema`, `movimento` e `icones`: `node src/cli.mjs gerar
 | principal | [Ícones, ilustração e identidade visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/05-icones-e-ilustracao.md) |
 | complementar | [Ícones do leadlovers2026: coleções, grade, sprite, favicon, emoji e estados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) |
 | complementar | [Botões do leadlovers2026: cor, tokens, forma, movimento e tendências](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/36-botoes-visual-e-movimento-leadlovers.md) |
+| complementar | [Plataforma web 2026: CSS novo, imagem e 3D com reserva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/38-plataforma-web-2026.md) |
 
 ## Receitas (6)
 

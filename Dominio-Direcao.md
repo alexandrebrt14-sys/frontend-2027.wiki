@@ -4,7 +4,7 @@
 
 Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md).
 
-Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho.
+Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo.
 
 ## Decisões em ordem
 
@@ -13,6 +13,7 @@ Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidad
 3. Fixar a direção de arte em três decisões e testar em quatro situações — `DECISOES_DIRECAO`
 4. Iterar mudando uma variável por rodada, com hipótese e lista do que fica preservado — `iterationRound`
 5. Comparar versões pela rubrica de cinco critérios definida antes da preferência — `compareVersions`
+6. Escolher 2 a 3 tendências visuais de 2026 para o briefing, pela ousadia pedida — `trendMenu`
 
 ## Como a skill conduz
 
@@ -72,6 +73,7 @@ As oito seções vêm nesta ordem: Visão geral, Cores, Tipografia, Layout, Elev
 | [`direcao/briefing.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/briefing.mjs) | Briefing: seven parts (the sixth is the bold move), brand repertoire with a role per reference, banned generic patterns and the request built in container order. | `PARTES_BRIEFING`, `REPERTORIO`, `ESTADOS_OBRIGATORIOS`, `PADROES_PROIBIDOS`, `ORDEM_CONTEINER`, `validateBriefing`, `buildBriefingPrompt`, `referenceRoles` |
 | [`direcao/iteracao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/iteracao.mjs) | Directed iteration: one-variable rounds, continuity note, type and color roles, flow steps, comparable rubric between versions and review widths. | `iterationRound`, `NOTA_CONTINUIDADE`, `ROTULOS_ITEM`, `FUNCOES_TIPO_COR`, `AMOSTRA_TIPOGRAFIA`, `ETAPAS_FLUXO`, `RUBRICA_INTERFACE`, `compareVersions`, `reviewWidths` |
 | [`direcao/arte.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/arte.mjs) | Art direction: direction sheet and its test situations, photo brief, image edit steps and the collection matrix with its coherence check. | `DECISOES_DIRECAO`, `SITUACOES_TESTE`, `ELEMENTOS_FOTO`, `PASSOS_EDICAO`, `COLECAO`, `collectionCheck` |
+| [`direcao/tendencias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/tendencias.mjs) | Visual trends 2026: twelve directions with real examples and technique, and a menu that suggests two or three compatible ones for a briefing, by domain and boldness. | `TENDENCIAS_2026`, `trendMenu` |
 
 ## Guias
 
@@ -81,6 +83,7 @@ As oito seções vêm nesta ordem: Visão geral, Cores, Tipografia, Layout, Elev
 | complementar | [Direção de arte, fotografia, edição, coleção, entrega editável e documentos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/24-astra-direcao-de-arte-imagem-e-colecao.md) |
 | complementar | [Composição, tipografia, cor e interface pela tarefa do visitante](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/23-astra-composicao-tipografia-e-interface.md) |
 | complementar | [Ambiente, skills, direção de arte e escolha de modelo para frontend](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/13-ambiente-skills-e-direcao-de-arte.md) |
+| complementar | [Tendências visuais 2026: doze direções para o briefing](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/39-tendencias-visuais-2026.md) |
 
 ## Receitas (6)
 

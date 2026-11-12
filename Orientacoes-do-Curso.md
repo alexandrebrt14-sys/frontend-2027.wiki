@@ -62,6 +62,14 @@ Os 35 capítulos do curso [Frontends com Vibecoding](https://alexandrecaramaschi
 | `27-notebooklm-infografico-mapa-mental-carrossel-e-cards.md` | 15, 16, 26 e 27 | Microtexto, fonte mínima no feed, carrossel 1080, cards, capas, legendas, cortes e folha de quadros |
 | `28-notebooklm-peca-principal-derivados-e-distribuicao.md` | 8, 9, 22, 23 e 31 | Árvore de derivação, composição por canal, identidade de série, pacote final |
 
+## Guias de design do leadlovers2026
+
+| Guia | Destaques |
+|---|---|
+| `29-navegacao-leadlovers.md` | Mega menu com atraso, lote por carga, estado na URL, gaveta com histórico, página densa em oito camadas, oficina de curva |
+| `30-diagramas-leadlovers.md` | Catálogo de 36 tipos com tetos, ferramenta pelo teste de fronteira, SVG legível, cor por token, editor de fluxo |
+| `31-graficos-leadlovers.md` | Catálogo de 54 fichas, paleta validada em OKLab, série densa, camadas de destaque, estados do dado, auditoria de eixo |
+
 ## Onde a lente exuberante mudou o curso
 
 - No briefing, a parte de acessibilidade virou **ousadia**.

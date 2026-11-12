@@ -11,7 +11,7 @@ node scripts/instalar-skills.mjs --destino .claude/skills   # instala só num pr
 
 O Codex e outros agentes leem os mesmos arquivos Markdown: aponte o agente para a pasta `skills/` ou cole o corpo da skill no contexto.
 
-## As nove
+## As dez
 
 | Skill | Quando entra | O que faz |
 |---|---|---|
@@ -23,6 +23,7 @@ O Codex e outros agentes leem os mesmos arquivos Markdown: aponte o agente para 
 | `video-exuberante` | Vídeo, Reels, Shorts, TikTok, storyboard, miniatura, cena gerada, legenda animada | Storyboard de 6 painéis, cena em cinco partes com bloco fixo, ritmo, vertical, legenda acesa, revisão quadro a quadro, Remotion e HyperFrames |
 | `iteracao-visual-dirigida` | Melhorar o visual em rodadas, direção de arte, comparar versões, fotografia, coleção, parallax, cena 3D, portfólio | Referências com papel, uma variável por rodada, rubrica comparável, prova de recorte, matriz de coleção, cinco camadas de profundidade |
 | `pacote-de-pecas` | Carrossel, card, capa, miniatura, slides, infográfico, cortes, legendas, série com a mesma cara | Peça principal e derivadas, teto do deck, fatias do infográfico, tamanhos por canal, legenda por velocidade de leitura, matiz de série |
+| `guias-leadlovers` | Menu, abas, paginação, paleta de comandos, página densa, fluxograma, C4, editor de fluxo, gráfico, paleta de séries | Navegação pelo volume, SVG legível, tetos de diagrama, paleta validada em OKLab, agregação por extremos, estados do dado |
 | `stack-moderna-2027` | "Qual stack", projeto novo, modernizar, biblioteca faltando | Comandos por camada, base por tipo de página, regras de carregamento sob demanda |
 
 O fluxo da `frontend-exuberante`, em nove passos:

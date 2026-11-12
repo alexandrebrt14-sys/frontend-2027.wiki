@@ -20,6 +20,7 @@
 - [Vídeo exuberante](Video-Exuberante)
 - [Iteração visual dirigida](Iteracao-Visual-Dirigida)
 - [Pacote de peças](Pacote-de-Pecas)
+- [Guias do leadlovers2026](Guias-Leadlovers)
 - [Orientações do curso](Orientacoes-do-Curso)
 
 **Manter**

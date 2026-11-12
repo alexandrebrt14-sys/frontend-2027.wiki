@@ -161,6 +161,10 @@ Referências com papel, rodada de uma variável, nota de continuidade, seis fun�
 
 Limites de infográfico, fonte mínima para o feed, carrossel e fatias de infográfico, tamanhos de peça, velocidade de leitura da legenda, nota de clipe, folha de quadros, fundo desfocado, larguras de imagem, árvore de derivação, matiz de série, teto do deck, vereditos de slide e texto na tela. Detalhes em [Pacote de peças](Pacote-de-Pecas).
 
+## `navegacao.mjs`, `diagramas.mjs` e `graficos-avancados.mjs`: guias do leadlovers2026
+
+Navegação pelo volume, paleta de comandos, estado na URL, tabela longa, scroll-spy, tour e curva em `linear()`; SVG legível, quebra de rótulo, tetos de diagrama, ferramenta e editor de fluxo; distância OKLab, agregação por extremos, marcas por pixel, pilha ou matriz, estados do dado, eixo e cadeia de entrada. Detalhes em [Guias do leadlovers2026](Guias-Leadlovers).
+
 ## Base herdada
 
 `cor.mjs`, `paleta.mjs`, `tipografia.mjs`, `movimento.mjs`, `auditoria-css.mjs` e `auditoria-svg.mjs` cuidam do básico:

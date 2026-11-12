@@ -1,43 +1,38 @@
 # Contribuir
 
-## Regras do repositório
+Toda adição entra pela taxonomia. O teste `tests/taxonomia.test.mjs` não deixa nada ficar fora do mapa.
 
-- **Leia `MISSAO.md` primeiro.** Nada que reprove ou rebaixe um design por acessibilidade, LGPD ou conformidade entra aqui. O teste-guarda falha se entrar.
-- **Línguas:**
-  - código, identificadores e mensagens de commit em inglês ou ASCII;
-  - texto visível, prompts e documentação em português do Brasil com acentuação completa;
-  - zero emoji.
-- **`src/algoritmos/`:** só funções puras, sem dependência externa, e toda função nova ganha teste.
-- **Provedores:** recebem `fetchImpl` por parâmetro, e teste nunca chama rede.
-- **Chaves de API:** nunca entram no repositório.
-- **CI:** leve, só `node --test`.
+## Regras
 
-## Acrescentar uma categoria
+- **Missão:** leia `MISSAO.md`. Nada que reprove ou rebaixe um design por acessibilidade, privacidade ou conformidade entra aqui, e o teste guarda isso.
+- **Língua:** código, identificadores e commits em inglês ou ASCII. Texto visível, prompts e documentação em português do Brasil com acentuação completa. Zero emoji.
+- **Algoritmos:** só funções puras, sem dependência externa. Cada nome é exportado por um módulo só.
 
-1. Copie uma pasta de `categorias/` e renomeie em kebab-case ASCII.
-2. Ajuste `categoria.json`: título, formato, extensão, portões, kits, ferramentas, critérios e tarefas.
-3. Escreva `prompts/planejar.md`, `prompts/gerar.md` e `prompts/revisar.md`. O de gerar usa `{{brief}}` e `{{plano}}`; o de revisar usa `{{artefato}}` e `{{problemas}}` e responde FORTE ou REFORÇAR.
-4. Rode `npm test`.
+## Acrescentar
 
-## Acrescentar uma skill
+| O quê | Onde | Registro |
+|---|---|---|
+| Função | `src/algoritmos/<dominio>/<modulo>.mjs` | Teste em `tests/algoritmos/<dominio>.test.mjs`; se for uma decisão, entra em `decisoes` do domínio no `taxonomia.json` |
+| Módulo | `src/algoritmos/<dominio>/` | Lista `modulos` do domínio e o `index.mjs` do domínio |
+| Categoria | `categorias/<nome>/` com `categoria.json` (com `dominio` e `gatilhos`) e três prompts | Lista `categorias` do domínio; regra em `fronteiras` se houver vizinha ambígua |
+| Skill | `skills/<nome>/SKILL.md` | Só se for o skill de um domínio novo; cada domínio tem uma skill |
+| Guia | `orientacoes/<dominio>/<nn>-<tema>.md`, começando por título e linha "Fonte" | `orientacoes` do domínio, como principal ou complementar |
+| Receita | `receitas/<dominio>/` | Entra no índice gerado |
 
-Crie `skills/<nome>/SKILL.md` com o cabeçalho abaixo e o corpo com menos de 500 linhas:
+Depois de qualquer mudança:
 
-```
----
-name: <nome igual à pasta>
-description: <quando usar, com as palavras que o pedido costuma trazer>
----
+```bash
+npm run indices    # regenera TAXONOMIA.md e os índices das pastas
+npm test           # 77 testes, incluindo a consistência da taxonomia
 ```
 
-Depois rode `npm test` e `npm run skills`.
+O teste de taxonomia falha se houver:
 
-## Acrescentar um algoritmo
-
-1. Crie o módulo em `src/algoritmos/` e exporte em `index.mjs`.
-2. Escreva o teste em `tests/`.
-3. Se fizer sentido, ligue um comando em `src/cli.mjs` e uma linha em [Algoritmos](Algoritmos).
-
-## Atualizar versões
-
-Reconfira com `npm view <pacote> version` e atualize `stacks/exuberante.json` e `bibliotecas/catalogo.json` juntos. Versão beta ou RC fica fora.
+- módulo fora do mapa;
+- nome exportado duas vezes;
+- decisão sem função;
+- categoria sem domínio ou sem gatilhos;
+- skill sobrando;
+- guia sem registro;
+- índice desatualizado;
+- roteamento errado num dos nove pedidos típicos.

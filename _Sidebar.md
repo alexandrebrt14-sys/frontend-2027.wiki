@@ -3,26 +3,28 @@
 - [Início](Home)
 - [Missão](Missao)
 - [Começar](Comecar)
+- [Protocolo do agente](Protocolo-do-Agente)
+- [Taxonomia](Taxonomia)
 
-**Construir**
+**Domínios**
 
-- [Algoritmos](Algoritmos)
+1. [Direção](Dominio-Direcao)
+2. [Fundamentos visuais](Dominio-Fundamentos)
+3. [Layout e navegação](Dominio-Layout)
+4. [Dados e painéis](Dominio-Dados)
+5. [Diagramas e formatos](Dominio-Diagramas)
+6. [Cenas imersivas](Dominio-Imersivo)
+7. [Mídia](Dominio-Midia)
+8. [Código e stack](Dominio-Codigo)
+9. [Qualidade](Dominio-Qualidade)
+
+**Executar**
+
+- [Categorias e pipeline](Categorias-e-Pipeline)
 - [Skills](Skills)
 - [Stack e bibliotecas](Stack-e-Bibliotecas)
-- [Categorias e pipeline](Categorias-e-Pipeline)
-
-**Temas**
-
-- [Painéis densos](Paineis-Densos)
-- [Cenas e grafos](Cenas-e-Grafos)
-- [Direção de arte e cara de IA](Direcao-de-Arte-e-Cara-de-IA)
-- [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros)
-- [Vídeo exuberante](Video-Exuberante)
-- [Iteração visual dirigida](Iteracao-Visual-Dirigida)
-- [Pacote de peças](Pacote-de-Pecas)
-- [Guias do leadlovers2026](Guias-Leadlovers)
-- [Orientações do curso](Orientacoes-do-Curso)
 
 **Manter**
 
+- [Fontes](Fontes)
 - [Contribuir](Contribuir)

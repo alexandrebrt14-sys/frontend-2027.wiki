@@ -1,0 +1,87 @@
+# Direção
+
+**O que esta peça precisa provocar, para quem, e qual ousadia a torna própria da marca?**
+
+Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md).
+
+Gatilhos que acionam o domínio no `plano`: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho.
+
+## Decisões em ordem
+
+1. Montar o briefing em sete partes (a sexta é a ousadia) com 3 a 5 referências de fora do algoritmo — `buildBriefingPrompt`
+2. Dar a cada referência a dimensão que ela empresta e o que permanece próprio — `referenceRoles`
+3. Fixar a direção de arte em três decisões e testar em quatro situações — `DECISOES_DIRECAO`
+4. Iterar mudando uma variável por rodada, com hipótese e lista do que fica preservado — `iterationRound`
+5. Comparar versões pela rubrica de cinco critérios definida antes da preferência — `compareVersions`
+
+## Como a skill conduz
+
+Domínio `direcao`, sempre o primeiro do plano. Módulos: `src/algoritmos/direcao/briefing.mjs`, `iteracao.mjs` e `arte.mjs`.
+
+### Sequência
+
+1. **Briefing** (`buildBriefingPrompt`, `validateBriefing`). O briefing tem sete partes:
+   - objetivo, começando por um verbo de ação;
+   - público;
+   - tokens;
+   - layout;
+   - estados (vazio, carregando, erro e sucesso);
+   - ousadia;
+   - dados realistas.
+
+   Junte 3 a 5 referências de fora do algoritmo, os eixos fixos da marca e a frase de assinatura. Os padrões genéricos de `PADROES_PROIBIDOS` entram proibidos pelo nome.
+2. **Papel das referências** (`referenceRoles`). Cada referência empresta uma dimensão (margens, luz, escala do título) e diz o que permanece próprio. Quando duas disputam a mesma dimensão, o conflito se resolve por dimensão.
+3. **Direção de arte** (`DECISOES_DIRECAO`, `SITUACOES_TESTE`). São três decisões: atmosfera e materialidade, sequência de conteúdo e papel da interação. A direção é testada em abertura, texto longo, agenda e confirmação, e não só na capa.
+4. **Imagem**, quando houver:
+   - pedido fotográfico em cinco elementos (`ELEMENTOS_FOTO`): sujeito, ambiente, luz, material e enquadramento, com o assunto de um lado e área calma do outro;
+   - edição em quatro passos (`PASSOS_EDICAO`);
+   - coleção com quatro constantes e quatro variáveis (`COLECAO`, `collectionCheck`).
+
+   O recorte fica em `midia` (`cropProof`).
+5. **Rodadas** (`iterationRound`):
+   - uma variável por rodada, com hipótese em três partes (observação, efeito e mudança) e lista do que fica preservado;
+   - a nota de continuidade (`NOTA_CONTINUIDADE`) registra o estado entre sessões.
+6. **Comparação** (`compareVersions`): rubrica de clareza, escolha, coerência, conclusão e adaptação, definida antes da preferência. A revisão usa três larguras (`reviewWidths`) e a amostra de tipografia e cor (`FUNCOES_TIPO_COR`, `AMOSTRA_TIPOGRAFIA`).
+
+### Cara de IA em sete dimensões
+
+| Dimensão | Sinal genérico | Troca |
+|---|---|---|
+| Cor | azul-violeta de fábrica, creme com terracota | matiz da marca no limite do gamut |
+| Tipografia | Inter sozinha, títulos de 36 px | display com personalidade, 120 a 168 px |
+| Espaçamento | o mesmo padding em tudo | ritmo de blocos apertados e respiros enormes |
+| Layout | herói centralizado com três cartões | bento assimétrico, sangria, sobreposição |
+| Componentes | um raio e uma sombra em tudo | um regime de forma e profundidade em camadas |
+| Decoração | eyebrow, ponto médio, seta no botão | brilho, malha e grão |
+| Conteúdo | "Eleve", "Desbloqueie" | número concreto, verbo de ação, assinatura |
+
+A medição fica no domínio `qualidade`: `auditExuberance`.
+
+### DESIGN.md
+
+As oito seções vêm nesta ordem: Visão geral, Cores, Tipografia, Layout, Elevação e profundidade, Formas, Componentes, Faça e não faça. O agente lê o DESIGN.md antes de desenhar, e `designTokensToTheme` (domínio `fundamentos`) o converte em `@theme`.
+
+### Profundidade
+
+`orientacoes/direcao/README.md` (o principal é o 01). Receitas: `receitas/direcao/`, com os casos de Stripe e Apple e os prompts de frontend e de contêiner.
+
+## Módulos
+
+| Módulo | O que faz | Funções |
+|---|---|---|
+| [`direcao/briefing.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/briefing.mjs) | Briefing: seven parts (the sixth is the bold move), brand repertoire with a role per reference, banned generic patterns and the request built in container order. | `PARTES_BRIEFING`, `REPERTORIO`, `ESTADOS_OBRIGATORIOS`, `PADROES_PROIBIDOS`, `ORDEM_CONTEINER`, `validateBriefing`, `buildBriefingPrompt`, `referenceRoles` |
+| [`direcao/iteracao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/iteracao.mjs) | Directed iteration: one-variable rounds, continuity note, type and color roles, flow steps, comparable rubric between versions and review widths. | `iterationRound`, `NOTA_CONTINUIDADE`, `ROTULOS_ITEM`, `FUNCOES_TIPO_COR`, `AMOSTRA_TIPOGRAFIA`, `ETAPAS_FLUXO`, `RUBRICA_INTERFACE`, `compareVersions`, `reviewWidths` |
+| [`direcao/arte.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/arte.mjs) | Art direction: direction sheet and its test situations, photo brief, image edit steps and the collection matrix with its coherence check. | `DECISOES_DIRECAO`, `SITUACOES_TESTE`, `ELEMENTOS_FOTO`, `PASSOS_EDICAO`, `COLECAO`, `collectionCheck` |
+
+## Guias
+
+| Papel | Guia |
+|---|---|
+| principal | [Briefing e direção do agente: do pedido de tela ao critério de aceite](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/01-briefing-e-direcao.md) |
+| complementar | [Direção de arte, fotografia, edição, coleção, entrega editável e documentos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/24-astra-direcao-de-arte-imagem-e-colecao.md) |
+| complementar | [Composição, tipografia, cor e interface pela tarefa do visitante](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/23-astra-composicao-tipografia-e-interface.md) |
+| complementar | [Ambiente, skills, direção de arte e escolha de modelo para frontend](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/13-ambiente-skills-e-direcao-de-arte.md) |
+
+## Receitas (6)
+
+Índice em [`receitas/direcao/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/direcao/README.md): `benchmark-sites-alto-padrao.txt`, `plugins-design-visual-claude.txt`, `prompt-conteiner-cena.txt`, `prompt-de-frontend.txt`, `use-case-apple.txt`, `use-case-stripe.txt`.

@@ -1,0 +1,99 @@
+# Fundamentos visuais
+
+**Que cor, tipografia, tokens, movimento e ícones dão potência à peça?**
+
+Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md).
+
+Gatilhos que acionam o domínio no `plano`: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, animacao, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji.
+
+## Decisões em ordem
+
+1. Gerar a paleta no limite do gamut, com harmonia, malha de gradiente e brilho — `vividPalette` — `node src/cli.mjs vibrante --matiz <h> --esquema neon --vars`
+2. Gerar a escala display com herói de 120 a 168 px e tracking negativo — `displayScale` — `node src/cli.mjs display --hero 168 --vars`
+3. Levar cor, tipografia, raio e espaço para tokens no @theme do Tailwind 4 — `designTokensToTheme`
+4. Dar a cada movimento a duração do seu papel e uma curva (mola ou bezier em linear()) — `durationFor` — `node src/cli.mjs mola --tipo elastica`
+5. Escalonar entradas pelo perfil (interface ou painel) — `stagger`
+6. Ligar revelação, profundidade e scrub à rolagem — `parallaxCss`
+7. Escolher entrega e traço dos ícones — `iconDelivery`
+
+## Como a skill conduz
+
+Domínio `fundamentos`. Módulos em `src/algoritmos/fundamentos/`: `cor`, `paleta`, `tipografia`, `tokens`, `movimento`, `rolagem` e `icones`. As três primeiras decisões entram em todo plano.
+
+### Sequência
+
+1. **Paleta** (`vividPalette`; `node src/cli.mjs vibrante --matiz <h> --esquema neon --vars`):
+   - escala de 11 tons no limite do gamut (`vividScale`);
+   - harmonias complementar, tríade, tétrade, análoga e neon (`harmony`);
+   - neutros tingidos, malha de gradiente (`meshGradient`), conic-gradient e brilho (`glow`).
+
+   Séries de gráfico usam `categoricalSeries` e são validadas com `paletteNeighbors`: distância OKLab de pelo menos 0,15. Estados usam `statusPalette`, e séries de peças usam `seriesHues`.
+2. **Tipografia** (`displayScale`; `node src/cli.mjs display --hero 168 --vars`):
+   - herói de 120 a 168 px, com pelo menos 5 vezes o corpo no celular;
+   - entrelinha (`lineHeightFor`), tracking (`trackingFor`) e peso (`weightFor`) seguem o tamanho;
+   - o contraste de tamanho (`sizeContrast`) deve ficar em 8 ou mais, o nível dramático.
+
+   Para páginas de leitura, use `fluidScale`. Todas as razões estão em `RAZOES`.
+3. **Tokens** (`designTokensToTheme`, `resolveDtcg`): DTCG em três camadas, com aliases resolvidos até 8 saltos. O DESIGN.md é convertido para o `@theme` do Tailwind 4.
+   - Cor derivada sai de `color-mix`, nunca escrita à mão (`derivedStatesCost`).
+   - A cascata se resolve com `cascadeWinner`.
+   - Recurso novo de CSS entra pela política de `baselinePolicy`.
+4. **Movimento** (`durationFor`, `ORCAMENTO_MS`):
+   - durações por papel: feedback de 90 a 160 ms, componente de 180 a 320 ms, tela de 320 a 520 ms, entrada de 500 a 900 ms e assinatura de 900 a 1.800 ms;
+   - curva por mola (`springEasing`, `MOLAS`) ou por bezier amostrado em `linear()` (`bezierToLinear`);
+   - `durationCheck` aceita de 100 a 900 ms;
+   - uma assinatura por página, no herói.
+5. **Escalonamento** (`stagger`): o perfil `interface` usa 40 ms com teto de 400 ms, e o perfil `painel` usa 60 a 90 ms com teto de 1.600 ms. A coreografia de grupos usa `choreograph`, e o painel de ação, `actionPanelMotion`.
+6. **Rolagem** (`fundamentos/rolagem.mjs`):
+   - revelação (`scrollRevealCss`) e barra de progresso (`scrollProgressCss`), as duas com `animation-timeline`;
+   - profundidade em cinco camadas, com velocidades de 0,2 a 1,6 (`parallaxCss`);
+   - scrub exponencial (`scrubStep`), com atraso de 0,5 a 1 s para conteúdo e de 1,5 a 2 s para fundo.
+7. **Ícones** (`fundamentos/icones.mjs`):
+   - traço pelo tamanho (`strokeForSize`), com 2,25 em 16 px e 2 em 24 px;
+   - entrega pela contagem (`iconDelivery`);
+   - sprite com `spriteGate` e `SVGO_SPRITE`;
+   - rótulo por `iconLabel`;
+   - família de arquivos de marca (`ARQUIVOS_ICONE_MARCA`) e maskable em 40% (`maskableSafe`);
+   - emoji por canal (`emojiCheck`).
+
+### Executar
+
+Use as categorias `tokens-tema`, `movimento` e `icones`: `node src/cli.mjs gerar <categoria> --brief ...`.
+
+### Profundidade
+
+`orientacoes/fundamentos/README.md`. Os principais são o 03 (tokens e CSS moderno), o 07 (movimento) e o 05 (ícones). Receitas: `receitas/fundamentos/`, com Tailwind, ícones e CSS moderno.
+
+## Módulos
+
+| Módulo | O que faz | Funções |
+|---|---|---|
+| [`fundamentos/cor.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/cor.mjs) | Color math: hex parsing, luminance and contrast ratio, OKLCH <-> sRGB, gamut edge, OKLab distance. OKLCH (L 0..1, C >= 0, h in degrees) to linear sRGB, Björn Ottosson matrices. | `hexToRgb`, `rgbToHex`, `relativeLuminance`, `contrastRatio`, `inSrgbGamut`, `oklchToHex`, `maxChroma`, `oklchCss`, `hexToOklab`, `deltaEOK` |
+| [`fundamentos/paleta.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/paleta.mjs) | Palettes: tonal and vivid scales, harmonies, gradients and glow, categorical series, status and series hues, neighbor distance check and the gallery palette. Every color comes out as OKLCH CSS and hex. | `tonalScale`, `categoricalSeries`, `paletteToCss`, `vividColor`, `vividScale`, `ESQUEMAS`, `harmony`, `vividPalette`, `linearGradient`, `mulberry32`, `meshGradient`, `glow`, `vividPaletteToCss`, `paletteNeighbors`, `statusPalette`, `seriesHues`, `PALETA_GALERIA` |
+| [`fundamentos/tipografia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tipografia.mjs) | Typography: one ratio table, one fluid clamp, the body scale and the dramatic display scale, with line height, tracking and weight that follow the size. | `RAZOES`, `fluidClamp`, `lineHeightFor`, `trackingFor`, `weightFor`, `fluidScale`, `displayScale`, `sizeContrast`, `displayScaleToCss` |
+| [`fundamentos/tokens.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/tokens.mjs) | Tokens and CSS architecture: DTCG aliases, DESIGN.md to Tailwind 4 @theme, cascade winner, Baseline adoption policy and the cost of hand-written states. | `resolveDtcg`, `designTokensToTheme`, `cascadeWinner`, `baselinePolicy`, `derivedStatesCost` |
+| [`fundamentos/movimento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/movimento.mjs) | Motion: durations by role, easing curves, springs and cubic-bezier sampled into CSS linear(), choreography and the single stagger used by interface, dashboards and video. | `CURVAS`, `durationMs`, `transition`, `springSamples`, `springEasing`, `MOLAS`, `ORCAMENTO_MS`, `durationFor`, `choreograph`, `cubicBezier`, `bezierToLinear`, `actionPanelMotion`, `PERFIS_ESCALONAMENTO`, `stagger`, `durationCheck` |
+| [`fundamentos/rolagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/rolagem.mjs) | Scroll: reveal and progress with scroll-driven animations, five-layer parallax, contact-sheet points and the exponential scrub used when motion follows the scroll. | `scrollRevealCss`, `scrollProgressCss`, `CAMADAS_PROFUNDIDADE`, `parallaxCss`, `PONTOS_CAPTURA_ROLAGEM`, `scrubStep`, `scrubSettleSeconds`, `ATRASOS_SCRUB`, `scrubDelay`, `scrubDelayForRole` |
+| [`fundamentos/icones.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/icones.mjs) | Icons: stroke by size, delivery by count, sprite gate and SVGO settings, label matrix, brand icon files, maskable safe zone, emoji per channel and two-tone area. | `strokeForSize`, `iconDelivery`, `spriteGate`, `SVGO_SPRITE`, `symbolsKept`, `iconLabel`, `ARQUIVOS_ICONE_MARCA`, `maskableSafe`, `EMOJI_POR_CANAL`, `emojiCheck`, `twoToneCheck` |
+
+## Categorias do pipeline
+
+| Categoria | Título | Gatilhos | Portões |
+|---|---|---|---|
+| [`tokens-tema`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/tokens-tema/README.md) | Tokens de design e temas | tokens, tema, paleta, tipografia, design.md, tailwind | css |
+| [`movimento`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/movimento/README.md) | Movimento e microinterações | animacao, movimento, microinteracao, transicao, mola | css, exuberancia |
+| [`icones`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/icones/README.md) | Ícones, sprites e favicons | icone, sprite, favicon, pictograma | svg |
+
+## Guias
+
+| Papel | Guia |
+|---|---|
+| principal | [Identidade: tokens, CSS moderno e DESIGN.md](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/03-identidade-tokens-css-moderno.md) |
+| complementar | [Tailwind do leadlovers2026: @theme, tokens, tema, plataforma e sites densos](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/32-tailwind-leadlovers.md) |
+| principal | [Movimento, assinatura e rolagem](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/07-movimento-assinatura-e-rolagem.md) |
+| principal | [Ícones, ilustração e identidade visual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/05-icones-e-ilustracao.md) |
+| complementar | [Ícones do leadlovers2026: coleções, grade, sprite, favicon, emoji e estados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) |
+
+## Receitas (5)
+
+Índice em [`receitas/fundamentos/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/fundamentos/README.md): `animacao-midia-moderna.txt`, `css-moderno-tailwind.txt`, `icones-leadlovers.md`, `ilustracao-icones-identidade.txt`, `tailwind-leadlovers.md`.

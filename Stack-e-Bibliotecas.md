@@ -53,16 +53,16 @@ O guia `bibliotecas/guia-dez-bibliotecas-20260922.md` traz, para cada uma das de
 
 ## Receitas de código
 
-`receitas/curso/` guarda os 46 códigos práticos do curso. Os laboratórios maiores:
+As receitas ficam em `receitas/<dominio>/`, com um índice gerado em cada pasta. Os laboratórios maiores:
 
 | Arquivo | Conteúdo |
 |---|---|
-| `lab-painel-denso.txt` | Painel grande e denso completo |
-| `lab-orquestrador-fluxo.txt` | Orquestrador com harness em React Flow |
-| `lab-paralelismo-corrida.txt` | Mil tarefas em Web Workers e a corrida de tokens em GSAP |
-| `lab-robo-cena-3d.txt` | Braço robótico com física e VR |
-| `lab-agentes-swimlane.txt` | Agentes em raias trocando mensagens |
-| `lab-gravar-cena-video.txt` | Medidor de quadros e gravação da cena em vídeo |
-| `lab-grafo-conhecimento.txt` | Grafo de conhecimento em Sigma e cosmos.gl |
+| `receitas/dados/lab-painel-denso.txt` | Painel grande e denso completo |
+| `receitas/imersivo/lab-orquestrador-fluxo.txt` | Orquestrador com harness em React Flow |
+| `receitas/imersivo/lab-paralelismo-corrida.txt` | Mil tarefas em Web Workers e a corrida de tokens em GSAP |
+| `receitas/imersivo/lab-robo-cena-3d.txt` | Braço robótico com física e VR |
+| `receitas/imersivo/lab-agentes-swimlane.txt` | Agentes em raias trocando mensagens |
+| `receitas/imersivo/lab-gravar-cena-video.txt` | Medidor de quadros e gravação da cena em vídeo |
+| `receitas/imersivo/lab-grafo-conhecimento.txt` | Grafo de conhecimento em Sigma e cosmos.gl |
 
-Ao lado deles ficam os estudos de caso de Stripe, Apple, Booking e LATAM.
+Os estudos de caso de Stripe e Apple ficam em `receitas/direcao/`, e os de Booking e LATAM, em `receitas/layout/`. A stack é escolhida no domínio [Código e stack](Dominio-Codigo).

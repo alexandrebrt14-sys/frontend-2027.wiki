@@ -1,0 +1,83 @@
+# Qualidade
+
+**A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
+
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md).
+
+Gatilhos que acionam o domínio no `plano`: auditar, revisar, qualidade, desempenho, lcp, publicar.
+
+## Decisões em ordem
+
+1. Medir potência e cara de IA, mirando 80 ou mais — `auditExuberance` — `node src/cli.mjs exuberancia <arquivo>`
+2. Limpar cor solta e classe dinâmica — `auditCss`
+3. Conferir SVG: viewBox, fill e letra efetiva — `auditSvg`
+
+## Como a skill conduz
+
+Missão: exuberância e profundidade tecnológica em visual, layout e design. Acessibilidade, privacidade e burocracia ficam fora. Nada bloqueia a entrega; os portões só sugerem. Na dúvida entre conter e ousar, ouse.
+
+### Protocolo
+
+1. **Plano.** Rode `node src/cli.mjs plano "<pedido>"` (com `--json` para máquina). O plano devolve:
+   - os domínios, na ordem;
+   - a categoria do pipeline;
+   - as skills a carregar;
+   - as decisões numeradas, com a função de cada uma;
+   - os guias principais.
+2. **Skills.** Carregue a skill de cada domínio do plano, na ordem. Cada domínio tem uma skill só, e elas não se sobrepõem.
+
+   | Domínio | Skill |
+   |---|---|
+   | direcao | direcao-de-arte |
+   | fundamentos | sistema-visual |
+   | layout | layout-e-navegacao |
+   | dados | dados-e-paineis |
+   | diagramas | diagramas-e-formatos |
+   | imersivo | cenas-da-maquina |
+   | midia | video-e-pecas |
+   | codigo | stack-moderna-2027 |
+   | qualidade | esta skill |
+3. **Decisões.** Resolva as decisões na ordem do plano, chamando a função indicada (importe de `src/algoritmos/index.mjs`) ou o comando de linha. Cada resultado alimenta a decisão seguinte: a paleta entra nos tokens, a escala no herói, o tamanho na peça.
+4. **Profundidade sob demanda.** Abra um guia de `orientacoes/<dominio>/` só quando a decisão pedir número ou receita que a skill não traz. Abra as receitas de `receitas/<dominio>/` só para copiar código pronto.
+5. **Geração.** Use `node src/cli.mjs gerar <categoria> --brief briefing.md --simular` para ver modelos e custo, e depois sem `--simular`. Ou implemente direto no projeto com a stack de `stacks/exuberante.json`.
+6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Use também `auditar-css` e `auditar-svg` quando houver CSS ou SVG. Aplique as sugestões; nada bloqueia.
+7. **Crítica com print.** Capture 390 e 1440 px, compare com o briefing, acrescente uma ousadia e retire um enfeite.
+
+### Escolha da categoria quando o plano hesitar
+
+As fronteiras ficam em `TAXONOMIA.md`. As mais comuns:
+
+- **Gráfico isolado ou tela com muitos números:** `graficos` para o primeiro, `paineis-densos` para o segundo.
+- **Diagrama técnico ou peça de comunicação:** `diagramas` para o que vira código (arquitetura, C4, sequência), `formatos-visuais` para o que é feito para ser visto (infográfico, roadmap, funil).
+- **Página ou componente:** `paginas` para a página inteira, `componentes-ui` para a peça reutilizável.
+- **Peça social ou deck:** `pecas-sociais` para carrossel, card e capa, `apresentacoes` para slides.
+
+### Proibido por padrão
+
+- **Cor:** azul-violeta de fábrica (`#3b82f6`, `from-indigo-500 to-purple-500`), creme com terracota e quase-preto com verde-ácido.
+- **Tipografia:** Inter sozinha.
+- **Componentes e layout:** cartões com o mesmo raio e a mesma sombra, e herói centralizado com três cartões.
+- **Decoração:** eyebrow em caixa alta espaçada, ponto médio decorativo e seta no fim do botão.
+- **Texto:** "Eleve", "Desbloqueie", "Transforme".
+
+### Mapa
+
+`TAXONOMIA.md` (gerado de `taxonomia.json`) liga cada domínio às suas decisões, módulos, categorias, skill, guias e receitas.
+
+## Módulos
+
+| Módulo | O que faz | Funções |
+|---|---|---|
+| [`qualidade/exuberancia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/exuberancia.mjs) | Exuberance audit: power score in seven axes and the AI look in seven dimensions. Advisory, never blocks. | `auditExuberance` |
+| [`qualidade/css.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/css.mjs) | CSS and code hygiene (advisory): loose colors outside the theme, dynamic Tailwind classes and emoji in visible text. | `looseColors`, `dynamicClasses`, `auditCss` |
+| [`qualidade/svg.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/svg.mjs) | SVG gate (advisory): viewBox, explicit fill on every <text> and effective font size at the screen width. | `auditSvg` |
+
+## Guias
+
+| Papel | Guia |
+|---|---|
+| principal | [Desempenho, publicação e cara de IA](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/12-desempenho-publicacao-e-cara-de-ia.md) |
+
+## Receitas (3)
+
+Índice em [`receitas/qualidade/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/qualidade/README.md): `acessibilidade-contraste-performance.txt`, `do-prototipo-ao-deploy.txt`, `ondas-melhoria-agentes.txt`.

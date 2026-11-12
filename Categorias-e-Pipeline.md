@@ -2,41 +2,46 @@
 
 ## Pipeline sem travas
 
-`src/pipeline.mjs` executa:
+`src/pipeline.mjs` roda cinco etapas:
 
-1. **Planejar.** Cadeia de planejamento: Claude Opus, GPT Astra e Gemini Argon.
-2. **Gerar.** Cadeia de código: Claude Sonnet, GPT Sol e Gemini Flash. O prompt de sistema manda ousar: cor no limite do gamut, escala dramática, profundidade, movimento com assinatura, painéis densos e stack completa.
-3. **Portões.** `exuberancia`, `css` e `svg` devolvem sugestões e nenhum bloqueia.
-4. **Revisar com outro provedor.** A primeira linha da resposta é FORTE ou REFORÇAR, seguida de como deixar a peça mais potente.
-5. **Reforçar uma vez** quando há sugestão dos portões ou pedido de reforço. A peça sempre sai.
-
-O roteador faz fallback entre provedores e para quando o teto de custo (`--teto`) é atingido. Modelos e preços ficam em `config/modelos.json`.
+1. **Planejar.** Usa a cadeia de planejamento: Claude Opus, GPT Astra e Gemini Argon.
+2. **Gerar.** Usa a cadeia de código. O prompt de sistema manda ousar.
+3. **Portões.** `exuberancia`, `css` e `svg` só devolvem sugestões; nenhum bloqueia.
+4. **Revisar.** A revisão é feita por outro provedor e responde FORTE ou REFORÇAR.
+5. **Reforçar.** Acontece uma vez, quando há sugestão ou pedido de reforço. A peça sempre sai.
 
 ```bash
-node src/cli.mjs gerar landing-exuberante --brief "Lançamento do curso X" --simular
-node src/cli.mjs gerar cenas-imersivas --brief brief.md --teto 1.00 --saida saida/cena
+node src/cli.mjs gerar paginas --brief "Lançamento do curso X" --simular
+node src/cli.mjs gerar paineis-densos --brief brief.md --teto 1.00 --saida saida/painel
 ```
 
-A saída fica em `saida/<categoria>-<data>/artefato.<ext>` e `relatorio.json`. O relatório traz plano, revisão, sugestões, custo e chamadas.
+## As 15 categorias, por domínio
 
-## As 15 categorias
+Cada categoria tem `dominio` e `gatilhos` no `categoria.json`. O comando `plano` usa os gatilhos para escolher a categoria.
 
-| Categoria | Formato | Portões |
-|---|---|---|
-| `landing-exuberante` | Next.js 16 ou HTML com CSS moderno | css, exuberancia |
-| `paineis-densos` | Next.js 16 ou HTML com ECharts 6 e bento | css, exuberancia |
-| `cenas-imersivas` | React com R3F, drei, rapier e xr | exuberancia |
-| `grafos-rede` | React Flow, Sigma ou cosmos.gl | exuberancia |
-| `formatos-visuais` | SVG ou HTML com 2.400 px ou mais, num dos 18 formatos | svg, exuberancia |
-| `layout-paginas` | HTML com CSS em camadas ou Next.js 16 | css, exuberancia |
-| `componentes-ui` | Componente React com Tailwind 4 | css, exuberancia |
-| `movimento` | CSS ou Motion | css, exuberancia |
-| `tokens-tema` | Tokens DTCG e CSS | css |
-| `graficos` | option do ECharts 6 ou SVG | nenhum |
-| `diagramas` | SVG compilado de Mermaid, D2 ou Graphviz | svg |
-| `icones` | SVG e sprite | svg |
-| `ilustracao-imagem` | Prompt de imagem e composição | nenhum |
-| `video-motion` | HyperFrames, Remotion ou cena em cinco partes, com storyboard | nenhum |
-| `apresentacoes` | Slides em HTML | css |
+| Domínio | Categoria | Formato | Portões |
+|---|---|---|---|
+| fundamentos | `tokens-tema` | Tokens DTCG e CSS | css |
+| fundamentos | `movimento` | CSS ou Motion | css, exuberancia |
+| fundamentos | `icones` | SVG e sprite | svg |
+| layout | `paginas` | Landing, artigo, curso, captura, vitrine | css, exuberancia |
+| layout | `componentes-ui` | Componente React com variantes | css, exuberancia |
+| dados | `graficos` | Option do ECharts 6 ou SVG | nenhum |
+| dados | `paineis-densos` | Tela com bento, KPIs e gráficos | css, exuberancia |
+| diagramas | `diagramas` | Mermaid, D2 ou Graphviz compilado | svg |
+| diagramas | `formatos-visuais` | Um dos 18 formatos, em 2.400 px ou mais | svg, exuberancia |
+| diagramas | `grafos-rede` | React Flow, Sigma ou cosmos.gl | exuberancia |
+| imersivo | `cenas-imersivas` | R3F, drei, rapier e xr | exuberancia |
+| midia | `video` | HyperFrames, Remotion ou cena em cinco partes | nenhum |
+| midia | `pecas-sociais` | Carrossel, card, capa e miniatura | css, exuberancia |
+| midia | `apresentacoes` | Slides em HTML | css |
+| midia | `ilustracao-imagem` | Prompt de imagem e composição | nenhum |
 
-Cada categoria tem `README.md` (método, critérios, ferramentas), `categoria.json` e três prompts em `prompts/` (planejar, gerar, revisar).
+As mudanças da reorganização:
+
+- **`paginas`:** junta as antigas `layout-paginas` e `landing-exuberante`, porque landing é um tipo de página.
+- **Painel administrativo:** saiu de páginas e ficou com `paineis-densos`.
+- **`video`:** é a antiga `video-motion`, renomeada para não se confundir com `movimento`.
+- **`pecas-sociais`:** é nova; essas peças tinham algoritmo, mas não tinham categoria.
+
+As regras de fronteira entre categorias vizinhas estão em [Taxonomia](Taxonomia).

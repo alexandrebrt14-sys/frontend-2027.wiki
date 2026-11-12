@@ -31,8 +31,9 @@ O frontend-2027 existe para **dar exuberância e profundidade tecnológica ao vi
 3. **Usa a stack completa por padrão.** O que é pesado carrega sob demanda.
 4. **Trata velocidade como parte do impacto.** Uma cena linda que engasga perde a força. Por isso o orçamento de desempenho continua valendo, como qualidade visual.
 
-## A única trava
+## As duas guardas
 
-O teste `tests/repositorio.test.mjs` falha se algum prompt, categoria, skill ou o pipeline voltar a exigir acessibilidade, LGPD ou veredito de bloqueio. Ele existe para impedir que as outras travas voltem.
+- **Missão:** o teste `tests/repositorio.test.mjs` falha se algum prompt, categoria, skill ou o pipeline voltar a exigir acessibilidade, LGPD ou veredito de bloqueio. Ele existe para impedir que as travas voltem.
+- **Taxonomia:** o teste `tests/taxonomia.test.mjs` falha se a organização por domínio se desfizer: módulo fora do mapa, nome exportado duas vezes, categoria sem domínio, skill sobrando ou índice desatualizado. Veja [Taxonomia](Taxonomia).
 
 Quem precisar de acessibilidade, conformidade ou LGPD numa entrega específica trata isso no repositório do produto.

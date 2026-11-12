@@ -1,0 +1,107 @@
+# Diagramas e formatos visuais
+
+**É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós?**
+
+Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md).
+
+Gatilhos que acionam o domínio no `plano`: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma.
+
+## Decisões em ordem
+
+1. Separar: diagrama técnico mantido como código (diagramTool) ou peça de comunicação (chooseVisualFormat) — `diagramTool`
+2. Escolher o formato visual pela intenção entre os 18 da galeria — `chooseVisualFormat` — `node src/cli.mjs formato --intencao <texto>`
+3. Respeitar os tetos do tipo de diagrama — `diagramLimitCheck`
+4. Montar o prompt visual em seis blocos — `buildVisualPrompt` — `node src/cli.mjs formato --id <formato>`
+5. Distribuir quadros e matrizes — `boardLayout`
+6. Escolher o motor de grafo pelo número de nós — `graphEngine` — `node src/cli.mjs decidir --nos <n>`
+7. Garantir letra legível no SVG — `effectiveFontPx`
+
+## Como a skill conduz
+
+Domínio `diagramas`. Módulos em `src/algoritmos/diagramas/`: `diagramas`, `formatos`, `quadros`, `grafos` e `svg-legivel`.
+
+### Sequência
+
+1. **Separar a peça.** Há três caminhos:
+   - diagrama técnico mantido como código: `diagramTool`. Se alguém salva ou volta a editar, vai para um editor; até uma dúzia de elementos, Mermaid; acima disso, D2 ou Graphviz;
+   - peça de comunicação: `chooseVisualFormat`;
+   - rede com mais de 300 nós: `graphEngine`.
+2. **Formato visual** (`chooseVisualFormat`; `node src/cli.mjs formato --intencao "..."`). A intenção escolhe um dos 18 formatos de `FORMATOS_VISUAIS`, por exemplo:
+
+   | Intenção | Formato |
+   |---|---|
+   | causa escondida | iceberg |
+   | entregas por mês | roadmap |
+   | perda por etapa | funil |
+   | passagem entre áreas | raias |
+3. **Tetos** (`diagramLimitCheck`):
+   - fluxograma: 15 caixas;
+   - sequência: 8 mensagens;
+   - raias: 5;
+   - organograma: 4 níveis;
+   - ER: 15 tabelas;
+   - Venn: 3 conjuntos;
+   - grafo de força: pelo menos 20 nós.
+4. **Prompt visual** (`buildVisualPrompt`; `formato --id <formato>`). São seis blocos: contexto, dados, estilo visual, regras, formato de saída e critério de pronto.
+   - Escala da galeria (`ESCALA_GALERIA`): título de 42 a 56 px, números de 54 a 64 px e notas de 14 a 18 px.
+   - Rótulos dentro de forma têm até 6 palavras.
+   - A peça tem 2.400 px ou mais.
+   - A paleta da galeria é `PALETA_GALERIA`.
+5. **Quadros e matrizes:**
+   - `boardLayout` monta o calendário editorial em 5 raias, a retrospectiva em 6 grupos de 3 colunas e o quadro de GEO em 6 colunas;
+   - `CAMPOS_CARTAO` dá os campos de cada cartão;
+   - `matrix2x2` põe esforço no eixo X e impacto no eixo Y, de 1 a 5 (ganho rápido quando o impacto é 4 ou mais e o esforço até 3);
+   - `weightedMatrix` soma nota vezes peso;
+   - `validateTimeline` confere de 5 a 9 marcos.
+6. **Grafo** (`graphEngine`, `sigmaSettings`, `nodeSize`):
+   - React Flow até 300 nós;
+   - d3-force em Canvas até 3 mil;
+   - Cytoscape até 8 mil;
+   - Sigma em WebGL até 100 mil;
+   - cosmos.gl na GPU acima disso.
+
+   O layout de força roda em Web Worker.
+7. **SVG legível** (`effectiveFontPx`, `fontFixFactor`, `wrapLabel`): letra efetiva de pelo menos 12 px na tela. O fator de correção é o teto de 12 dividido pela menor letra.
+
+Editor de fluxo: `refuseConnection` recusa ciclo, duplicata e par proibido, e `incompletePath` aponta os nós soltos.
+
+### Executar
+
+- `diagramas`: técnico.
+- `formatos-visuais`: peça.
+- `grafos-rede`: rede.
+
+### Profundidade
+
+`orientacoes/diagramas/README.md`. Os principais são o 19 (galeria de 18 formatos) e o 30 (diagramas). Receitas: `receitas/diagramas/`, com os 54 prompts da galeria, `formatos.json`, os diagramas do leadlovers e os mapas.
+
+## Módulos
+
+| Módulo | O que faz | Funções |
+|---|---|---|
+| [`diagramas/diagramas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/diagramas.mjs) | Technical diagrams: catalog limits per type, tool choice by the boundary test, and a flow editor that refuses invalid connections and reports incomplete paths. | `LIMITES_DIAGRAMA`, `diagramLimitCheck`, `diagramTool`, `refuseConnection`, `incompletePath` |
+| [`diagramas/formatos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/formatos.mjs) | The 18 visual formats of the gallery: choice by intent, gallery type scale and the six-block visual prompt. Scores each format by matched terms; ties keep catalog order. Returns the best and two runners-up. | `FORMATOS_VISUAIS`, `chooseVisualFormat`, `visualFormat`, `ESCALA_GALERIA`, `BLOCOS_PROMPT_VISUAL`, `buildVisualPrompt` |
+| [`diagramas/quadros.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/quadros.mjs) | Boards and matrices: board states, board layouts with lanes, grids and columns, card fields, 2x2 and weighted matrices and the timeline check. | `boardStates`, `QUADROS`, `CAMPOS_CARTAO`, `boardLayout`, `matrix2x2`, `weightedMatrix`, `validateTimeline` |
+| [`diagramas/grafos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/grafos.mjs) | Graphs and networks: engine by node count, Sigma and ForceAtlas2 settings, node size by degree. Graph engine by node count (chapters 19 and 35). | `graphEngine`, `sigmaSettings`, `nodeSize` |
+| [`diagramas/svg-legivel.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/svg-legivel.mjs) | Legible SVG: declared size to px, transform scale, effective size on screen, font fix factor and label wrapping. Declared size to px: pt * 4/3, rem * 16, em and % by the inherited size, named sizes, default 16. | `fontFixFactor`, `fixFontSize`, `resolveFontPx`, `transformScale`, `effectiveFontPx`, `wrapLabel` |
+
+## Categorias do pipeline
+
+| Categoria | Título | Gatilhos | Portões |
+|---|---|---|---|
+| [`diagramas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/diagramas/README.md) | Diagramas de fluxo, arquitetura e processo | diagrama, arquitetura, c4, sequencia, mermaid, d2, er , estados | svg |
+| [`formatos-visuais`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/formatos-visuais/README.md) | Formatos visuais: quadros, infográficos e diagramas de negócio | infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, blueprint, swimlane, raias, fluxograma | svg, exuberancia |
+| [`grafos-rede`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/grafos-rede/README.md) | Grafos, redes e fluxos vivos | grafo, rede, nos, entidades, conhecimento | exuberancia |
+
+## Guias
+
+| Papel | Guia |
+|---|---|
+| principal | [Galeria de 18 formatos visuais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/19-galeria-de-18-formatos-visuais.md) |
+| principal | [Diagramas do leadlovers2026: escolha da ferramenta, SVG legível, tema e densidade](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) |
+| complementar | [Mapas, diagramas, grafos e cenas espaciais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/10-mapas-diagramas-e-cenas-espaciais.md) |
+| complementar | [Quadros, whiteboards e mapas visuais](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/18-quadros-whiteboards-e-mapas-visuais.md) |
+
+## Receitas (5)
+
+Índice em [`receitas/diagramas/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/diagramas/README.md): `diagramas-canvas-grafos.txt`, `diagramas-leadlovers.md`, `formatos-prompts-galeria.md`, `formatos.json`, `mapas-geoespacial.txt`.

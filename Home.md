@@ -2,47 +2,67 @@
 
 **Exuberância e profundidade tecnológica em visual, layout e design.**
 
-O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas que impressionam:
+O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vários LLMs) com o que eles precisam para construir telas e peças que impressionam:
 
-- **Algoritmos:** cor no limite do gamut, tipografia em escala dramática, molas de movimento, layout de painel denso e decisões de visualização pelo volume de dados.
-- **Skills:** dez skills prontas para instalar no agente.
-- **Orientações:** 34 guias, destilados dos cursos [Frontends com Vibecoding](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), [Claude Sheets, Whiteboards e Data](https://alexandrecaramaschi.com/educacao/claude-sheets-whiteboards-data), [Vídeo com IA](https://alexandrecaramaschi.com/educacao/video-com-ia-claude-code-codex-elevenlabs) [Astra Profundo](https://alexandrecaramaschi.com/educacao/astra-profundo) [NotebookLM: criar conteúdo](https://alexandrecaramaschi.com/educacao/notebooklm-criar-conteudo) e dos [guias de design do leadlovers2026](https://brasilgeo.ai/leadlovers2026/design/).
-- **Stack:** completa e moderna, em 11 camadas, com as versões já conferidas.
-- **Receitas:** os 46 códigos práticos do curso de frontends e os 54 prompts da galeria de formatos visuais.
+- **Algoritmos:** 29 módulos e 235 funções puras.
+- **Skills:** 9.
+- **Guias:** 34.
+- **Receitas:** 54.
+- **Stack:** completa e moderna.
 
-> Acessibilidade e LGPD não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: portão aqui só sugere como deixar a peça mais forte e não bloqueia entrega. Veja [Missão](Missao).
+Tudo se organiza numa taxonomia de nove domínios, sem ambiguidade nem duplicação.
 
-## Por onde começar
+> Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
+
+## Para um agente começar
+
+```bash
+node src/cli.mjs plano "Landing do curso com herói 3D"
+```
+
+O plano devolve:
+
+- os domínios na ordem;
+- a categoria do pipeline;
+- as skills a carregar;
+- as decisões numeradas, com a função de cada uma;
+- os guias principais e os comandos.
+
+O passo a passo está em [Protocolo do agente](Protocolo-do-Agente).
+
+## Os nove domínios
+
+| Domínio | Pergunta | Skill |
+|---|---|---|
+| [Direção](Dominio-Direcao) | O que a peça provoca e qual ousadia a torna própria? | `direcao-de-arte` |
+| [Fundamentos visuais](Dominio-Fundamentos) | Que cor, tipografia, tokens, movimento e ícones dão potência? | `sistema-visual` |
+| [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta? | `layout-e-navegacao` |
+| [Dados e painéis](Dominio-Dados) | Que gráfico, que técnica e quantos números por tela? | `dados-e-paineis` |
+| [Diagramas e formatos visuais](Dominio-Diagramas) | Diagrama técnico, peça de comunicação ou rede de nós? | `diagramas-e-formatos` |
+| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` |
+| [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série sai a mídia? | `video-e-pecas` |
+| [Código e stack](Dominio-Codigo) | Que stack, onde mora o estado, código limpo? | `stack-moderna-2027` |
+| [Qualidade](Dominio-Qualidade) | Ficou potente e sem cara de IA? | `frontend-exuberante` |
+
+A ordem do plano é sempre a mesma:
+
+1. **Direção** abre.
+2. **Fundamentos** entram como base visual.
+3. **Domínios do pedido** vêm no meio.
+4. **Qualidade** fecha.
+
+O mapa completo e as fronteiras entre categorias estão em [Taxonomia](Taxonomia).
+
+## Por onde seguir
 
 | Quero | Página |
 |---|---|
 | Entender o propósito e os limites | [Missão](Missao) |
-| Rodar os comandos em 5 minutos | [Começar](Comecar) |
-| Saber o que cada algoritmo decide | [Algoritmos](Algoritmos) |
-| Instalar as skills no Claude Code | [Skills](Skills) |
-| Montar a stack de um projeto novo | [Stack e bibliotecas](Stack-e-Bibliotecas) |
-| Construir um painel com muitos números | [Painéis densos](Paineis-Densos) |
-| Construir cena 3D, orquestrador ou grafo | [Cenas e grafos](Cenas-e-Grafos) |
-| Tirar a cara de IA de uma tela | [Direção de arte e cara de IA](Direcao-de-Arte-e-Cara-de-IA) |
-| Fazer infográfico, roadmap, funil, quadro ou planilha visual | [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e-Quadros) |
-| Dirigir vídeo, storyboard, cena gerada e legenda | [Vídeo exuberante](Video-Exuberante) |
-| Melhorar um projeto visual em rodadas, com direção de arte, foto, coleção e 3D | [Iteração visual dirigida](Iteracao-Visual-Dirigida) |
-| Derivar slides, carrossel, cards, capas, legendas e cortes de uma peça principal | [Pacote de peças](Pacote-de-Pecas) |
-| Aplicar os guias de navegação, diagramas, gráficos, Tailwind, React e ícones do leadlovers2026 | [Guias do leadlovers2026](Guias-Leadlovers) |
-| Gerar com o pipeline multi-LLM | [Categorias e pipeline](Categorias-e-Pipeline) |
-| Ler o conhecimento do curso por tema | [Orientações do curso](Orientacoes-do-Curso) |
-| Acrescentar algo ao repositório | [Contribuir](Contribuir) |
-
-## Em números
-
-| Item | Quantidade |
-|---|---|
-| Guias de orientação | 34, cobrindo cinco cursos e os seis guias de design do leadlovers2026 |
-| Módulos de algoritmo | 25, funções puras sem dependência |
-| Skills de agente | 10 |
-| Categorias do pipeline | 15 |
-| Bibliotecas catalogadas | 159 (146 do curso e 13 do bônus) |
-| Camadas da stack | 11 |
-| Receitas | 46 códigos de frontend, 54 prompts de formatos visuais e 20 códigos de vídeo |
-| Formatos visuais | 18 |
-| Testes | 69, sem chamada de rede |
+| Rodar os comandos | [Começar](Comecar) |
+| Saber como um agente usa o repositório | [Protocolo do agente](Protocolo-do-Agente) |
+| Ver o mapa e o que a reorganização desfez | [Taxonomia](Taxonomia) |
+| Escolher a categoria do pipeline | [Categorias e pipeline](Categorias-e-Pipeline) |
+| Instalar as skills | [Skills](Skills) |
+| Montar a stack | [Stack e bibliotecas](Stack-e-Bibliotecas) |
+| Saber de onde veio cada guia | [Fontes](Fontes) |
+| Acrescentar algo sem quebrar a taxonomia | [Contribuir](Contribuir) |

@@ -1,0 +1,100 @@
+# Dados e painéis
+
+**Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela?**
+
+Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md).
+
+Gatilhos que acionam o domínio no `plano`: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, serie, echarts, dados, relatorio de numeros.
+
+## Decisões em ordem
+
+1. Escolher o gráfico pela pergunta de quem lê — `chartForQuestion` — `node src/cli.mjs decidir --pergunta <texto>`
+2. Escolher a técnica pelo volume e reduzir séries longas — `renderTechnique` — `node src/cli.mjs decidir --pontos <n>`
+3. Conferir marcas por pixel, orçamento de séries e pilha ou matriz — `formBudgetCheck`
+4. Escolher a estratégia da tabela pelo número de linhas — `tableStrategy` — `node src/cli.mjs decidir --linhas <n>`
+5. Tratar ausência, zero, base zero e espera — `rate`
+6. Aplicar o tema do ECharts a partir da paleta vibrante — `echartsTheme`
+
+## Como a skill conduz
+
+Domínio `dados`. Módulos: `src/algoritmos/dados/graficos.mjs`, `tabelas.mjs` e `estados.mjs`. O bento do painel fica no domínio `layout` (`bentoLayout`, `densityScore`).
+
+### Sequência
+
+1. **Gráfico pela pergunta** (`chartForQuestion`; `node src/cli.mjs decidir --pergunta "..."`). Cada tipo de pergunta pede uma forma:
+
+   | Pergunta | Gráfico |
+   |---|---|
+   | tempo | linha |
+   | comparação | barra horizontal ordenada |
+   | parte do todo | barra empilhada a 100% |
+   | meta | bullet |
+   | fluxo | sankey |
+   | onde | mapa coroplético por taxa |
+   | número | KPI com sparkline |
+
+   Pizza só com até 3 fatias. Velocímetro, 3D decorativo e eixo duplo ficam fora (`axisCheck`, que admite o Pareto).
+2. **Técnica pelo volume** (`renderTechnique`): SVG até 2 mil pontos por série, Canvas até 200 mil, e WebGL ou renderização progressiva acima disso. Série longa é reduzida por `lttb`, ou por `minMaxAggregate` quando o pico precisa aparecer.
+3. **Limites** (`marksPerPixel`, `formBudgetCheck`, `stackOrMatrix`):
+   - linha com até 1 ponto por pixel;
+   - barra com pelo menos 3 px, que vira linha acima de 60 barras;
+   - até 4 séries com legenda, 15 barras e 5 camadas empilhadas;
+   - a pilha vira matriz quando as camadas se cruzam ou passam de 5.
+4. **Tabela** (`tableStrategy`; `decidir --linhas <n>`):
+   - até 300 linhas: nativa, com corte em 12 visíveis;
+   - até 2 mil: nativa;
+   - até 100 mil: virtualizada;
+   - acima disso: fatias do servidor, ou canvas quando os dados são locais;
+   - edição vai para o AG Grid, e pivô para o AntV S2;
+   - abaixo de 600 px, a tabela vira cartões.
+
+   Planilha: `ABAS`, `conditionalScale` (três pontos em OKLCH) e `dataBar`.
+5. **Estados** (`rate`, `chartState`, `skeletonPolicy`):
+   - ausência vira "Sem informação" e base zero vira "Sem base";
+   - o rótulo mantém a origem (30/40);
+   - o esqueleto entra só entre 1 e 10 s de espera.
+6. **Tema** (`echartsTheme`): tema do ECharts a partir de `vividPalette`, com linha de 3 px, área com 18% de opacidade e tooltip de vidro.
+
+### Acabamento de painel
+
+- **KPI-herói:** de 88 a 120 px, com denominador e duas comparações.
+- **Contagem:** com `@number-flow/react`, de 400 a 800 ms.
+- **Entrada:** `stagger(n, { perfil: 'painel' })`.
+- **ECharts:** importado sob demanda, com `dispose` ao sair e `echarts.connect` entre visões do mesmo eixo.
+- **Tela:** até 12 visões, com o índice de densidade acima de 0,25.
+
+### Executar
+
+- `graficos`: um gráfico isolado.
+- `paineis-densos`: a tela inteira.
+
+### Profundidade
+
+`orientacoes/dados/README.md`. O principal é o 09, com o guia do painel grande em nove passos. Receitas: `receitas/dados/`, com o laboratório de painel denso, as tabelas e os gráficos do leadlovers.
+
+## Módulos
+
+| Módulo | O que faz | Funções |
+|---|---|---|
+| [`dados/graficos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/graficos.mjs) | Charts: form from the question, drawing technique from volume, series reduction (LTTB and min/max), marks per pixel, series budget per form, stack or matrix, axis check and the ECharts theme. | `chartForQuestion`, `LIMITES_DESENHO`, `renderTechnique`, `lttb`, `minMaxAggregate`, `marksPerPixel`, `ORCAMENTO_FORMA`, `formBudgetCheck`, `stackOrMatrix`, `axisCheck`, `echartsTheme` |
+| [`dados/tabelas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/tabelas.mjs) | Tables and spreadsheets: the single table strategy by row count, spreadsheet tab templates, vivid conditional color scale, in-cell data bar and filter debounce. | `tableStrategy`, `CSV_SEPARADOR`, `ABAS`, `conditionalScale`, `dataBar`, `FILTRO_TABELA_MS` |
+| [`dados/estados.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/estados.mjs) | Data states: rate with absence, zero and zero base kept apart, chart state classifier and skeleton policy. Chart state classifier (section "Números, datas e estados"). | `chartState`, `skeletonPolicy`, `rate` |
+
+## Categorias do pipeline
+
+| Categoria | Título | Gatilhos | Portões |
+|---|---|---|---|
+| [`graficos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/graficos/README.md) | Gráficos e painéis de dados | grafico, serie, barra, linha, dispersao | nenhum |
+| [`paineis-densos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/categorias/paineis-densos/README.md) | Painéis densos de dados | painel, dashboard, kpi, indicadores, cockpit, metricas | css, exuberancia |
+
+## Guias
+
+| Papel | Guia |
+|---|---|
+| principal | [Gráficos e painéis densos, tabelas pesadas e data grids](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/09-graficos-e-paineis-densos.md) |
+| complementar | [Gráficos do Leadlovers: catálogo de 54 formas, paleta calculada, galeria densa e oficinas](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) |
+| complementar | [Planilhas visuais e painéis de dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/17-planilhas-visuais-e-paineis-de-dados.md) |
+
+## Receitas (4)
+
+Índice em [`receitas/dados/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/dados/README.md): `graficos-leadlovers.md`, `lab-painel-denso.txt`, `painel-denso-prompts.txt`, `tabelas-data-grids.txt`.

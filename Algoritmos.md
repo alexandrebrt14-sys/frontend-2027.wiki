@@ -153,6 +153,10 @@ Detalhes em [Formatos visuais, planilhas e quadros](Formatos-Visuais-Planilhas-e
 
 Detalhes em [Vídeo exuberante](Video-Exuberante).
 
+## `direcao-iterativa.mjs`: método do Astra Profundo
+
+Referências com papel, rodada de uma variável, nota de continuidade, seis funções de tipografia e cor, sete estados do fluxo, rubrica comparável, ficha de direção, prova de recorte, matriz de coleção, CSS de profundidade em cinco camadas, formato 3D pela pergunta, painel de ação com mola e ocupação. Detalhes em [Iteração visual dirigida](Iteracao-Visual-Dirigida).
+
 ## Base herdada
 
 `cor.mjs`, `paleta.mjs`, `tipografia.mjs`, `movimento.mjs`, `auditoria-css.mjs` e `auditoria-svg.mjs` cuidam do básico:

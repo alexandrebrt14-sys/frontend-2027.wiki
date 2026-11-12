@@ -5,8 +5,8 @@ Requer Node 22 ou superior. Não há dependências para instalar.
 ```bash
 gh repo clone alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test          # 48 testes, sem rede
-npm run skills    # copia as 7 skills para ~/.claude/skills
+npm test          # 52 testes, sem rede
+npm run skills    # copia as 8 skills para ~/.claude/skills
 ```
 
 ## Comandos de exuberância

@@ -46,6 +46,14 @@ Os 35 capítulos do curso [Frontends com Vibecoding](https://alexandrecaramaschi
 | `21-montagem-legenda-formatos-e-revisao-visual.md` | 12, 13, 14, 17 e 20 | Corte por pausa, vertical pelo rosto, legenda acesa, rubrica de seis defeitos, ffmpeg |
 | `22-video-programatico-remotion-e-hyperframes.md` | 19, 21, 22 e 23 | Escala pela largura, entrada escalonada, cena como página web, ciclo de prévia |
 
+## Curso Astra Profundo
+
+| Guia | Capítulos | Destaques |
+|---|---|---|
+| `23-astra-composicao-tipografia-e-interface.md` | 1 e 3 a 10 | Referências com papel, rodada de uma variável, seis funções de tipografia e cor, sete estados do fluxo, rubrica de cinco critérios |
+| `24-astra-direcao-de-arte-imagem-e-colecao.md` | 11 a 16 | Ficha de direção, fotografia em cinco elementos, edição em quatro passos, coleção, entrega editável |
+| `25-astra-movimento-3d-jogo-video-e-painel.md` | 17 a 24, 29 a 31 | Painel de ação, profundidade em camadas, 3D pela pergunta, Blender, jogo, filme, painel, portfólio |
+
 ## Onde a lente exuberante mudou o curso
 
 - No briefing, a parte de acessibilidade virou **ousadia**.

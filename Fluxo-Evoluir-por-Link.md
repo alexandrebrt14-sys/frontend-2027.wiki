@@ -11,6 +11,12 @@ node src/cli.mjs evoluir https://seusite.com --repo ../codigo \
 
 Código: [`src/adaptadores/site.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/adaptadores/site.mjs) (captura), [`src/evolucao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/evolucao.mjs) (diagnóstico e plano), [`src/execucao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/execucao.mjs) (execução).
 
+## Diagnóstico e modos de refinamento
+
+- [Diagnóstico profundo](Diagnostico-Profundo): cobertura, 18 investigações, dados não medidos e comparação de amostras equivalentes.
+- [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica): `--modo limpeza` ou `--pedido "reduzir excessos"`; preserve funções e densidade útil.
+- [Dashboards para decisão](Dashboards-para-Decisao): `dashboard contexto.json` ou `--contexto-dados contexto.json`; conecta persona, métricas, visuais, interações e ação às cinco waves. O contexto é limitado a 256 KiB e não valida a origem por si só.
+
 ## 1. Diagnóstico
 
 O Chromium abre a URL, segue os links da navegação (até 5 páginas, `--paginas`), captura 390 e 1440 px e mede: cores pintadas por área, tamanhos de fonte, sombras, vidro e 3D, animações em curso, canvas e WebGL, números visíveis, rolagem horizontal, quadros por segundo, stack (Next, React, Tailwind, ECharts, GSAP, Three...), estrutura (navegação, botões, formulários, tabelas, imagens), CSS moderno em uso, maior conteúdo (LCP), deslocamento (CLS) e bytes.
@@ -35,7 +41,7 @@ O perfil do site (painel, aplicativo, portal ou landing) sai dos sinais de tabel
 
 ### Rolagem até o fim e estados interativos
 
-Antes de medir, o Chromium rola a página uma tela por vez até o fim (`scrollToEnd`: 300 ms por passo, teto de 4 s) e volta ao topo, para que imagens carregadas sob demanda e animações guiadas pela rolagem entrem na conta. Depois mede seis estados além do repouso (`captureStates`, teto de 6 s por página): ponteiro sobre o primeiro botão primário e sobre o primeiro cartão, menu aberto em 390 px, foco no primeiro campo, tema escuro e modal quando há gatilho óbvio. `scoreStates` compara cada estado com o repouso (cor viva que apareceu, escala, sombra e 3D, transição em curso) e `mergeStatesIntoMetrics` leva o resultado aos eixos de movimento e profundidade. Na fumaça real, a nota renderizada de uma tela subiu de 36 para 50 só por medir o hover. Opções `rolar: false` e `estados: false` mantêm a captura antiga.
+Antes de medir, o Chromium rola a página uma tela por vez até o fim (`scrollToEnd`: 150 ms por passo, teto de 4 s) e volta ao topo, para que imagens carregadas sob demanda e animações guiadas pela rolagem entrem na conta. Depois mede seis estados além do repouso (`captureStates`, teto de 6 s por página): ponteiro sobre o primeiro botão primário e sobre o primeiro cartão, menu aberto em 390 px, foco no primeiro campo, tema escuro e modal quando há gatilho óbvio. `scoreStates` compara cada estado com o repouso (cor viva que apareceu, escala, sombra e 3D, transição em curso) e `mergeStatesIntoMetrics` leva o resultado aos eixos de movimento e profundidade. Na fumaça real, a nota renderizada de uma tela subiu de 36 para 50 só por medir o hover. Opções `rolar: false` e `estados: false` mantêm a captura antiga.
 
 ## 2. Plano fixo de 5 waves
 
@@ -47,16 +53,16 @@ Antes de medir, o Chromium rola a página uma tela por vez até o fim (`scrollTo
 | 4 | Movimento e profundidade | fundamentos, imersivo | movimento, profundidade |
 | 5 | Código moderno, desempenho e acabamento | codigo, qualidade | CSS moderno, desempenho |
 
-Cada wave vira um prompt pronto para Codex ou Claude Code: o estado de partida ou o resumo da wave anterior, os gaps da área do mais grave ao mais leve, as decisões em ordem (as pedidas pelos gaps primeiro), a leitura que cabe em 28 mil tokens, a entrega, as metas por área (80 ou mais) e a instrução de gravar `RESUMO-WAVE-n.md` e fazer commit.
+Cada wave vira um prompt pronto para Codex ou Claude Code: contexto e passagem, lacunas, decisões, leitura, entrega e critérios. Metas de 80 ou mais pertencem ao modo de evolução visual. Limpeza e dashboards contextualizados usam suas provas de clareza, preservação e decisão. O agente registra `RESUMO-WAVE-n.md` e faz commit.
 
 ## 3. Execução
 
-Com `--executar`, para cada wave: o agente roda no repositório (`claude -p` ou `codex exec`, prompt pela entrada padrão), o build roda (se quebrar, o agente recebe o erro e corrige uma vez), o comando de publicação roda, o diagnóstico roda de novo na URL (`--revisao` para uma URL de pré-visualização) e a comparação antes/depois por área fica em `saida/evolucao/<host>/`.
+Com `--executar`, cada wave roda no repositório, passa pelo build e pode publicar uma prévia com `--previa`. O diagnóstico espera a sentinela antes de medir. Se o build quebrar, há até dois reparos e depois reversão; produção só ocorre com `--publicar` explícito, uma vez no fim, salvo `--producao-por-wave`. Resultados ficam em `saida/evolucao/<host>/`.
 
 ## 4. Rodada final
 
-Depois da wave 5, um novo diagnóstico gera a wave 6 só com as áreas abaixo de 80 e os gaps de severidade 2 ou mais. Sem gaps, a wave 6 vira polimento: uma ousadia a mais e um enfeite a menos em cada página.
+Depois da wave 5, a wave 6 trata as lacunas restantes. Limpeza não repõe ornamentos para recuperar nota; dashboards encerram com as provas analíticas e a tarefa ainda pendentes de validação. Sem evidência, o diagnóstico explicita a limitação.
 
-## Exemplo real
+## Exemplo histórico do protocolo visual (12/11/2026)
 
-Em brasilgeo.ai/leadlovers2026/design (12/11/2026): nota 64, perfil painel, 2 páginas. Gaps: título de 48 px (!!!), cores fora de oklch, só fontes de sistema, 23 destinos na navegação, tabela de 201 linhas, sem canvas nem WebGL, seis recursos de CSS ausentes, 13% das imagens em WebP ou AVIF. Cinco waves de 10 a 27 mil tokens de leitura cada.
+Este registro precede os modos de limpeza e decisão; não define metas para eles. Em brasilgeo.ai/leadlovers2026/design (12/11/2026): nota 64, perfil painel, 2 páginas. Gaps: título de 48 px (!!!), cores fora de oklch, só fontes de sistema, 23 destinos na navegação, tabela de 201 linhas, sem canvas nem WebGL, seis recursos de CSS ausentes, 13% das imagens em WebP ou AVIF. Cinco waves de 10 a 27 mil tokens de leitura cada.

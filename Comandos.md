@@ -1,26 +1,28 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 12/11/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 17/11/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
 
 Entrada normal: um link
-  diagnosticar <url> [--paginas 5] [--json]  abre a página ou portal no Chromium, segue os links e
+  diagnosticar <url> [--paginas 5] [--larguras 390,1440] [--json]  abre a página ou portal no Chromium, segue os links e
                                          diagnostica dez áreas (cor, tipografia, layout, fluxos, dados,
                                          movimento, profundidade, CSS moderno, desempenho, consistência)
   mapa <pasta> [--json]                  mapa factual do código: stack, scripts, rotas, componentes, tokens,
                                          fontes, design system, git, lacunas e próximos passos (só leitura)
   evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--previa cmd] [--publicar cmd]
           [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--git cmd]
-          [--ousadia 1..3] [--semente n] [--executar]
+          [--ousadia 1..3] [--semente n] [--modo auto|limpeza|evolucao] [--pedido "<objetivo>"] [--executar]
                                          mapa do repo + diagnóstico + plano fixo de 5 waves + rodada final;
                                          com --executar roda o agente no repo, builda (dois reparos, depois
                                          reverte), publica a prévia por wave e a produção uma vez no fim,
                                          espera a sentinela e mede de novo. --revisor só quando o dono pedir.
+                                         --modo e --pedido também valem em diagnosticar; limpeza compara
+                                         clareza e preservação de funções, sem impor mais ornamentos.
 
 Entrada para agentes:
-  waves "<pedido>" [--wave n] [--janela 24000] [--repo pasta] [--json]
+  waves "<pedido>" [--wave n] [--janela 24000] [--repo pasta] [--modo auto|limpeza|evolucao] [--json]
                                          lê intenção, escopo e stack do pedido e divide o trabalho em
                                          waves por etapa do frontend, cada uma com o que carregar
   plano "<pedido>" [--json]              domínios, categoria, skills, decisões em ordem, guias e comandos
@@ -47,6 +49,9 @@ layout:
   painel <itens.json> [--largura 1440]   bento de 12 colunas, CSS e densidade
 
 dados e diagramas:
+  dashboard <contexto.json> [--json]   diagnóstico de métricas, estratégia e visuais acionáveis por decisão
+                                      (metadados até 256 KiB; sem consulta a banco ou perfilamento de linhas)
+  --contexto-dados <contexto.json>    também em waves, diagnosticar e evoluir; personaliza as cinco waves
   decidir --pergunta <texto> | --pontos <n> | --linhas <n> | --nos <n>
   formato --intencao <texto> | --id <formato> [--contexto <texto>]
 

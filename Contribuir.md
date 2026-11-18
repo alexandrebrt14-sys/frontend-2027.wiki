@@ -1,6 +1,6 @@
 # Contribuir
 
-As regras completas estão em [`AGENTS.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/AGENTS.md). O CI roda só `npm test` (208 testes, sem rede).
+As regras completas estão em [`AGENTS.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/AGENTS.md). O CI roda só `npm test` (254 testes, sem rede).
 
 ## Regras
 
@@ -18,7 +18,7 @@ As regras completas estão em [`AGENTS.md`](https://github.com/alexandrebrt14-sy
 | Módulo | `src/algoritmos/<dominio>/` | `modulos` do domínio e `export *` no `index.mjs` do domínio |
 | Categoria | `categorias/<nome>/` com `categoria.json` (`dominio`, `gatilhos`, `portoes`) e três prompts | `categorias` do domínio; regra em `fronteiras` se houver vizinha ambígua |
 | Skill | `skills/<nome>/SKILL.md` | só para domínio novo; cada domínio tem uma skill, com bloco "Boa escrita" |
-| Guia | `orientacoes/<dominio>/<nn>-<tema>.md`, título e linha "Fonte" (curso, guia do leadlovers2026 ou pesquisa do geo-orchestrator) | `orientacoes` do domínio, principal ou complementar |
+| Guia | `orientacoes/<dominio>/<nn>-<tema>.md`, título e linha "Fonte" (curso, guia do leadlovers2026 ou pesquisa identificada) | `orientacoes` do domínio, principal ou complementar |
 | Receita | `receitas/<dominio>/` | entra no índice gerado |
 | Área do diagnóstico | `AREAS` em `src/evolucao.mjs`, com domínio e wave | teste em `tests/evolucao.test.mjs` |
 | Comando | `src/cli.mjs` (ajuda, `parseArgs`, `case`) | aparece em [Comandos](Comandos) na próxima geração da Wiki |

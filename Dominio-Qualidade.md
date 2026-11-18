@@ -2,9 +2,9 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 12 decisões, 5 módulos, 2 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 16 decisões, 7 módulos, 4 guias, 3 receitas.
 
-Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento.
+Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar.
 
 ## Decisões em ordem
 
@@ -14,22 +14,38 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 4. Conferir SVG: viewBox, fill e letra efetiva — `auditSvg`
 5. Medir a tela renderizada em 390 e 1440 px: cor viva, escala, profundidade, movimento e quadros por segundo — `auditRenderedExuberance` — `node src/cli.mjs tela <arquivo.html>`
 6. Mapear o repositório alvo antes da wave 1: stack, rotas, componentes, tokens, fontes e scripts — `node src/cli.mjs mapa <pasta>`
-7. Diagnosticar um site pelo link em dez áreas e montar o plano de cinco waves incrementais mais a rodada final — `node src/cli.mjs evoluir <url>`
+7. Diagnosticar um site pelo link em onze áreas e montar o plano de cinco waves incrementais mais a rodada final — `node src/cli.mjs evoluir <url>`
 8. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
 9. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
 10. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
 11. Medir na tela a cobertura visual: seções com fluxo, gráfico, ícones, painel ou diagrama, ícones e gráficos desenhados — `scoreVisualCoverage`
 12. Medir o thumb (presença, pixels reais, genérico ou próprio, texto alternativo) e o conjunto de favicons (vetor, PNG, apple-touch, manifesto) — `scoreSharePreview`
+13. Separar evidência válida, cobertura parcial e dado não medido antes de recomendar alterações — `diagnosticCoverage`
+14. Escolher investigações por subcategoria, com prova observável e critério de aceite em cada wave — `diagnosticProbePlan`
+15. Diagnosticar excesso, redundância e coerência entre rotas sem confundir densidade útil com poluição — `auditClarity`
+16. Comparar clareza e preservação de funções em demandas de limpeza — `compareClarity`
 
 ## Como a skill conduz
 
 Missão: exuberância e profundidade tecnológica em visual, layout e design. Acessibilidade, privacidade e burocracia ficam fora. Nada bloqueia a entrega; os portões só sugerem. Na dúvida entre conter e ousar, ouse.
+
+### Limpeza e visão sistêmica
+
+Pedidos de limpar, simplificar, reduzir excessos ou melhorar a visão sistêmica usam o modo `limpeza`, detectado por `waves`; com URL, passe `--modo limpeza` ou `--pedido "<demanda>"` em `evoluir`/`diagnosticar`. Leia [o guia de clareza](Limpeza-e-Visao-Sistemica). Mapeie tarefa, rotas, estados e consumidores; escolha manter, fundir, rebaixar, mover ou retirar com evidência e impacto. Preserve informação única, funções e assinatura. A densidade útil de um painel não é defeito.
+
+Nesse modo, as regras de adicionar visuais, ícones, navegação e movimento são condicionais à tarefa. A nota de exuberância é secundária; compare clareza e preservação nas mesmas amostras. Uma função desaparecida pede verificação, e contagem menor não prova tarefa concluída. O mapa sistêmico acompanha as cinco waves; pedido local continua com edição local.
 
 ### Entrada por link
 
 Pedido com URL de página ou portal: `node src/cli.mjs evoluir <url> --repo <código>` diagnostica onze áreas no Chromium (nota 0 a 100, perfil, stack, gaps com função), monta o plano fixo de 5 waves incrementais (fundação visual; estrutura, fluxos e conversão; dados e conteúdo; movimento e profundidade; código e desempenho) com prompt pronto por wave, e com `--executar` roda o agente, builda, publica a prévia, espera a sentinela e diagnostica de novo a cada wave, fechando com a wave 6 dos gaps que sobraram e a produção uma vez no fim. Com `--repo`, o mapa factual do código (`mapa <pasta>`: stack, scripts, rotas, componentes, tokens, fontes, design system, lacunas e próximos passos) entra no prompt da wave 1 e, resumido em seis linhas, nas seguintes. `diagnosticar <url>` faz só o diagnóstico.
 
 Dois princípios: "Quem escreve não corrige a própria prova" (o veredito da wave sai do diagnóstico, nunca do executor; `--revisor` só leitura é opcional) e "Conselheiro não executa" (mapa, diagnóstico, plano e revisor só leem). Regras cabem numa tela; o resto é espaço livre, com semente para repetir e ousadia para variar.
+
+Antes de agir sobre uma nota, leia `cobertura`, `perfisPorPagina` e `investigacoes` no diagnóstico. Sem evidência, a nota é `null`; cobertura parcial pede investigação do que faltou. As 18 subcategorias trazem prova e aceite por wave; `a-verificar` não significa teste já feito. Achado `observacao` tem evidência localizada; `heuristica` é inferência, e causa agrupada precisa ser confirmada. Preserve a stack e o design system. Comparação `inconclusiva` pede repetir rotas, larguras e estados, sem anunciar avanço. Para detalhes, leia [o guia de diagnóstico](Diagnostico-Profundo); para suporte de plataforma, confira a fonte e a versão no [registro de pesquisa](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/pesquisa/2026-09-a-11/fontes.json). `--larguras 390,768,1440` acrescenta a investigação de tablet.
+
+### Dashboards orientados à decisão
+
+Quando houver painel, métricas ou analytics, obter o contexto de decisão e usar `--contexto-dados <contexto.json>` em `waves`, `diagnosticar` ou `evoluir`; `dashboard <contexto.json>` gera a proposta sem navegador. Ler `dadosDecisao`: lacunas estatísticas não são inferidas de screenshots. Persona, horizonte e tarefa orientam prioridade, detalhamento e interação; taxa, base, período e atualização acompanham o visual. As cinco waves recebem provas próprias, com aprofundamento na wave 3. A [skill de dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md) e o [guia 50](Dashboards-para-Decisao) prevalecem sobre cotas de gráficos: cada vista precisa ajudar uma decisão, preservando densidade útil e coerência do conjunto.
 
 ### Protocolo (pedido sem link)
 
@@ -53,7 +69,7 @@ Dois princípios: "Quem escreve não corrige a própria prova" (o veredito da wa
 4. **Profundidade sob demanda.** Abra um guia de `orientacoes/<dominio>/` só quando a decisão pedir número ou receita que a skill não traz. Abra as receitas de `receitas/<dominio>/` só para copiar código pronto.
 5. **Geração.** Use `node src/cli.mjs gerar <categoria> --brief briefing.md --simular` para ver modelos e custo, e depois sem `--simular`. Ou implemente direto no projeto com a stack de `stacks/exuberante.json`.
 6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Para HTML, rode também `node src/cli.mjs tela <url servida ou prévia>`, que captura 390 e 1440 px no Chromium e mede, antes da cor, a composição (sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro, mídia na tela) pelas faixas das dez referências de produto, depois cor viva, escala, profundidade, movimento e quadros por segundo, e por fim a assinatura: quais das 18 técnicas das dez referências de vanguarda a tela tem (`presentes`) e quais faltam, por uso nas referências. Meça no host de verdade (bundle, especificidade e tema), nunca com CSS solto. Use `auditar-css` e `auditar-svg` quando houver CSS ou SVG, e `auditButtonCss` e `auditButtonMarkup` quando houver botões. Aplique as sugestões; nada bloqueia.
-7. **Crítica com print, obrigatória.** Capture topo, meio e fim em 1440 e 390 px no host real e leia as capturas antes de abrir o PR; uma grade quebrada ou um título em quatro linhas não passa pela nota, passa pelo olho. Compare com o briefing, acrescente uma ousadia e retire um enfeite.
+7. **Crítica com print, obrigatória.** Capture topo, meio e fim em 1440 e 390 px no host real e leia as capturas antes de abrir o PR; uma grade quebrada ou um título em quatro linhas não passa pela nota, passa pelo olho. Compare com o briefing, no modo de evolução, acrescente uma ousadia e retire um enfeite; no modo de limpeza, comprove foco e funções preservadas.
 
 ### Escolha da categoria quando o plano hesitar
 
@@ -64,7 +80,7 @@ As fronteiras ficam em `TAXONOMIA.md`. As mais comuns:
 - **Página ou componente:** `paginas` para a página inteira, `componentes-ui` para a peça reutilizável.
 - **Peça social ou deck:** `pecas-sociais` para carrossel, card e capa, `apresentacoes` para slides.
 
-### Sempre presente
+### Padrões do modo de evolução
 
 - **Elemento visual em toda seção** (`visualPlan`, guia 45 de dados): fluxo, gráfico, grade de ícones, painel denso, diagrama, linha do tempo ou comparação, pelo conteúdo da seção; ícone em todo título, cartão e item de lista. Seção só com texto é lacuna de severidade 3.
 - **Navegação, menus e botões melhorados a cada rodada** (`scoreNavigation`, `navigationPlan`, guia 46 de layout): o que existe fica e entram os próximos itens por peso (CTA no herói, sumário com scroll-spy, progresso, voltar ao topo, breadcrumb, busca ou paleta de comandos, menu fixo que encolhe, menu do celular em popover, botão com estados, rótulo com verbo e objeto).
@@ -104,6 +120,8 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/svg.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/svg.mjs) | SVG gate (advisory): viewBox, explicit fill on every <text> and effective font size at the screen width. | `auditSvg` |
 | [`qualidade/tela.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/tela.mjs) | Rendered-screen audit: scores what the browser actually painted (computed colors, type scale, depth, running animations, canvas and WebGL, numbers on screen, frame rate) instead of the source | `chromaOf`, `pageProfile`, `scoreComposition`, `scoreSignature`, `auditRenderedExuberance`, `scoreStates`, `mergeStatesIntoMetrics`, `combineAudits` |
 | [`qualidade/referencias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/referencias.mjs) | Reference sites the owner holds as the quality bar, measured in Chromium on 12/11/2026 at 1440 px: first visible h1, median of visible h2, first visible paragraph over 80 characters, page height, | `REFERENCIAS`, `familiaDe`, `faixasDeReferencia`, `FAIXAS`, `compareWithReferences` |
+| [`qualidade/diagnostico.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/diagnostico.mjs) | Evidence and next probes, separate from the project's visual preference score. Pure functions: no browser, network, model, writes or new dependencies. | `diagnosticCoverage`, `DIAGNOSTIC_PROBES`, `diagnosticProbePlan`, `diagnosticFindings`, `compareDiagnosticSamples`, `clsSessionValue` |
+| [`qualidade/clareza.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/clareza.mjs) | Local diagnostic heuristics for subtraction and system coherence. No universal density score. | `refinementIntent`, `CLARITY_GUIDE`, `CLARITY_WAVES`, `clarityWavePlan`, `auditClarity`, `compareClarity` |
 
 ## Guias
 
@@ -111,6 +129,8 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 |---|---|---|
 | principal | [Desempenho, publicação e cara de IA](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/12-desempenho-publicacao-e-cara-de-ia.md) | curso Frontends com Vibecoding, capítulos 23, 24 e 25 (revisão de 26/10/2026). |
 | principal | [Composição pelas referências: o que a tela precisa acertar antes da cor](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/43-composicao-pelas-referencias.md) | curso Frontends com Vibecoding, com as dez referências do dono medidas no Chromium em 12/11/2026 (Linear, Stripe, Anthropic, Vercel, Apple, Mercury, Supabase, Figma, A24, Booking). |
+| complementar | [Diagnóstico profundo do destino: evidência antes das cinco waves](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/48-diagnostico-profundo-2026.md) | pesquisa documental em fontes primárias, comunidades de autores, canais e papers, de 01/09 a 17/11/2026; registro em `pesquisa/2026-09-a-11/fontes.json`. |
+| complementar | [Clareza, limpeza e visão sistêmica](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/49-clareza-e-visao-sistemica.md) | pesquisa documental do próprio repositório (guias 43, 46 e 48) e pedido do proprietário em 17/11/2026. Os limiares abaixo são heurísticas locais de investigação, sem pretensão de norma universal. |
 
 ## Receitas (3)
 

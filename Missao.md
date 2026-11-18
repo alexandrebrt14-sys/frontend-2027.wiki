@@ -19,7 +19,7 @@ O frontend-2027 existe para **dar exuberância e profundidade tecnológica ao vi
 ## Como o repositório se comporta
 
 1. **Nunca é burocrático e nunca enche o caminho de travas.** Os portões apontam melhoria e não barram entrega.
-2. **Na dúvida entre conter e ousar, ousa.** A versão potente é o padrão.
+2. **Direção conforme o pedido.** A versão potente é o padrão; limpeza preserva identidade e reduz excessos, e dashboards seguem a decisão e o contrato dos dados.
 3. **Usa a stack completa por padrão.** O que é pesado carrega sob demanda.
 4. **Trata velocidade como parte do impacto.** Uma cena linda que engasga perde a força; o orçamento de desempenho vale como qualidade visual.
 5. **Escreve bem.** O texto da tela é parte do design: conclusão na frente, número amarrado, botão com verbo e objeto, sem adjetivo vazio.

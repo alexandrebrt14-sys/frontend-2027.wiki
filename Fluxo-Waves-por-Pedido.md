@@ -8,6 +8,12 @@ node src/cli.mjs waves "ajustar os botões do cabeçalho em src/Header.tsx, só 
 node src/cli.mjs waves "painel de vendas" --repo ../projeto --janela 16000 --json
 ```
 
+## Diagnóstico e modos de refinamento
+
+- [Diagnóstico profundo](Diagnostico-Profundo): cobertura, 18 investigações, dados não medidos e comparação de amostras equivalentes.
+- [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica): `--modo limpeza` ou `--pedido "reduzir excessos"`; preserve funções e densidade útil.
+- [Dashboards para decisão](Dashboards-para-Decisao): `dashboard contexto.json` ou `--contexto-dados contexto.json`; conecta persona, métricas, visuais, interações e ação às cinco waves. O contexto é limitado a 256 KiB e não valida a origem por si só.
+
 ## O que o algoritmo lê no pedido
 
 | Sinal | Valores | Efeito |
@@ -27,6 +33,8 @@ Objetivo, o que recebe da anterior, as decisões com a função de cada uma, a s
 | Landing de lançamento com painel de métricas e cena 3D | 7: direção, sistema visual, estrutura, dados, cena (em duas), auditoria |
 | Ajustar os botões do cabeçalho, só deixar mais vivos | 2: botões (1 decisão, 1 guia de ~12,8 mil tokens), auditoria |
 | Corrigir a tabela longa do painel de vendas | 2: dados (técnica e tabela), auditoria |
+| Criar ou refazer dashboard de vendas | 5: contexto, jornada, dados, atualização e verificação |
+| Limpar excessos do portal | 5: coerência, estrutura, conteúdo, atenção e consolidação |
 | Auditar index.html e dizer o que falta | 3: diagnóstico, correções focadas, nova auditoria |
 
 ## Regras de execução

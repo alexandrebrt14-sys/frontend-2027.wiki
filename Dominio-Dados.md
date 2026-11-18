@@ -2,27 +2,37 @@
 
 **Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela?**
 
-Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md). 7 decisões, 4 módulos, 4 guias, 4 receitas.
+Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md). 9 decisões, 5 módulos, 5 guias, 4 receitas.
 
-Gatilhos que acionam o domínio: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica, elemento visual, iconografia, visual em toda secao, cobertura visual.
+Gatilhos que acionam o domínio: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica, elemento visual, iconografia, visual em toda secao, cobertura visual, analytics, estatistica, ciencia de dados, decisao gerencial, coorte, incerteza.
 
 ## Decisões em ordem
 
-1. Dar a cada seção um elemento visual pelo conteúdo dela (fluxo, gráfico, grade de ícones, painel denso, diagrama, linha do tempo ou comparação), sem repetir o tipo em seções vizinhas — `visualPlan`
-2. Escolher o gráfico pela pergunta de quem lê — `chartForQuestion` — `node src/cli.mjs decidir --pergunta <texto>`
-3. Escolher a técnica pelo volume e reduzir séries longas — `renderTechnique` — `node src/cli.mjs decidir --pontos <n>`
-4. Conferir marcas por pixel, orçamento de séries e pilha ou matriz — `formBudgetCheck`
-5. Escolher a estratégia da tabela pelo número de linhas — `tableStrategy` — `node src/cli.mjs decidir --linhas <n>`
-6. Tratar ausência, zero, base zero e espera — `rate`
-7. Aplicar o tema do ECharts a partir da paleta vibrante — `echartsTheme`
+1. Diagnosticar decisão, contratos de métricas, qualidade e limites estatísticos antes de desenhar o painel — `diagnoseDecisionData`
+2. Planejar visuais contextualizados, interações e provas que ligam sinal, explicação e ação do gestor — `planDecisionDashboard` — `node src/cli.mjs dashboard <contexto.json>`
+3. Dar a cada seção um elemento visual pelo conteúdo dela (fluxo, gráfico, grade de ícones, painel denso, diagrama, linha do tempo ou comparação), sem repetir o tipo em seções vizinhas — `visualPlan`
+4. Escolher o gráfico pela pergunta de quem lê — `chartForQuestion` — `node src/cli.mjs decidir --pergunta <texto>`
+5. Escolher a técnica pelo volume e reduzir séries longas — `renderTechnique` — `node src/cli.mjs decidir --pontos <n>`
+6. Conferir marcas por pixel, orçamento de séries e pilha ou matriz — `formBudgetCheck`
+7. Escolher a estratégia da tabela pelo número de linhas — `tableStrategy` — `node src/cli.mjs decidir --linhas <n>`
+8. Tratar ausência, zero, base zero e espera — `rate`
+9. Aplicar o tema do ECharts a partir da paleta vibrante — `echartsTheme`
 
 ## Como a skill conduz
 
 Domínio `dados`. Módulos: `src/algoritmos/dados/graficos.mjs`, `tabelas.mjs` e `estados.mjs`. O bento do painel fica no domínio `layout` (`bentoLayout`, `densityScore`).
 
+### Contexto e decisão antes da forma
+
+Use `node src/cli.mjs dashboard <contexto.json>` ou passe `--contexto-dados <contexto.json>` a `waves`, `diagnosticar` e `evoluir`. Leia o [guia de dashboards contextualizados](Dashboards-para-Decisao). `diagnoseDecisionData` separa metadados informados de dados validados; `planDecisionDashboard` propõe estratégia e visuais ligados a pergunta, métrica, base, interação e ação.
+
+Confirme persona, nível executivo/tático/operacional, horizonte, cadência, origem, granularidade, definições e comparações. Taxas precisam de base; dados ausentes e denominador zero não viram zero. Investigue distribuição, heterogeneidade, sazonalidade e incerteza conforme a pergunta. Associação não comprova causa. Cenário explicita premissas; previsão exige validação temporal. Proposta condicional permanece identificada até conferir a origem.
+
+Personalize prioridade e detalhe, preservando semântica e escalas comparáveis. O caminho é sinal → explicação verificável → opções e ação. Filtros coordenados, drilldown, comparação e simulação entram quando servem à decisão; estados vazio/erro/defasado/parcial e retorno preservam contexto. Cada gráfico responde a uma pergunta; não há cota mínima de visuais. Densidade útil é preservada e repetição sem função é consolidada, inclusive no modo de limpeza.
+
 ### Sequência
 
-0. **Elemento visual em toda seção** (`visualPlan`, guia 45; regra do dono, 12/11/2026). Antes de escolher a forma de cada gráfico, dê a cada seção um elemento pelo conteúdo dela: seis números ou mais viram painel denso, três a cinco viram gráfico, passos viram fluxo, camadas viram diagrama, datas viram linha do tempo, antes e depois viram comparação, listas viram grade de ícones. Vizinhas não repetem o tipo; portal, leitura, painel e aplicativo levam ao menos um painel denso; ícone em todo título, cartão e item de lista. A tela mede a cobertura (`scoreVisualCoverage`): seção só com texto é lacuna de severidade 3.
+0. **Plano de decisão** (`planDecisionDashboard`, guia 50). Escolher as vistas pela tarefa e pelo contrato dos dados. Usar `visualPlan` como repertório opcional de composição; acrescentar visual ou ícone somente se ajudar a leitura ou a ação. Ausência de gráfico em uma seção não prova lacuna analítica.
 1. **Gráfico pela pergunta** (`chartForQuestion`; `node src/cli.mjs decidir --pergunta "..."`). Cada tipo de pergunta pede uma forma:
 
    | Pergunta | Gráfico |
@@ -72,7 +82,7 @@ Domínio `dados`. Módulos: `src/algoritmos/dados/graficos.mjs`, `tabelas.mjs` e
 
 ### Boa escrita
 
-O título do gráfico é a conclusão ("pedidos no prazo subiram de 11 para 18"). Todo número vem amarrado: contagem ao lado da porcentagem, período e termo de comparação, fonte em nota curta. KPI tem rótulo concreto, número e comparação colados.
+O título do gráfico expressa a conclusão validada; sem validação, expressa a pergunta. Exemplo de conclusão: "pedidos no prazo subiram de 11 para 18". Todo número vem amarrado: contagem ao lado da porcentagem, período e termo de comparação, fonte em nota curta. KPI tem rótulo concreto, número e comparação colados.
 
 ### Profundidade
 
@@ -86,6 +96,7 @@ O título do gráfico é a conclusão ("pedidos no prazo subiram de 11 para 18")
 | [`dados/graficos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/graficos.mjs) | Charts: form from the question, drawing technique from volume, series reduction (LTTB and min/max), marks per pixel, series budget per form, stack or matrix, axis check and the ECharts theme. | `chartForQuestion`, `LIMITES_DESENHO`, `renderTechnique`, `lttb`, `minMaxAggregate`, `marksPerPixel`, `ORCAMENTO_FORMA`, `formBudgetCheck`, `stackOrMatrix`, `axisCheck`, `echartsTheme` |
 | [`dados/tabelas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/tabelas.mjs) | Tables and spreadsheets: the single table strategy by row count, spreadsheet tab templates, vivid conditional color scale, in-cell data bar and filter debounce. | `tableStrategy`, `CSV_SEPARADOR`, `ABAS`, `conditionalScale`, `dataBar`, `FILTRO_TABELA_MS` |
 | [`dados/estados.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/estados.mjs) | Data states: rate with absence, zero and zero base kept apart, chart state classifier and skeleton policy. Chart state classifier (section "Números, datas e estados"). | `chartState`, `skeletonPolicy`, `rate` |
+| [`dados/diagnostico-decisao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/dados/diagnostico-decisao.mjs) | Decision-first analytics advisor. Briefing metadata is not proof of data correctness. Pure and bounded: no database, raw-row profiling, model, network or new dependency. | `diagnoseDecisionData`, `planDecisionDashboard` |
 
 ## Categorias do pipeline
 
@@ -98,6 +109,7 @@ O título do gráfico é a conclusão ("pedidos no prazo subiram de 11 para 18")
 
 | Papel | Guia | Fonte |
 |---|---|---|
+| principal | [Dashboards densos pela decisão, pelo contexto e pelos dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/50-dashboards-decisao-contextual.md) | pesquisa documental de fontes primárias em 17/11/2026, registrada em `pesquisa/dashboards-2026/fontes.json`. |
 | principal | [Elemento visual em toda seção](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/45-elemento-visual-em-toda-secao.md) | guia de gráficos do leadlovers2026, guia de diagramas do leadlovers2026 e guia de ícones do leadlovers2026, com a vistoria de 12/11/2026 da página frontend2027. |
 | principal | [Gráficos e painéis densos, tabelas pesadas e data grids](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/09-graficos-e-paineis-densos.md) | curso Frontends com Vibecoding, capítulos 17 e 18 (revisão de 26/10/2026), mais o laboratório "painel-denso" e os nove pedidos do painel grande (05/11/2026). |
 | complementar | [Gráficos do Leadlovers: catálogo de 54 formas, paleta calculada, galeria densa e oficinas](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) | guia Gráficos do leadlovers2026, brasilgeo.ai/leadlovers2026/design/graficos/ (2026). |

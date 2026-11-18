@@ -1,6 +1,6 @@
 # Fontes
 
-O conhecimento foi destilado com a lente exuberante de seis cursos de alexandrecaramaschi.com/educacao, oito guias de design do leadlovers2026 e pesquisas feitas pelo geo-orchestrator. A origem de cada guia está na linha "Fonte" dele; a tabela abaixo é gerada dessas linhas.
+O conhecimento reúne seis cursos de alexandrecaramaschi.com/educacao, oito guias de design do leadlovers2026, pesquisas do geo-orchestrator e pesquisas documentais em fontes primárias, comunidades e papers. A origem de cada guia está na linha "Fonte" dele; a tabela abaixo é gerada dessas linhas.
 
 | Fonte | Guias |
 |---|---|
@@ -17,11 +17,14 @@ O conhecimento foi destilado com a lente exuberante de seis cursos de alexandrec
 | guia de ícones do leadlovers2026 | [47-thumb-e-favicon](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/47-thumb-e-favicon.md) |
 | guia Navegação do leadlovers2026 | [29-navegacao-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/29-navegacao-leadlovers.md) |
 | guia de navegação do leadlovers2026 | [46-navegabilidade-incremental](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/46-navegabilidade-incremental.md) |
+| pesquisa documental de fontes primárias em 17/11/2026, registrada em `pesquisa/dashboards-2026/fontes.json`. | [50-dashboards-decisao-contextual](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/50-dashboards-decisao-contextual.md) |
 | guia de gráficos do leadlovers2026 | [45-elemento-visual-em-toda-secao](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/45-elemento-visual-em-toda-secao.md) |
 | guia Gráficos do leadlovers2026 | [31-graficos-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) |
 | guia Diagramas do leadlovers2026 | [30-diagramas-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) |
 | guia React do leadlovers2026 | [33-react-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/33-react-leadlovers.md) |
 | guia TypeScript do leadlovers2026 | [40-typescript-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/40-typescript-leadlovers.md) |
+| pesquisa documental em fontes primárias, comunidades de autores, canais e papers, de 01/09 a 17/11/2026; registro em `pesquisa/2026-09-a-11/fontes.json`. | [48-diagnostico-profundo-2026](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/48-diagnostico-profundo-2026.md) |
+| pesquisa documental do próprio repositório (guias 43, 46 e 48) e pedido do proprietário em 17/11/2026. Os limiares abaixo são heurísticas locais de investigação, sem pretensão de norma universal. | [49-clareza-e-visao-sistemica](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/49-clareza-e-visao-sistemica.md) |
 
 ## Cursos
 
@@ -35,6 +38,11 @@ O conhecimento foi destilado com a lente exuberante de seis cursos de alexandrec
 ## Guias de design do leadlovers2026
 
 [brasilgeo.ai/leadlovers2026/design/](https://brasilgeo.ai/leadlovers2026/design/): navegação, diagramas, gráficos, Tailwind, React, ícones, botões e TypeScript.
+
+## Pesquisas documentais de setembro a novembro de 2026
+
+- [Frontend 2026](Pesquisa-Frontend-2026): 22 referências, com recorte até 17/11 e documentos de base distinguidos.
+- [Dashboards 2026](Pesquisa-Dashboards-2026): 13 fontes primárias, cinco recentes e oito fundamentos vigentes. Papers e documentos têm limites de leitura registrados.
 
 ## Pesquisas do geo-orchestrator
 

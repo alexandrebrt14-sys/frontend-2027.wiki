@@ -11,6 +11,13 @@
 - [Waves por pedido](Fluxo-Waves-por-Pedido)
 - [Gerar pelo pipeline](Fluxo-Gerar-pelo-Pipeline)
 
+**Diagnóstico e decisão**
+- [Diagnóstico profundo](Diagnostico-Profundo)
+- [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica)
+- [Dashboards para decisão](Dashboards-para-Decisao)
+- [Pesquisa frontend 2026](Pesquisa-Frontend-2026)
+- [Pesquisa dashboards 2026](Pesquisa-Dashboards-2026)
+
 **Domínios**
 1. [Direção](Dominio-Direcao)
 2. [Fundamentos visuais](Dominio-Fundamentos)

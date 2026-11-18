@@ -12,6 +12,7 @@ Painel: https://alexandrecaramaschi.com/educacao/dashboard
 Repositório do produto: brasilgeo/landing-page-geo
 Algoritmo: alexandrebrt14-sys/frontend-2027
 Entrega anterior: https://github.com/brasilgeo/landing-page-geo/pull/2535
+Ajuste de alinhamento e tipagem: https://github.com/brasilgeo/landing-page-geo/pull/2538
 Caso e evidências: https://github.com/alexandrebrt14-sys/frontend-2027/wiki/Aplicacao-no-Portal-Educacional
 
 O inventário de 18/11/2026 encontrou 72 cursos: 57 páginas com CoursePage, seis manifestos e nove compositores legados com peças compartilhadas. São 42 cursos com URLs individuais de capítulo. Esses números são uma fotografia; confira o inventário vigente antes de decidir.
@@ -25,9 +26,11 @@ Leia o AGENTS.md e os fragmentos aplicáveis antes de editar. Confirme a versão
 
 Use os guias e o kit de ícones/design existentes. Prefira componentes compartilhados, dependências já instaladas e mídia no tamanho exibido. Não remova exceções editoriais nem publique URLs novas apenas para igualar contagens. Pesquise documentação atual quando a decisão depender da versão de uma plataforma. Distinga fato, hipótese e evidência ausente.
 
+Preserve a preferência expressa do proprietário: parágrafos dos cursos com alinhamento justificado, inclusive no celular, nos capítulos individuais e nas alternativas textuais das figuras. Mantenha a última linha no início e a hifenização automática. Verifique o CSS efetivamente aplicado para que uma regra local não desfaça o padrão.
+
 ## Tarefa: exatamente cinco waves
 
-1. **Confirmar onde ainda há atrito.** Refaça uma amostra equivalente nos três tipos de curso, no capítulo individual e no painel, incluindo 320/390, 1100 e 1440 pixels, teclado e tema escuro. Observe encontrar uma aula, retornar ao curso/catálogo e retomar a leitura. Avalie o momento do convite existente para ativar notificações: na vistoria anterior, ele apareceu durante a escolha do próximo passo e precisou ser adiado para continuar. Verifique se pode aguardar uma ação ou conclusão natural, preservando a escolha do aluno. Entregue uma lista curta de problemas reproduzíveis, com causa provável e critério de aceitação. Preserve o que passou; ajuste a ordem das waves seguintes conforme o impacto observado.
+1. **Confirmar onde ainda há atrito.** Refaça uma amostra equivalente nos três tipos de curso, no capítulo individual e no painel, incluindo 320/390, 1100 e 1440 pixels, teclado e tema escuro. Observe encontrar uma aula, retornar ao curso/catálogo e retomar a leitura. Avalie o momento do convite existente para ativar notificações: na vistoria anterior, ele apareceu durante a escolha do próximo passo e precisou ser adiado para continuar. Verifique se pode aguardar uma ação ou conclusão natural, preservando a escolha do aluno. Confira também a revisão e a saúde recente do CI: a checagem local de tipos não havia previsto falta de memória no executor remoto, resolvida com a mesma cobertura em lotes. Entregue uma lista curta de problemas reproduzíveis, com causa provável e critério de aceitação. Preserve o que passou; ajuste a ordem das waves seguintes conforme o impacto observado.
 
 2. **Preparar o molde dos próximos cursos.** Confira a receita de curso por manifesto e o gate do template. Escolha um exemplo existente para provar que capítulos, grupos, durações, estados vazios e nomes extensos herdam a navegação sem código próprio. Corrija divergências reais e documente um exemplo mínimo verificável. Evite criar outra camada ou migrar todos os legados sem benefício demonstrado.
 

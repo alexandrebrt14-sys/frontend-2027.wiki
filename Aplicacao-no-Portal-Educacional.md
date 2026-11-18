@@ -33,3 +33,41 @@ A rolagem automática do catálogo móvel atingiu o teto de tempo. As capturas d
 A vistoria automatizada ficou inconclusiva por diferenças de inventário e cobertura. A verificação funcional registrou separadamente os destinos preservados, sem alterar os dados para fabricar uma aprovação. As notas do algoritmo são heurísticas de direção visual, não medidas de aprendizagem, retenção ou eficácia.
 
 Cada fechamento gera `VISTORIA-FINAL.json`, `PROXIMO-CICLO.json` e `PROMPT-CONTINUACAO.md`, com exatamente cinco novas waves. Uma nova sugestão exige confirmar necessidade e versão antes de implementar. D1 e D7 só podem ser avaliados em coortes que tiveram toda a janela de observação.
+
+## Terceira fase: navegação dos cursos e telemetria confirmada
+
+O [PR 2535](https://github.com/brasilgeo/landing-page-geo/pull/2535) foi integrado no commit `0c67cd7df4b89defe1987d289197c864c65562f0`. O deployment `dpl_CoJGkHzLCd8Sni3jckVJyNbY5wx9` chegou a **READY** na Vercel com esse SHA. No domínio principal, o navegador confirmou a sentinela nova `2026-11-18-cursos`, a ausência da anterior e os menus atualizados. O registro de publicação e a página servida foram conferidos separadamente.
+
+O inventário encontrou **72 cursos**: 57 páginas com `CoursePage`, seis cursos por manifesto e nove compositores legados que reutilizam as peças de navegação. As mudanças atuam nessas peças comuns. São 42 cursos com URLs individuais de capítulo; esta rodada preserva as decisões editoriais dos outros 30, sem criar endereços em massa.
+
+As cinco waves cobriram inventário e diagnóstico; navegação compartilhada; leitura e ajustes visuais; telemetria verificável; e validação, publicação e fechamento recursivo.
+
+| Diagnóstico inicial | Entrega | Evidência final |
+| --- | --- | --- |
+| Busca escondida em “Buscar e filtrar” | Busca visível e filtros separados | Campo visível ao abrir menus de manifesto e legado; filtros inicialmente recolhidos |
+| Aula atual podia ficar longe na lista | Atalho de retomada | Retomada do capítulo atual preservou a pesquisa |
+| Saída para o catálogo inconsistente | Link real para `/educacao#catalogo` | Catálogo abriu; voltar pelo navegador retornou ao curso sem reabrir a gaveta |
+| Menu lateral podia exigir outro clique após mudar de largura | Estado responsivo sincronizado | Em 1100 pixels, passou de 56 para 240 pixels no primeiro clique |
+| Histórico e foco frágeis no capítulo individual | Estado preservado, atalhos nativos e foco após recolher o sumário | Título recebeu foco, sumário ficou fechado e chaves do histórico permaneceram |
+| Sino e WhatsApp cobriam conteúdo | Central no cabeçalho; contato no rodapé do hub e painel | Popup contido em 320 pixels, Escape restaurou foco e catálogo manteve contato sem botão flutuante |
+| Envio não comprovava gravação | Leitura administrativa por UUID e telemetria interna da conta de teste | **Nove de nove eventos confirmados no banco de produção**, zero ausentes |
+
+A amostra incluiu [assistentes pessoais](https://alexandrecaramaschi.com/educacao/assistentes-pessoais-ia-no-dia-a-dia), [frontend](https://alexandrecaramaschi.com/educacao/frontends-com-vibecoding), [VS Code](https://alexandrecaramaschi.com/educacao/vscode), um capítulo individual, o painel e o catálogo. Foram usadas larguras de 320, 390, 1100 e 1440 pixels, tema escuro, movimento reduzido e teclado. Não houve erro JavaScript nem rolagem horizontal involuntária nos percursos conferidos. A escolha “Testar exemplo” conduziu à ação “Testar um exemplo” e abriu `/educacao/aplicar`.
+
+### Evidência de dados e alcance
+
+A sessão de QA usou uma conta de teste já existente em contexto separado. A sessão pessoal e sua recusa de medição foram preservadas. A conta de teste pode enviar interações internas em produção, mas continua excluída das saídas publicitárias; a recusa de análise segue respeitada. Nenhuma aula ou prática foi concluída e nenhum ponto foi concedido para produzir a evidência.
+
+A consulta `GET /api/admin/educacao-telemetria?event_id=...` exige administrador, limita a dez UUIDs, não usa cache e retorna apenas campos necessários para reconhecer o evento. Não expõe identidade nem o conjunto completo de propriedades. Uma falha de consulta retorna indisponibilidade, sem transformar erro em ausência de dados.
+
+Foram escolhidos nove eventos de lotes autenticados: `edu_sessao_dia_view`, `edu_sessao_dia_foco`, `edu_sessao_dia_click`, `edu_painel_w25`, `edu_path_view`, `edu_perfil_rapido_view`, `edu_season_view`, `edu_turma_view` e `portal_pagina`. A leitura respondeu 200, `private, no-store`, nove confirmações e nenhum UUID ausente. Exposição, escolha e clique do próximo passo carregam `portal-fase2-2026-11-18`. **Essa verificação fecha a lacuna de persistência da segunda fase**, sem tratar HTTP 204 como prova suficiente nem inferir retenção ou aprendizagem.
+
+O `pre-pr` local aprovou 2.087 testes em 163 suítes, com cinco casos ignorados; tipos, lint, nove testes do gate de layout e o registro dos 42 cursos passaram. O [CI do PR integrado](https://github.com/brasilgeo/landing-page-geo/actions/runs/44318305043) ficou verde antes do merge. A [corrida completa da master](https://github.com/brasilgeo/landing-page-geo/actions/runs/44322915091) também terminou aprovada, incluindo tipos, lint, gates, testes, build e as duas partes do Playwright do admin. Não houve nova dependência, mídia pesada, coletor, migração ou aumento de memória. As capturas permanecem fora do Git.
+
+A cobertura dos componentes alcança os 72 cursos; a inspeção no navegador é representativa, não integral. Os artefatos desta fase registram uma **vistoria dirigida**, distinta da comparação automatizada anterior que ficou inconclusiva. Não foram fabricadas notas de melhoria ou métricas de aprendizagem.
+
+### Próximo ciclo sugerido
+
+O convite preexistente para ativar notificações apareceu durante a escolha do próximo passo e exigiu selecionar “Agora não” para continuar. Isso foi feito somente na conta de QA. O momento desse convite é um achado para continuidade e não foi confundido com a central de notificações reposicionada nesta fase.
+
+O [prompt de continuidade](Continuacao-Cursos-20261118) contém **exatamente cinco waves**: confirmar atritos e o convite de notificações; verificar o molde dos próximos cursos; melhorar leitura densa; conferir continuidade e interpretação dos dados; publicar e reinspecionar. Ele segue papel, contexto delimitado, regras, tarefa e formato de saída do guia indicado pelo proprietário. Cada avanço deve responder a evidência nova, preservando o que já passou na vistoria.

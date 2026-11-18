@@ -12,11 +12,19 @@ Foram analisadas doze capturas: topo, meio e fim de cada página, em 390 e 1440 
 
 A posição do botão da mesma aula, em 390 pixels, mudou de y=904 para y=841 no painel e de y=1033 para y=941 no catálogo. A medição é geométrica, não uma prova de conversão. No painel, os controles flutuantes ainda cobriam a faixa do botão; esse achado alimentou a segunda fase. No catálogo, a ação continuou abaixo da primeira tela de 900 pixels.
 
-## Segunda fase em validação
+## Segunda fase publicada e vistoriada
 
 O [PR 2534](https://github.com/brasilgeo/landing-page-geo/pull/2534) adapta mecanismos do [tarefas-filhos](https://github.com/brasilgeo/tarefas-filhos/tree/da3d130b9817e0b54badf996fa1b6c95700925f2): motivo da recomendação, escolhas explícitas, reconhecimento de conclusão e contexto de telemetria. Reaproveita os mecanismos de pontos, missões e envio existentes. Não importa dados familiares nem cria outro sistema de recompensas.
 
-Esta fase separa revisão desconhecida de zero confirmado, conserva evidência do mesmo dia durante falhas e identifica exposição, escolha e clique com a mesma versão de interface. A busca flutuante duplicada sai do hub e do painel; os gatilhos na página e o teclado permanecem. Abas estreitas e fotografia do autor também recebem ajustes. A implementação passou por 1.373 testes relacionados e checagem de tipos local. O estado de publicação será atualizado após o CI e a vistoria da versão servida.
+Esta fase separa revisão desconhecida de zero confirmado, conserva evidência do mesmo dia durante falhas e identifica exposição, escolha e clique com a mesma versão de interface. A busca flutuante duplicada sai do hub e do painel; os gatilhos na página e o teclado permanecem. Abas estreitas e fotografia do autor também recebem ajustes. A implementação passou por 1.373 testes relacionados e checagem de tipos local.
+
+O PR foi integrado no commit `b4c11e01957eac33c59b5bbf662445cb45030d34`. O [CI completo](https://github.com/brasilgeo/landing-page-geo/actions/runs/44302065491) aprovou 39.960 testes, com 58 ignorados, além de tipos, lint, build e testes de navegador do admin. A publicação oficial chegou a READY no deployment `dpl_6m6ZmtQbPfXDa2u52JMVxEsiyS4P`. O navegador confirmou a sentinela nova do mapa e a ausência da antiga, além do componente de imagem otimizado no catálogo.
+
+Foram lidas doze capturas finais em 390/1440 pixels e três adicionais em 320/768 pixels e tema escuro. A escolha por teclado entre ler, praticar e montar projeto manteve motivo e destino coerentes. A rota de projetos abriu; busca e movimento reduzido funcionaram. Não houve erro JavaScript no roteiro nem overflow horizontal nas quatro larguras. Não se concluiu aula nem se concedeu ponto para testar a interface.
+
+A obstrução central causada pela busca flutuante foi eliminada. Os controles nos cantos ainda podem cobrir texto secundário durante a rolagem. A explicação adicional levou o botão do painel a y=892 em 390 pixels; no catálogo ele permaneceu em y=941. Nenhum dos dois fica integralmente na primeira tela nessa amostra. A fotografia foi vista carregada; a medição final de bytes e a repetição da entrada pública foram dispensadas para dar celeridade, conforme pedido do proprietário.
+
+A preferência de recusa de medição já estava ativa na sessão e foi preservada. Não se observou envio dos novos eventos em produção; os contratos passaram nos testes de código. O conector disponível também não permitiu consultar o banco do portal. Portanto, não se afirma persistência individual, ganho de retenção ou ganho de aprendizagem. O [documento de implementação](https://github.com/brasilgeo/landing-page-geo/blob/master/docs/ENGAJAMENTO_FASE2_20261118.md) explica o benchmark, as cinco waves e como avaliar coortes maduras.
 
 ## Limites que precisam acompanhar o resultado
 

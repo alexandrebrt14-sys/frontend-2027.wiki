@@ -8,6 +8,8 @@ Depois das cinco waves e da correção final, `runEvolution` confirma a sentinel
 
 A vistoria registra:
 
+Os motivos da comparação também chegam à vistoria e ao material verificado do prompt, sem repetição. Isso inclui restrições de clareza ou preservação que tornam a comparação inconclusiva mesmo quando as rotas e larguras coincidem. A correção foi validada no [PR 31](https://github.com/alexandrebrt14-sys/frontend-2027/pull/31); não transforma ausência de evidência em aprovação.
+
 - Observações por rota, largura, estado e alvo: persistentes, novas, não reproduzidas ou não confirmadas. “Não reproduzida” descreve a amostra e não atribui causa nem comprova conversão.
 - Funções e destinos que desapareceram, inclusive fora do modo de limpeza; devem ter substituição ou jornada comprovada.
 - Cobertura parcial, falhas de coleta, diferenças de ambiente e áreas ainda não medidas.

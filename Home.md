@@ -37,6 +37,7 @@ Em qualquer porta, o agente segue o [Protocolo do agente](Protocolo-do-Agente) e
 - **Diagnosticar e decidir:** [Diagnóstico profundo](Diagnostico-Profundo), [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica), [Dashboards para decisão](Dashboards-para-Decisao).
 - **Pesquisa:** [Frontend 2026](Pesquisa-Frontend-2026), [Dashboards 2026](Pesquisa-Dashboards-2026), [Fontes](Fontes).
 - **Manter:** [Contribuir](Contribuir).
+- **Caso prático:** [Aplicação no portal educacional](Aplicacao-no-Portal-Educacional), com publicação, vistoria e limites da comparação.
 - **Página pública:** o repositório explicado em 24 capítulos, com exemplos gerados pelas próprias funções, é o décimo material do hub de design do leadlovers2026: [brasilgeo.ai/leadlovers2026/design/frontend2027](https://brasilgeo.ai/leadlovers2026/design/frontend2027/).
 
 Gerada do repositório em 18/11/2026.

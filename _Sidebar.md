@@ -13,6 +13,7 @@
 
 **Diagnóstico e decisão**
 - [Diagnóstico profundo](Diagnostico-Profundo)
+- [Vistoria e continuidade](Vistoria-e-Continuidade): comparação final da entrega e prompt com cinco waves dinâmicas.
 - [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica)
 - [Dashboards para decisão](Dashboards-para-Decisao)
 - [Pesquisa frontend 2026](Pesquisa-Frontend-2026)

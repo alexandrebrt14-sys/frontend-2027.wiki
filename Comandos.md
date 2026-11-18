@@ -1,6 +1,6 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 17/11/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 18/11/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
@@ -11,6 +11,9 @@ Entrada normal: um link
                                          movimento, profundidade, CSS moderno, desempenho, consistência)
   mapa <pasta> [--json]                  mapa factual do código: stack, scripts, rotas, componentes, tokens,
                                          fontes, design system, git, lacunas e próximos passos (só leitura)
+  vistoriar <inicial.json> <final.json> [--evidencias arquivo.json] [--saida pasta] [--repo pasta]
+                                         compara a entrega com a linha de base e sugere cinco waves dinâmicas;
+                                         evidências contêm entrega, provasVisuais, historico, ciclo e concluidas
   evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--previa cmd] [--publicar cmd]
           [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--git cmd]
           [--ousadia 1..3] [--semente n] [--modo auto|limpeza|evolucao] [--pedido "<objetivo>"] [--executar]

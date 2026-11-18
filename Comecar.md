@@ -3,7 +3,7 @@
 ```bash
 git clone https://github.com/alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test                                                   # 254 testes, sem rede
+npm test                                                   # 264 testes, sem rede
 npm run skills                                             # instala as 9 skills em ~/.claude/skills
 node src/cli.mjs                                           # ajuda completa
 ```
@@ -18,6 +18,7 @@ Sem dependência de produção: Node 22 ou mais novo basta. Dois recursos são o
 ## Diagnóstico e modos de refinamento
 
 - [Diagnóstico profundo](Diagnostico-Profundo): cobertura, 18 investigações, dados não medidos e comparação de amostras equivalentes.
+- [Vistoria e continuidade](Vistoria-e-Continuidade): comparação final da entrega e prompt com cinco waves dinâmicas.
 - [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica): `--modo limpeza` ou `--pedido "reduzir excessos"`; preserve funções e densidade útil.
 - [Dashboards para decisão](Dashboards-para-Decisao): `dashboard contexto.json` ou `--contexto-dados contexto.json`; conecta persona, métricas, visuais, interações e ação às cinco waves. O contexto é limitado a 256 KiB e não valida a origem por si só.
 
@@ -38,6 +39,6 @@ import { planWaves } from './src/waves.mjs';
 import { diagnoseSite, planEvolution } from './src/evolucao.mjs';
 ```
 
-Todas as 391 funções de `src/algoritmos/` são puras. Os módulos que falam com o mundo ficam fora do núcleo: `src/adaptadores/` (navegador e site), `src/orquestrador.mjs` (motor de LLMs) e `src/execucao.mjs` (agentes).
+Todas as 396 funções de `src/algoritmos/` são puras. Os módulos que falam com o mundo ficam fora do núcleo: `src/adaptadores/` (navegador e site), `src/orquestrador.mjs` (motor de LLMs) e `src/execucao.mjs` (agentes).
 
 A lista completa de comandos está em [Comandos](Comandos).

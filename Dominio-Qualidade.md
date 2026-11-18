@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 16 decisões, 7 módulos, 4 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 19 decisões, 8 módulos, 5 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar.
 
@@ -24,6 +24,9 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 14. Escolher investigações por subcategoria, com prova observável e critério de aceite em cada wave — `diagnosticProbePlan`
 15. Diagnosticar excesso, redundância e coerência entre rotas sem confundir densidade útil com poluição — `auditClarity`
 16. Comparar clareza e preservação de funções em demandas de limpeza — `compareClarity`
+17. Vistoriar a entrega real contra o diagnóstico inicial e preservar evidências e limites — `inspectDelivery` — `node src/cli.mjs vistoriar <inicial.json> <final.json>`
+18. Selecionar cinco waves dinâmicas para o próximo ciclo sem repetir ganhos validados — `planNextCycle`
+19. Encerrar com prompt de continuidade estruturado por contexto, tarefa e provas — `continuationPrompt`
 
 ## Como a skill conduz
 
@@ -46,6 +49,12 @@ Antes de agir sobre uma nota, leia `cobertura`, `perfisPorPagina` e `investigaco
 ### Dashboards orientados à decisão
 
 Quando houver painel, métricas ou analytics, obter o contexto de decisão e usar `--contexto-dados <contexto.json>` em `waves`, `diagnosticar` ou `evoluir`; `dashboard <contexto.json>` gera a proposta sem navegador. Ler `dadosDecisao`: lacunas estatísticas não são inferidas de screenshots. Persona, horizonte e tarefa orientam prioridade, detalhamento e interação; taxa, base, período e atualização acompanham o visual. As cinco waves recebem provas próprias, com aprofundamento na wave 3. A [skill de dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md) e o [guia 50](Dashboards-para-Decisao) prevalecem sobre cotas de gráficos: cada vista precisa ajudar uma decisão, preservando densidade útil e coerência do conjunto.
+
+### Vistoria recursiva obrigatória
+
+Ao concluir a implementação, capture a entrega real e compare com a linha de base: regressões, achados persistentes, funções perdidas, cobertura, dados e custo. Leia os prints de topo, meio e fim; uma imagem salva não conta como leitura. Entrega sem versão confirmada permanece inconclusiva. Use o [guia 51](Vistoria-e-Continuidade); `evoluir --executar` produz a vistoria automaticamente, e execução manual fecha com `vistoriar <inicial.json> <final.json> --evidencias <arquivo.json>`.
+
+Termine com o prompt copiável de continuidade, com exatamente cinco waves novas, escolhidas a partir da vistoria. Preserve ganhos, priorize regressões e lacunas, investigue outras superfícies e atualize fontes necessárias. Use papel, contexto delimitado, tarefa, formato e regras contra invenção. A sugestão não inicia outro ciclo. Na retomada, leia as notas e estabeleça a nova linha de base antes de editar.
 
 ### Protocolo (pedido sem link)
 
@@ -122,6 +131,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/referencias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/referencias.mjs) | Reference sites the owner holds as the quality bar, measured in Chromium on 12/11/2026 at 1440 px: first visible h1, median of visible h2, first visible paragraph over 80 characters, page height, | `REFERENCIAS`, `familiaDe`, `faixasDeReferencia`, `FAIXAS`, `compareWithReferences` |
 | [`qualidade/diagnostico.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/diagnostico.mjs) | Evidence and next probes, separate from the project's visual preference score. Pure functions: no browser, network, model, writes or new dependencies. | `diagnosticCoverage`, `DIAGNOSTIC_PROBES`, `diagnosticProbePlan`, `diagnosticFindings`, `compareDiagnosticSamples`, `clsSessionValue` |
 | [`qualidade/clareza.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/clareza.mjs) | Local diagnostic heuristics for subtraction and system coherence. No universal density score. | `refinementIntent`, `CLARITY_GUIDE`, `CLARITY_WAVES`, `clarityWavePlan`, `auditClarity`, `compareClarity` |
+| [`qualidade/continuidade.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/continuidade.mjs) | Evidence-driven closure and bounded recursion. Pure: no I/O, model or new dependency. | `CONTINUATION_SOURCE`, `inspectDelivery`, `planNextCycle`, `continuationPrompt`, `inspectionToMarkdown` |
 
 ## Guias
 
@@ -131,6 +141,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | principal | [Composição pelas referências: o que a tela precisa acertar antes da cor](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/43-composicao-pelas-referencias.md) | curso Frontends com Vibecoding, com as dez referências do dono medidas no Chromium em 12/11/2026 (Linear, Stripe, Anthropic, Vercel, Apple, Mercury, Supabase, Figma, A24, Booking). |
 | complementar | [Diagnóstico profundo do destino: evidência antes das cinco waves](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/48-diagnostico-profundo-2026.md) | pesquisa documental em fontes primárias, comunidades de autores, canais e papers, de 01/09 a 17/11/2026; registro em `pesquisa/2026-09-a-11/fontes.json`. |
 | complementar | [Clareza, limpeza e visão sistêmica](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/49-clareza-e-visao-sistemica.md) | pesquisa documental do próprio repositório (guias 43, 46 e 48) e pedido do proprietário em 17/11/2026. Os limiares abaixo são heurísticas locais de investigação, sem pretensão de norma universal. |
+| principal | [Vistoria final e continuidade recursiva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/51-vistoria-e-continuidade-recursiva.md) | pesquisa documental do curso [Prompt engineering e context engineering](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado), consultado no navegador em 18/11/2026. Capítulos [O pedido em cinco partes](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#oficina-prompts-marketing-estrategia) e [Manter um agente de horas no rumo](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#tecnicas-de-contexto-longo). A orientação de escrita foi adaptada ao frontend; afirmações sobre versões e preços dos fornecedores não são dependências deste algoritmo. |
 
 ## Receitas (3)
 

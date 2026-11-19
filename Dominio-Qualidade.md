@@ -2,31 +2,32 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 19 decisões, 8 módulos, 5 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 20 decisões, 9 módulos, 6 guias, 3 receitas.
 
-Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar.
+Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar, cara de ia na tela, ai slop, slop.
 
 ## Decisões em ordem
 
 1. Medir potência e cara de IA, mirando 80 ou mais — `auditExuberance` — `node src/cli.mjs exuberancia <arquivo>`
-2. Limpar cor solta e classe dinâmica — `auditCss`
-3. Varrer CSS e HTML dos botões: hex cru no hover, disabled no envio, animação de layout, vidro sem reserva — `auditButtonCss`
-4. Conferir SVG: viewBox, fill e letra efetiva — `auditSvg`
-5. Medir a tela renderizada em 390 e 1440 px: cor viva, escala, profundidade, movimento e quadros por segundo — `auditRenderedExuberance` — `node src/cli.mjs tela <arquivo.html>`
-6. Mapear o repositório alvo antes da wave 1: stack, rotas, componentes, tokens, fontes e scripts — `node src/cli.mjs mapa <pasta>`
-7. Diagnosticar um site pelo link em onze áreas e montar o plano de cinco waves incrementais mais a rodada final — `node src/cli.mjs evoluir <url>`
-8. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
-9. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
-10. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
-11. Medir na tela a cobertura visual: seções com fluxo, gráfico, ícones, painel ou diagrama, ícones e gráficos desenhados — `scoreVisualCoverage`
-12. Medir o thumb (presença, pixels reais, genérico ou próprio, texto alternativo) e o conjunto de favicons (vetor, PNG, apple-touch, manifesto) — `scoreSharePreview`
-13. Separar evidência válida, cobertura parcial e dado não medido antes de recomendar alterações — `diagnosticCoverage`
-14. Escolher investigações por subcategoria, com prova observável e critério de aceite em cada wave — `diagnosticProbePlan`
-15. Diagnosticar excesso, redundância e coerência entre rotas sem confundir densidade útil com poluição — `auditClarity`
-16. Comparar clareza e preservação de funções em demandas de limpeza — `compareClarity`
-17. Vistoriar a entrega real contra o diagnóstico inicial e preservar evidências e limites — `inspectDelivery` — `node src/cli.mjs vistoriar <inicial.json> <final.json>`
-18. Selecionar cinco waves dinâmicas para o próximo ciclo sem repetir ganhos validados — `planNextCycle`
-19. Encerrar com prompt de continuidade estruturado por contexto, tarefa e provas — `continuationPrompt`
+2. Medir a cara de IA na página renderizada (Inter sozinha, gradiente azul-violeta, herói centralizado com selo, título em gradiente, trio de cartões com ícone, emoji como ícone, eyebrow em série, texto genérico) e situar a página nas faixas medidas em 1.590 landing pages — `aiLookFromRender`
+3. Limpar cor solta e classe dinâmica — `auditCss`
+4. Varrer CSS e HTML dos botões: hex cru no hover, disabled no envio, animação de layout, vidro sem reserva — `auditButtonCss`
+5. Conferir SVG: viewBox, fill e letra efetiva — `auditSvg`
+6. Medir a tela renderizada em 390 e 1440 px: cor viva, escala, profundidade, movimento e quadros por segundo — `auditRenderedExuberance` — `node src/cli.mjs tela <arquivo.html>`
+7. Mapear o repositório alvo antes da wave 1: stack, rotas, componentes, tokens, fontes e scripts — `node src/cli.mjs mapa <pasta>`
+8. Diagnosticar um site pelo link em onze áreas e montar o plano de cinco waves incrementais mais a rodada final — `node src/cli.mjs evoluir <url>`
+9. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
+10. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
+11. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
+12. Medir na tela a cobertura visual: seções com fluxo, gráfico, ícones, painel ou diagrama, ícones e gráficos desenhados — `scoreVisualCoverage`
+13. Medir o thumb (presença, pixels reais, genérico ou próprio, texto alternativo) e o conjunto de favicons (vetor, PNG, apple-touch, manifesto) — `scoreSharePreview`
+14. Separar evidência válida, cobertura parcial e dado não medido antes de recomendar alterações — `diagnosticCoverage`
+15. Escolher investigações por subcategoria, com prova observável e critério de aceite em cada wave — `diagnosticProbePlan`
+16. Diagnosticar excesso, redundância e coerência entre rotas sem confundir densidade útil com poluição — `auditClarity`
+17. Comparar clareza e preservação de funções em demandas de limpeza — `compareClarity`
+18. Vistoriar a entrega real contra o diagnóstico inicial e preservar evidências e limites — `inspectDelivery` — `node src/cli.mjs vistoriar <inicial.json> <final.json>`
+19. Selecionar cinco waves dinâmicas para o próximo ciclo sem repetir ganhos validados — `planNextCycle`
+20. Encerrar com prompt de continuidade estruturado por contexto, tarefa e provas — `continuationPrompt`
 
 ## Como a skill conduz
 
@@ -77,7 +78,7 @@ Termine com o prompt copiável de continuidade, com exatamente cinco waves novas
 3. **Decisões.** Resolva as decisões da wave na ordem, chamando a função indicada (importe de `src/algoritmos/index.mjs`) ou o comando de linha. Cada resultado alimenta a decisão seguinte: a paleta entra nos tokens, a escala no herói, o tamanho na peça.
 4. **Profundidade sob demanda.** Abra um guia de `orientacoes/<dominio>/` só quando a decisão pedir número ou receita que a skill não traz. Abra as receitas de `receitas/<dominio>/` só para copiar código pronto.
 5. **Geração.** Use `node src/cli.mjs gerar <categoria> --brief briefing.md --simular` para ver modelos e custo, e depois sem `--simular`. Ou implemente direto no projeto com a stack de `stacks/exuberante.json`.
-6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Para HTML, rode também `node src/cli.mjs tela <url servida ou prévia>`, que captura 390 e 1440 px no Chromium e mede, antes da cor, a composição (sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro, mídia na tela) pelas faixas das dez referências de produto, depois cor viva, escala, profundidade, movimento e quadros por segundo, e por fim a assinatura: quais das 18 técnicas das dez referências de vanguarda a tela tem (`presentes`) e quais faltam, por uso nas referências. Meça no host de verdade (bundle, especificidade e tema), nunca com CSS solto. Use `auditar-css` e `auditar-svg` quando houver CSS ou SVG, e `auditButtonCss` e `auditButtonMarkup` quando houver botões. Aplique as sugestões; nada bloqueia.
+6. **Qualidade.** Feche com `node src/cli.mjs exuberancia <artefato>`, mirando 80 ou mais e nenhum sinal de cara de IA. Para HTML, rode também `node src/cli.mjs tela <url servida ou prévia>`, que captura 390 e 1440 px no Chromium e mede, antes da cor, a composição (sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro, mídia na tela) pelas faixas das dez referências de produto, depois cor viva, escala, profundidade, movimento e quadros por segundo, e por fim a assinatura: quais das 18 técnicas das dez referências de vanguarda a tela tem (`presentes`) e quais faltam, por uso nas referências. Meça no host de verdade (bundle, especificidade e tema), nunca com CSS solto. Use `auditar-css` e `auditar-svg` quando houver CSS ou SVG, e `auditButtonCss` e `auditButtonMarkup` quando houver botões. Para a página publicada, `diagnosticar <url>` traz também, desde 19/11/2026, a cara de IA medida na tela (`caraDeIa`, guia 54), o site para agentes de IA (`agentes`, guia 53) e os recursos de plataforma de 2026 em uso e em falta (`plataforma`, guia 38). Aplique as sugestões; nada bloqueia.
 7. **Crítica com print, obrigatória.** Capture topo, meio e fim em 1440 e 390 px no host real e leia as capturas antes de abrir o PR; uma grade quebrada ou um título em quatro linhas não passa pela nota, passa pelo olho. Compare com o briefing, no modo de evolução, acrescente uma ousadia e retire um enfeite; no modo de limpeza, comprove foco e funções preservadas.
 
 ### Escolha da categoria quando o plano hesitar
@@ -132,6 +133,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/diagnostico.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/diagnostico.mjs) | Evidence and next probes, separate from the project's visual preference score. Pure functions: no browser, network, model, writes or new dependencies. | `diagnosticCoverage`, `DIAGNOSTIC_PROBES`, `diagnosticProbePlan`, `diagnosticFindings`, `compareDiagnosticSamples`, `clsSessionValue` |
 | [`qualidade/clareza.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/clareza.mjs) | Local diagnostic heuristics for subtraction and system coherence. No universal density score. | `refinementIntent`, `CLARITY_GUIDE`, `CLARITY_WAVES`, `clarityWavePlan`, `auditClarity`, `compareClarity` |
 | [`qualidade/continuidade.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/continuidade.mjs) | Evidence-driven closure and bounded recursion. Pure: no I/O, model or new dependency. | `CONTINUATION_SOURCE`, `inspectDelivery`, `planNextCycle`, `continuationPrompt`, `inspectionToMarkdown` |
+| [`qualidade/cara-de-ia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/cara-de-ia.mjs) | The AI look measured on the rendered page (research of 19/11/2026: A11 measured 1,590 landing pages with deterministic CSS and DOM rules; A12 listed twelve signals). The capture collects `sinaisIa` per | `FAIXAS_CARA_DE_IA`, `SINAIS_CARA_DE_IA`, `aiLookFromRender` |
 
 ## Guias
 
@@ -142,6 +144,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | complementar | [Diagnóstico profundo do destino: evidência antes das cinco waves](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/48-diagnostico-profundo-2026.md) | pesquisa documental em fontes primárias, comunidades de autores, canais e papers, de 01/09 a 17/11/2026; registro em `pesquisa/2026-09-a-11/fontes.json`. |
 | complementar | [Clareza, limpeza e visão sistêmica](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/49-clareza-e-visao-sistemica.md) | pesquisa documental do próprio repositório (guias 43, 46 e 48) e pedido do proprietário em 17/11/2026. Os limiares abaixo são heurísticas locais de investigação, sem pretensão de norma universal. |
 | principal | [Vistoria final e continuidade recursiva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/51-vistoria-e-continuidade-recursiva.md) | pesquisa documental do curso [Prompt engineering e context engineering](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado), consultado no navegador em 18/11/2026. Capítulos [O pedido em cinco partes](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#oficina-prompts-marketing-estrategia) e [Manter um agente de horas no rumo](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#tecnicas-de-contexto-longo). A orientação de escrita foi adaptada ao frontend; afirmações sobre versões e preços dos fornecedores não são dependências deste algoritmo. |
+| complementar | [Cara de IA medida na tela renderizada](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/54-cara-de-ia-medida-na-tela.md) | pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (fontes A11 e A12). |
 
 ## Receitas (3)
 

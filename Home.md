@@ -6,14 +6,14 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 
 | O que há | Quanto |
 |---|---|
-| Algoritmos | 48 módulos e 396 funções puras, sem dependência |
-| Decisões mapeadas | 109, cada uma com a função que a responde |
+| Algoritmos | 52 módulos e 421 funções puras, sem dependência |
+| Decisões mapeadas | 115, cada uma com a função que a responde |
 | Skills | 9: o orquestrador e uma por domínio |
-| Guias | 51, de seis cursos, oito guias de design e pesquisas de 2026 |
+| Guias | 54, de seis cursos, oito guias de design e pesquisas de 2026 |
 | Receitas | 60 arquivos de código e prompts prontos |
 | Categorias do pipeline | 15 |
 | Bibliotecas catalogadas | 159 |
-| Testes | 264: 260 aprovados e 4 opcionais pulados, sem rede |
+| Testes | 284: 280 aprovados e 4 opcionais pulados, sem rede |
 
 > Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
 
@@ -34,10 +34,10 @@ Em qualquer porta, o agente segue o [Protocolo do agente](Protocolo-do-Agente) e
 - **Fluxos de trabalho:** [Evoluir por link](Fluxo-Evoluir-por-Link), [Waves por pedido](Fluxo-Waves-por-Pedido), [Gerar pelo pipeline](Fluxo-Gerar-pelo-Pipeline).
 - **Domínios (a taxonomia):** [Direção](Dominio-Direcao), [Fundamentos visuais](Dominio-Fundamentos), [Layout e navegação](Dominio-Layout), [Dados e painéis](Dominio-Dados), [Diagramas e formatos visuais](Dominio-Diagramas), [Cenas imersivas](Dominio-Imersivo), [Mídia: vídeo, imagem e peças](Dominio-Midia), [Código e stack](Dominio-Codigo), [Qualidade](Dominio-Qualidade).
 - **Referência:** [Taxonomia](Taxonomia), [Comandos](Comandos), [Categorias e portões](Categorias-e-Pipeline), [Skills](Skills), [Stack e bibliotecas](Stack-e-Bibliotecas), [Boa escrita](Boa-Escrita), [Orquestrador de LLMs](Orquestrador).
-- **Diagnosticar e decidir:** [Diagnóstico profundo](Diagnostico-Profundo), [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica), [Dashboards para decisão](Dashboards-para-Decisao).
-- **Pesquisa:** [Frontend 2026](Pesquisa-Frontend-2026), [Dashboards 2026](Pesquisa-Dashboards-2026), [Fontes](Fontes).
+- **Diagnosticar e decidir:** [Diagnóstico profundo](Diagnostico-Profundo), [Limpeza e visão sistêmica](Limpeza-e-Visao-Sistemica), [Dashboards para decisão](Dashboards-para-Decisao), [Cara de IA na tela](Cara-de-IA-na-Tela), [Sites para agentes de IA](Sites-para-Agentes-de-IA).
+- **Pesquisa:** [Frontend 2026](Pesquisa-Frontend-2026), [Dashboards 2026](Pesquisa-Dashboards-2026), [Radar de novembro](Pesquisa-Radar-Novembro-2026) com o [radar de tendências](Radar-de-Tendencias), [Fontes](Fontes).
 - **Manter:** [Contribuir](Contribuir).
-- **Caso prático:** [Aplicação no portal educacional](Aplicacao-no-Portal-Educacional), com publicação, vistoria e limites da comparação.
+- **Casos práticos:** [Aplicação no portal educacional](Aplicacao-no-Portal-Educacional).
 - **Página pública:** o repositório explicado em 24 capítulos, com exemplos gerados pelas próprias funções, é o décimo material do hub de design do leadlovers2026: [brasilgeo.ai/leadlovers2026/design/frontend2027](https://brasilgeo.ai/leadlovers2026/design/frontend2027/).
 
-Gerada do repositório em 18/11/2026.
+Gerada do repositório em 19/11/2026.

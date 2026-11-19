@@ -12,6 +12,7 @@ O conhecimento reúne seis cursos de alexandrecaramaschi.com/educacao, oito guia
 | curso NotebookLM: criar conteúdo | [27-notebooklm-infografico-mapa-mental-carrossel-e-cards](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/27-notebooklm-infografico-mapa-mental-carrossel-e-cards.md), [26-notebooklm-estilos-slides-e-video](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/26-notebooklm-estilos-slides-e-video.md), [28-notebooklm-peca-principal-derivados-e-distribuicao](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/midia/28-notebooklm-peca-principal-derivados-e-distribuicao.md) |
 | guia Botões do leadlovers2026 | [36-botoes-visual-e-movimento-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/36-botoes-visual-e-movimento-leadlovers.md), [35-botoes-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/layout/35-botoes-leadlovers.md) |
 | curso Frontends com Vibecoding e curso Escrever Bem com IA | [41-escrever-bem-na-tela](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/41-escrever-bem-na-tela.md) |
+| pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (relatório e `fontes.json`). | [52-radar-de-tendencias-fim-de-2026](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/52-radar-de-tendencias-fim-de-2026.md) |
 | guia Tailwind do leadlovers2026 | [32-tailwind-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/32-tailwind-leadlovers.md) |
 | guia Ícones do leadlovers2026 | [34-icones-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/34-icones-leadlovers.md) |
 | guia de ícones do leadlovers2026 | [47-thumb-e-favicon](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/47-thumb-e-favicon.md) |
@@ -23,9 +24,11 @@ O conhecimento reúne seis cursos de alexandrecaramaschi.com/educacao, oito guia
 | guia Diagramas do leadlovers2026 | [30-diagramas-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) |
 | guia React do leadlovers2026 | [33-react-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/33-react-leadlovers.md) |
 | guia TypeScript do leadlovers2026 | [40-typescript-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/40-typescript-leadlovers.md) |
+| pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (fontes A01 a A14). | [53-sites-para-agentes-de-ia](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/53-sites-para-agentes-de-ia.md) |
 | pesquisa documental em fontes primárias, comunidades de autores, canais e papers, de 01/09 a 17/11/2026; registro em `pesquisa/2026-09-a-11/fontes.json`. | [48-diagnostico-profundo-2026](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/48-diagnostico-profundo-2026.md) |
 | pesquisa documental do próprio repositório (guias 43, 46 e 48) e pedido do proprietário em 17/11/2026. Os limiares abaixo são heurísticas locais de investigação, sem pretensão de norma universal. | [49-clareza-e-visao-sistemica](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/49-clareza-e-visao-sistemica.md) |
 | pesquisa documental do curso [Prompt engineering e context engineering](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado), consultado no navegador em 18/11/2026. Capítulos [O pedido em cinco partes](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#oficina-prompts-marketing-estrategia) e [Manter um agente de horas no rumo](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#tecnicas-de-contexto-longo). A orientação de escrita foi adaptada ao frontend; afirmações sobre versões e preços dos fornecedores não são dependências deste algoritmo. | [51-vistoria-e-continuidade-recursiva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/51-vistoria-e-continuidade-recursiva.md) |
+| pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (fontes A11 e A12). | [54-cara-de-ia-medida-na-tela](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/54-cara-de-ia-medida-na-tela.md) |
 
 ## Cursos
 
@@ -44,6 +47,7 @@ O conhecimento reúne seis cursos de alexandrecaramaschi.com/educacao, oito guia
 
 - [Frontend 2026](Pesquisa-Frontend-2026): 22 referências, com recorte até 17/11 e documentos de base distinguidos.
 - [Dashboards 2026](Pesquisa-Dashboards-2026): 13 fontes primárias, cinco recentes e oito fundamentos vigentes. Papers e documentos têm limites de leitura registrados.
+- [Radar de novembro de 2026](Pesquisa-Radar-Novembro-2026): 43 fontes de 01/06 a 19/11 (plataforma web, IA aplicada a interface, tendências visuais e 3D, registro npm), aplicadas em cinco waves: radar de tendências, plataforma, stack viva, sites para agentes e cara de IA na tela.
 
 ## Pesquisas do geo-orchestrator
 

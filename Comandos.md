@@ -1,6 +1,6 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 18/11/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 19/11/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
@@ -35,6 +35,7 @@ Entrada para agentes:
 direcao (briefing, arte, iteração, escrita):
   auditar-texto <arquivo> [--genero heroi|botao|kpi|...]   texto de tela: frase longa, enchimento, vícios de máquina
   headlines --promessa <texto> [--prova <texto>] [--leitor <texto>]
+  radar [--dominio <id>] [--ousadia 1..3] [--json]   radar datado de tendências: o que está em alta, o que satura e a troca
 
 fundamentos:
   vibrante --matiz <graus> [--esquema neon|triade|...] [--fundo escuro|claro] [--vars]
@@ -65,6 +66,8 @@ codigo:
   stack [--camadas base,movimento,...]
   tsconfig <vite-react|next|node|biblioteca|monorepo|script>
   ts-erro <TSxxxx>
+  defasagem [--repo pasta] [--json]     distância do package.json ao catálogo de 19/11/2026: lote de patches e
+                                         minors, uma major por PR com a nota, majors jovens em observação
 
 qualidade (só sugere, nunca bloqueia):
   exuberancia <arquivo>

@@ -2,9 +2,9 @@
 
 **O que esta peça precisa provocar, para quem, e qual ousadia a torna própria da marca?**
 
-Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md). 11 decisões, 5 módulos, 6 guias, 7 receitas.
+Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md). 12 decisões, 6 módulos, 7 guias, 7 receitas.
 
-Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto.
+Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto, radar, tendencias, em alta, saturado.
 
 ## Decisões em ordem
 
@@ -14,15 +14,16 @@ Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca, r
 4. Iterar mudando uma variável por rodada, com hipótese e lista do que fica preservado — `iterationRound`
 5. Comparar versões pela rubrica de cinco critérios definida antes da preferência — `compareVersions`
 6. Escolher 2 a 3 tendências visuais de 2026 para o briefing, pela ousadia pedida — `trendMenu`
-7. Montar o pedido ao redator com leitor, promessa, conclusão na frente, provas e esqueleto do gênero — `writingBrief`
-8. Gerar de 5 a 8 variantes de headline por fórmula e escolher pela promessa com prova — `headlineVariants`
-9. Escrever botão com verbo e objeto em 2 a 4 palavras — `ctaLabel`
-10. Escrever vazio, erro, carregando e sucesso como "o que aconteceu + o que fazer", sem culpa — `microcopySet`
-11. Auditar o texto da tela: frase longa, enchimento, antítese, número sem comparação e vícios de máquina (só sugere) — `auditCopy` — `node src/cli.mjs auditar-texto <arquivo>`
+7. Consultar o radar datado de 19/11/2026: adotar o que está em alta pelo frescor e trocar o que está saturando — `trendRadar` — `node src/cli.mjs radar --dominio <d> --ousadia <1..3>`
+8. Montar o pedido ao redator com leitor, promessa, conclusão na frente, provas e esqueleto do gênero — `writingBrief`
+9. Gerar de 5 a 8 variantes de headline por fórmula e escolher pela promessa com prova — `headlineVariants`
+10. Escrever botão com verbo e objeto em 2 a 4 palavras — `ctaLabel`
+11. Escrever vazio, erro, carregando e sucesso como "o que aconteceu + o que fazer", sem culpa — `microcopySet`
+12. Auditar o texto da tela: frase longa, enchimento, antítese, número sem comparação e vícios de máquina (só sugere) — `auditCopy` — `node src/cli.mjs auditar-texto <arquivo>`
 
 ## Como a skill conduz
 
-Domínio `direcao`, sempre o primeiro do plano. Módulos: `src/algoritmos/direcao/briefing.mjs`, `iteracao.mjs` e `arte.mjs`.
+Domínio `direcao`, sempre o primeiro do plano. Módulos: `src/algoritmos/direcao/briefing.mjs`, `iteracao.mjs`, `arte.mjs` e `radar.mjs`.
 
 ### Sequência
 
@@ -47,7 +48,8 @@ Domínio `direcao`, sempre o primeiro do plano. Módulos: `src/algoritmos/direca
 5. **Rodadas** (`iterationRound`):
    - uma variável por rodada, com hipótese em três partes (observação, efeito e mudança) e lista do que fica preservado;
    - a nota de continuidade (`NOTA_CONTINUIDADE`) registra o estado entre sessões.
-6. **Comparação** (`compareVersions`): rubrica de clareza, escolha, coerência, conclusão e adaptação, definida antes da preferência. A revisão usa três larguras (`reviewWidths`) e a amostra de tipografia e cor (`FUNCOES_TIPO_COR`, `AMOSTRA_TIPOGRAFIA`).
+6. **Radar datado** (`trendRadar`, `node src/cli.mjs radar --dominio <id> --ousadia <1..3>`). Leve ao briefing no máximo duas direções em alta, com a data, a técnica, o custo e a reserva; o que está saturando sai pelo nome, com a troca indicada. Direção com custo alto entra sob demanda. Com mais de 120 dias desde 19/11/2026, o radar avisa que a pesquisa precisa ser refeita. Guia 52.
+7. **Comparação** (`compareVersions`): rubrica de clareza, escolha, coerência, conclusão e adaptação, definida antes da preferência. A revisão usa três larguras (`reviewWidths`) e a amostra de tipografia e cor (`FUNCOES_TIPO_COR`, `AMOSTRA_TIPOGRAFIA`).
 
 ### Cara de IA em sete dimensões
 
@@ -61,7 +63,7 @@ Domínio `direcao`, sempre o primeiro do plano. Módulos: `src/algoritmos/direca
 | Decoração | eyebrow, ponto médio, seta no botão | brilho, malha e grão |
 | Conteúdo | "Eleve", "Desbloqueie" | número concreto, verbo de ação, assinatura |
 
-A medição fica no domínio `qualidade`: `auditExuberance`.
+A medição fica no domínio `qualidade`: `auditExuberance` lê o código e `aiLookFromRender` lê a tela renderizada (Inter sozinha, gradiente azul-violeta, herói centralizado com selo, título em gradiente, trio de cartões com ícone, emoji como ícone, eyebrow em série, texto genérico), situando a página nas faixas medidas em 1.590 landing pages. Cada sinal sai com a troca, e as trocas apontam para o radar. Guia 54 de qualidade.
 
 ### DESIGN.md
 
@@ -88,6 +90,7 @@ O briefing nomeia a promessa, a conclusão que abre o texto e a lista de provas;
 | [`direcao/arte.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/arte.mjs) | Art direction: direction sheet and its test situations, photo brief, image edit steps and the collection matrix with its coherence check. | `DECISOES_DIRECAO`, `SITUACOES_TESTE`, `ELEMENTOS_FOTO`, `PASSOS_EDICAO`, `COLECAO`, `collectionCheck` |
 | [`direcao/tendencias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/tendencias.mjs) | Visual trends 2026: twelve directions with real examples and technique, and a menu that suggests two or three compatible ones for a briefing, by domain and boldness. | `TENDENCIAS_2026`, `trendMenu` |
 | [`direcao/escrita.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/escrita.mjs) | Screen writing: briefs, audits and variants distilled from the course "Escrever Bem com IA". Pure functions, no dependencies. Everything only suggests; nothing cuts or blocks. | `LIMITE_FRASE`, `PRINCIPIOS_ESCRITA`, `GENEROS`, `ENCHIMENTO`, `LOCUCOES`, `VICIOS_DE_MAQUINA`, `auditCopy`, `RUBRICA_ESCRITA`, `PEDIR_AO_LLM`, `writingBrief`, `promptForWriter`, `FORMULAS_HEADLINE`, `headlineVariants`, `REGRA_BOTAO`, `ctaLabel`, `microcopySet`, `PASSADAS`, `revisionPasses` |
+| [`direcao/radar.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/direcao/radar.mjs) | Dated trend radar (research of 19/11/2026, pesquisa/2026-11-radar/). Each direction carries its phase, the date it showed up, the source, the GPU cost and the fallback, so the agent adopts what is rising, | `RADAR_REVISAO`, `RADAR_MEIA_VIDA_DIAS`, `RADAR_2026_11`, `trendFreshness`, `trendRadar` |
 
 ## Guias
 
@@ -99,6 +102,7 @@ O briefing nomeia a promessa, a conclusão que abre o texto e a lista de provas;
 | complementar | [Ambiente, skills, direção de arte e escolha de modelo para frontend](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/13-ambiente-skills-e-direcao-de-arte.md) | curso Frontends com Vibecoding, capítulos 26 a 30 (revisão de 26/10/2026). |
 | complementar | [Tendências visuais 2026: doze direções para o briefing](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/39-tendencias-visuais-2026.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026), com links para os anúncios oficiais. |
 | complementar | [Escrever bem na tela: texto de herói, botão, KPI, legenda, vazio, erro e prompt ao redator](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/41-escrever-bem-na-tela.md) | curso Frontends com Vibecoding e curso Escrever Bem com IA (alexandrecaramaschi.com/educacao/escrever-bem-com-ia, 2026). |
+| complementar | [Radar de tendências do fim de 2026](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/direcao/52-radar-de-tendencias-fim-de-2026.md) | pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (relatório e `fontes.json`). |
 
 ## Receitas (7)
 

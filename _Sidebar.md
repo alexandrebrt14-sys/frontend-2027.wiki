@@ -18,6 +18,10 @@
 - [Dashboards para decisão](Dashboards-para-Decisao)
 - [Pesquisa frontend 2026](Pesquisa-Frontend-2026)
 - [Pesquisa dashboards 2026](Pesquisa-Dashboards-2026)
+- [Pesquisa radar de novembro](Pesquisa-Radar-Novembro-2026)
+- [Radar de tendências](Radar-de-Tendencias)
+- [Cara de IA na tela](Cara-de-IA-na-Tela)
+- [Sites para agentes de IA](Sites-para-Agentes-de-IA)
 
 **Domínios**
 1. [Direção](Dominio-Direcao)

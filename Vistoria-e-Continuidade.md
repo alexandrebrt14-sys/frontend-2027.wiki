@@ -8,13 +8,13 @@ Depois das cinco waves e da correção final, `runEvolution` confirma a sentinel
 
 A vistoria registra:
 
-Os motivos da comparação também chegam à vistoria e ao material verificado do prompt, sem repetição. Isso inclui restrições de clareza ou preservação que tornam a comparação inconclusiva mesmo quando as rotas e larguras coincidem. A correção foi validada no [PR 31](https://github.com/alexandrebrt14-sys/frontend-2027/pull/31); não transforma ausência de evidência em aprovação.
-
 - Observações por rota, largura, estado e alvo: persistentes, novas, não reproduzidas ou não confirmadas. “Não reproduzida” descreve a amostra e não atribui causa nem comprova conversão.
 - Funções e destinos que desapareceram, inclusive fora do modo de limpeza; devem ter substituição ou jornada comprovada.
 - Cobertura parcial, falhas de coleta, diferenças de ambiente e áreas ainda não medidas.
 - Leitura de topo, meio e fim por largura, com evidência própria. Salvar um screenshot não significa analisá-lo. A execução automatizada deixa essa leitura pendente até existir registro.
 - Limites analíticos, reconciliação com a origem, waves revertidas e escopo que não foi entregue.
+
+Os motivos da amostra e da comparação antes/depois são reunidos sem repetição e acompanham a vistoria e o contexto do prompt de continuidade. Isso inclui razões específicas do modo de limpeza: amostras de captura equivalentes não anulam uma perda de função identificada pela comparação. Nesse caso, a vistoria permanece inconclusiva, sem ganho confirmado, e a retomada prioriza revalidar a entrega e recuperar a jornada.
 
 Os arquivos são `VISTORIA-FINAL.json`, `VISTORIA-FINAL.md`, `PROXIMO-CICLO.json` e `PROMPT-CONTINUACAO.md`. O relatório e a saída textual da execução terminam com o prompt copiável. O JSON do próximo ciclo conserva as oportunidades que não entraram nas cinco waves.
 

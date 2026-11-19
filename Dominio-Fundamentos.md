@@ -2,7 +2,7 @@
 
 **Que cor, tipografia, tokens, movimento e ícones dão potência à peça?**
 
-Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md). 17 decisões, 11 módulos, 9 guias, 7 receitas.
+Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md). 18 decisões, 11 módulos, 9 guias, 7 receitas.
 
 Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro, superficie, fundo por secao, secao invertida, assinatura, vanguarda, letreiro, marquee, cursor, preloader, scroll-snap, fonte variavel, som de interface, thumb, thumbnail, og:image, imagem de compartilhamento.
 
@@ -22,9 +22,10 @@ Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titu
 12. Derivar da marca os estados, o rótulo legível, o raio e o movimento dos botões — `buttonStateTokens`
 13. Escolher os recursos de plataforma de 2026 que entram e a reserva de cada um, pelo selo Baseline — `platformAdoption`
 14. Emitir o bloco @supports com a reserva de cada recurso novo — `progressiveCss`
-15. Escalonar a entrada de irmãos em CSS puro com sibling-index() — `staggerCss`
-16. Título de pôster que preenche a largura com text-fit — `textFitHero`
-17. Variar posição e rotação de elementos com random() — `randomScatterCss`
+15. Medir na página servida os recursos de plataforma revisados em 19/11/2026, adotar os que faltam na ordem do perfil e corrigir a sintaxe renomeada (anchors- no plural, masonry antigo, só ::-webkit-scrollbar) — `platformOpportunities`
+16. Escalonar a entrada de irmãos em CSS puro com sibling-index() — `staggerCss`
+17. Título de pôster que preenche a largura com text-fit — `textFitHero`
+18. Variar posição e rotação de elementos com random() — `randomScatterCss`
 
 ## Como a skill conduz
 
@@ -100,6 +101,12 @@ Os tokens de tom valem para o texto: um verbo por rótulo, uma exclamação por 
 - O que a tela já tem fica e se aprofunda; o que entra respeita o perfil (nada de rolagem virtual, cursor ou abertura com progresso em painel, aplicativo ou leitura) e o orçamento de peso dos apoios.
 - `node src/cli.mjs tela <url>` devolve o eixo `assinatura` e a lista `faltam`, ordenada pelo uso nas referências. Guia 44 traz as dez medições e as regras; a receita `assinatura-de-vanguarda.md` traz o código de cada técnica.
 
+### Plataforma revisada em 19/11/2026
+
+- Revelação pela rolagem é Baseline desde 27/10 (Firefox 159): `animation-timeline: view()` é a técnica padrão, com o estado final estático como reserva (`progressiveCss('scroll-driven')`).
+- Recursos de um ou dois motores entram como melhoria progressiva, um por seção: `text-fit`, `corner-shape: squircle`, `random()`, `flex-wrap: balance`, `popover="hint"`, `anchor-visible` no singular.
+- `platformOpportunities` lê o que a página servida já usa (`detectPlatform` faz o mesmo sobre um CSS do repositório), ordena o que falta pelo perfil e aponta a sintaxe a corrigir (`anchors-` no plural, `masonry` antigo, só `::-webkit-scrollbar`). Guia 38, seção de 19/11.
+
 ### Profundidade
 
 `orientacoes/fundamentos/README.md`. Os principais são o 03 (tokens e CSS moderno), o 07 (movimento), o 44 (assinatura pelas referências de vanguarda) e o 05 (ícones). Receitas: `receitas/fundamentos/`, com Tailwind, ícones e CSS moderno.
@@ -117,7 +124,7 @@ Os tokens de tom valem para o texto: um verbo por rótulo, uma exclamação por 
 | [`fundamentos/rolagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/rolagem.mjs) | Scroll: reveal and progress with scroll-driven animations, five-layer parallax, contact-sheet points and the exponential scrub used when motion follows the scroll. | `scrollRevealCss`, `scrollProgressCss`, `CAMADAS_PROFUNDIDADE`, `parallaxCss`, `PONTOS_CAPTURA_ROLAGEM`, `scrubStep`, `scrubSettleSeconds`, `ATRASOS_SCRUB`, `scrubDelay`, `scrubDelayForRole` |
 | [`fundamentos/assinatura.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/assinatura.mjs) | Signature of motion by the vanguard references: the ten studios and product sites the owner holds as the bar for motion and depth (Lusion, Unseen, basement.studio, Rive, Runway, Framer, Arc, Daylight, | `PERFIS_ASSINATURA`, `TECNICAS`, `tecnicaPorId`, `techniquesOnScreen`, `techniqueUsage`, `eligibleTechniques`, `compareTechniques`, `signaturePlan`, `techniquesTable` |
 | [`fundamentos/icones.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/icones.mjs) | Icons: stroke by size, delivery by count, sprite gate and SVGO settings, label matrix, brand icon files, maskable safe zone, emoji per channel and two-tone area. | `strokeForSize`, `iconDelivery`, `spriteGate`, `SVGO_SPRITE`, `symbolsKept`, `iconLabel`, `ARQUIVOS_ICONE_MARCA`, `maskableSafe`, `EMOJI_POR_CANAL`, `emojiCheck`, `twoToneCheck` |
-| [`fundamentos/plataforma.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/plataforma.mjs) | Web platform 2026: catalog of 15 resources with per-engine support, Baseline seal, usage and fallback, plus generators that emit each feature behind @supports with a deterministic fallback. | `RECURSOS_PLATAFORMA_2026`, `platformFeature`, `platformAdoption`, `progressiveCss`, `staggerCss`, `textFitHero`, `randomScatterCss` |
+| [`fundamentos/plataforma.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/plataforma.mjs) | Web platform 2026: catalog of 23 resources with per-engine support, Baseline seal, usage and fallback, plus generators that emit each feature behind @supports with a deterministic fallback. | `REVISAO_PLATAFORMA`, `RECURSOS_PLATAFORMA_2026`, `platformFeature`, `platformAdoption`, `progressiveCss`, `staggerCss`, `textFitHero`, `randomScatterCss`, `DETECCAO_PLATAFORMA`, `PLATAFORMA_RENOMEADOS`, `detectPlatform`, `platformOpportunities` |
 | [`fundamentos/compartilhamento.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/fundamentos/compartilhamento.mjs) | Share thumbnail and favicon (owner's rule, 12/11/2026): every improved page ships its own share image in high definition and a complete, sharp favicon set. The thumbnail is drawn as SVG at 1200 x 630 and | `THUMB`, `quebrarLinhas`, `tituloQueCabe`, `thumbSvg`, `thumbTags`, `faviconPlan`, `scoreSharePreview` |
 
 ## Categorias do pipeline

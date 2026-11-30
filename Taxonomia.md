@@ -16,7 +16,7 @@ Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`l
 | [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou simulação mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` | `cenas-imersivas` | 8 | 3 | 4 |
 | [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série a peça de mídia sai, e o que se deriva dela? | `video-e-pecas` | `video`, `pecas-sociais`, `apresentacoes`, `ilustracao-imagem` | 7 | 4 | 8 |
 | [Código e stack](Dominio-Codigo) | Com que stack, onde mora cada estado e como o código fica limpo? | `stack-moderna-2027` | - | 15 | 4 | 4 |
-| [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 20 | 9 | 6 |
+| [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 22 | 10 | 6 |
 
 ## Como a taxonomia aparece na prática
 

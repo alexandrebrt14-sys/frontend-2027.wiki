@@ -6,14 +6,14 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 
 | O que há | Quanto |
 |---|---|
-| Algoritmos | 52 módulos e 421 funções puras, sem dependência |
-| Decisões mapeadas | 115, cada uma com a função que a responde |
+| Algoritmos | 53 módulos e 436 funções puras, sem dependência |
+| Decisões mapeadas | 117, cada uma com a função que a responde |
 | Skills | 9: o orquestrador e uma por domínio |
 | Guias | 54, de seis cursos, oito guias de design e pesquisas de 2026 |
 | Receitas | 60 arquivos de código e prompts prontos |
 | Categorias do pipeline | 15 |
 | Bibliotecas catalogadas | 159 |
-| Testes | 284: 280 aprovados e 4 opcionais pulados, sem rede |
+| Testes | 315: 311 aprovados e 4 opcionais pulados, sem rede |
 
 > Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
 
@@ -40,4 +40,4 @@ Em qualquer porta, o agente segue o [Protocolo do agente](Protocolo-do-Agente) e
 - **Casos práticos:** [Aplicação no portal educacional](Aplicacao-no-Portal-Educacional).
 - **Página pública:** o repositório explicado em 24 capítulos, com exemplos gerados pelas próprias funções, é o décimo material do hub de design do leadlovers2026: [brasilgeo.ai/leadlovers2026/design/frontend2027](https://brasilgeo.ai/leadlovers2026/design/frontend2027/).
 
-Gerada do repositório em 19/11/2026.
+Gerada do repositório em 30/11/2026.

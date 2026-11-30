@@ -1,14 +1,18 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 19/11/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 30/11/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
 
 Entrada normal: um link
   diagnosticar <url> [--paginas 5] [--larguras 390,1440] [--json]  abre a página ou portal no Chromium, segue os links e
-                                         diagnostica dez áreas (cor, tipografia, layout, fluxos, dados,
-                                         movimento, profundidade, CSS moderno, desempenho, consistência)
+                                         diagnostica onze áreas (cor, tipografia, consistência, layout, fluxos,
+                                         conversão, dados, movimento, profundidade, CSS moderno, desempenho),
+                                         com a confiança da medida por área e o ganho de cada lacuna
+  ruido <diag-1.json> <diag-2.json> [...] [--json]
+                                         ruído da nota: amplitude por área entre diagnósticos repetidos do
+                                         mesmo site sem mudança; abaixo do limiar, variação é parada
   mapa <pasta> [--json]                  mapa factual do código: stack, scripts, rotas, componentes, tokens,
                                          fontes, design system, git, lacunas e próximos passos (só leitura)
   vistoriar <inicial.json> <final.json> [--evidencias arquivo.json] [--saida pasta] [--repo pasta]

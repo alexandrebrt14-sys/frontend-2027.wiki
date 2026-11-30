@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 20 decisões, 9 módulos, 6 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 22 decisões, 10 módulos, 6 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar, cara de ia na tela, ai slop, slop.
 
@@ -16,18 +16,20 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 6. Medir a tela renderizada em 390 e 1440 px: cor viva, escala, profundidade, movimento e quadros por segundo — `auditRenderedExuberance` — `node src/cli.mjs tela <arquivo.html>`
 7. Mapear o repositório alvo antes da wave 1: stack, rotas, componentes, tokens, fontes e scripts — `node src/cli.mjs mapa <pasta>`
 8. Diagnosticar um site pelo link em onze áreas e montar o plano de cinco waves incrementais mais a rodada final — `node src/cli.mjs evoluir <url>`
-9. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
-10. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
-11. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
-12. Medir na tela a cobertura visual: seções com fluxo, gráfico, ícones, painel ou diagrama, ícones e gráficos desenhados — `scoreVisualCoverage`
-13. Medir o thumb (presença, pixels reais, genérico ou próprio, texto alternativo) e o conjunto de favicons (vetor, PNG, apple-touch, manifesto) — `scoreSharePreview`
-14. Separar evidência válida, cobertura parcial e dado não medido antes de recomendar alterações — `diagnosticCoverage`
-15. Escolher investigações por subcategoria, com prova observável e critério de aceite em cada wave — `diagnosticProbePlan`
-16. Diagnosticar excesso, redundância e coerência entre rotas sem confundir densidade útil com poluição — `auditClarity`
-17. Comparar clareza e preservação de funções em demandas de limpeza — `compareClarity`
-18. Vistoriar a entrega real contra o diagnóstico inicial e preservar evidências e limites — `inspectDelivery` — `node src/cli.mjs vistoriar <inicial.json> <final.json>`
-19. Selecionar cinco waves dinâmicas para o próximo ciclo sem repetir ganhos validados — `planNextCycle`
-20. Encerrar com prompt de continuidade estruturado por contexto, tarefa e provas — `continuationPrompt`
+9. Escrever as premissas de cada wave antes de executar: confiança da medida por área, ganho de cada lacuna pela fórmula, modo da wave (medir primeiro, reconstruir, ampliar, polir ou preservar), guardas das áreas vizinhas e a conferência depois da wave — `wavePremises`
+10. Medir o ruído da nota repetindo o diagnóstico do mesmo site sem mudança, para separar avanço de oscilação — `scoreNoise` — `node src/cli.mjs ruido <diagnostico-1.json> <diagnostico-2.json>`
+11. Medir a composição da tela antes da cor: sobreposição, título com mais de duas linhas, parágrafo sem justificar, fonte de sistema, texto cortado, página-muro e mídia na tela — `scoreComposition`
+12. Comparar a página com as faixas das dez referências de produto (título, seções, parágrafo, altura, tabelas, mídia, fonte) e com as técnicas das dez de vanguarda — `compareWithReferences`
+13. Medir na tela a assinatura de movimento e as técnicas de vanguarda presentes, apontando as que as referências usam e a página não tem — `scoreSignature`
+14. Medir na tela a cobertura visual: seções com fluxo, gráfico, ícones, painel ou diagrama, ícones e gráficos desenhados — `scoreVisualCoverage`
+15. Medir o thumb (presença, pixels reais, genérico ou próprio, texto alternativo) e o conjunto de favicons (vetor, PNG, apple-touch, manifesto) — `scoreSharePreview`
+16. Separar evidência válida, cobertura parcial e dado não medido antes de recomendar alterações — `diagnosticCoverage`
+17. Escolher investigações por subcategoria, com prova observável e critério de aceite em cada wave — `diagnosticProbePlan`
+18. Diagnosticar excesso, redundância e coerência entre rotas sem confundir densidade útil com poluição — `auditClarity`
+19. Comparar clareza e preservação de funções em demandas de limpeza — `compareClarity`
+20. Vistoriar a entrega real contra o diagnóstico inicial e preservar evidências e limites — `inspectDelivery` — `node src/cli.mjs vistoriar <inicial.json> <final.json>`
+21. Selecionar cinco waves dinâmicas para o próximo ciclo sem repetir ganhos validados — `planNextCycle`
+22. Encerrar com prompt de continuidade estruturado por contexto, tarefa e provas — `continuationPrompt`
 
 ## Como a skill conduz
 
@@ -46,6 +48,8 @@ Pedido com URL de página ou portal: `node src/cli.mjs evoluir <url> --repo <có
 Dois princípios: "Quem escreve não corrige a própria prova" (o veredito da wave sai do diagnóstico, nunca do executor; `--revisor` só leitura é opcional) e "Conselheiro não executa" (mapa, diagnóstico, plano e revisor só leem). Regras cabem numa tela; o resto é espaço livre, com semente para repetir e ousadia para variar.
 
 Antes de agir sobre uma nota, leia `cobertura`, `perfisPorPagina` e `investigacoes` no diagnóstico. Sem evidência, a nota é `null`; cobertura parcial pede investigação do que faltou. As 18 subcategorias trazem prova e aceite por wave; `a-verificar` não significa teste já feito. Achado `observacao` tem evidência localizada; `heuristica` é inferência, e causa agrupada precisa ser confirmada. Preserve a stack e o design system. Comparação `inconclusiva` pede repetir rotas, larguras e estados, sem anunciar avanço. Para detalhes, leia [o guia de diagnóstico](Diagnostico-Profundo); para suporte de plataforma, confira a fonte e a versão no [registro de pesquisa](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/pesquisa/2026-09-a-11/fontes.json). `--larguras 390,768,1440` acrescenta a investigação de tablet.
+
+Leia também a confiança de cada área (`confianca`, `semMedida`) e as premissas da wave antes de mexer: em `medir-primeiro`, colete o que faltou; nas outras, a aposta diz quantos pontos cada lacuna devolve pela fórmula e quais áreas vizinhas não podem cair. Variação dentro do ruído medido (desempenho oscila 5 pontos sem mudança no site) é parada, não avanço; aposta refutada pede outra abordagem, não a mesma função de novo.
 
 ### Dashboards orientados à decisão
 
@@ -134,6 +138,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/clareza.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/clareza.mjs) | Local diagnostic heuristics for subtraction and system coherence. No universal density score. | `refinementIntent`, `CLARITY_GUIDE`, `CLARITY_WAVES`, `clarityWavePlan`, `auditClarity`, `compareClarity` |
 | [`qualidade/continuidade.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/continuidade.mjs) | Evidence-driven closure and bounded recursion. Pure: no I/O, model or new dependency. | `CONTINUATION_SOURCE`, `inspectDelivery`, `planNextCycle`, `continuationPrompt`, `inspectionToMarkdown` |
 | [`qualidade/cara-de-ia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/cara-de-ia.mjs) | The AI look measured on the rendered page (research of 19/11/2026: A11 measured 1,590 landing pages with deterministic CSS and DOM rules; A12 listed twelve signals). The capture collects `sinaisIa` per | `FAIXAS_CARA_DE_IA`, `SINAIS_CARA_DE_IA`, `aiLookFromRender` |
+| [`qualidade/premissas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/premissas.mjs) | Premises of the five waves. Before a wave: how much each area score trusts itself (signals measured against signals assumed), how many points each finding gives back by the diagnosis' own formula, what | `RUIDO_DA_NOTA`, `noiseOf`, `confidenceLabel`, `areaConfidence`, `effectiveGain`, `overallGain`, `expectedGains`, `EFEITOS_CRUZADOS`, `MODOS_DA_WAVE`, `waveMode`, `wavePremises`, `checkPremises`, `rankDecisions`, `scoreNoise` |
 
 ## Guias
 

@@ -39,6 +39,6 @@ import { planWaves } from './src/waves.mjs';
 import { diagnoseSite, planEvolution } from './src/evolucao.mjs';
 ```
 
-Todas as 436 funções de `src/algoritmos/` são puras. Os módulos que falam com o mundo ficam fora do núcleo: `src/adaptadores/` (navegador e site), `src/orquestrador.mjs` (motor de LLMs) e `src/execucao.mjs` (agentes).
+Todas as 438 funções de `src/algoritmos/` são puras. Os módulos que falam com o mundo ficam fora do núcleo: `src/adaptadores/` (navegador e site), `src/orquestrador.mjs` (motor de LLMs) e `src/execucao.mjs` (agentes).
 
 A lista completa de comandos está em [Comandos](Comandos).

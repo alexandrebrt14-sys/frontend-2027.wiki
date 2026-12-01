@@ -39,7 +39,9 @@ Domínio `imersivo`. Módulo: `src/algoritmos/imersivo/cena-3d.mjs`. Grafo de co
 4. **Palco e agentes:**
    - palco do orquestrador (`stageLayout`): horizontal a partir de 1.150 px, grade 3+2 de 560 a 1.149 px e coluna abaixo disso;
    - paralelismo (`parallelTiming`, `workerPool`): parede paralela igual ao máximo das durações, com teto de `min(16, max(8, núcleos))` workers;
-   - raias (`laneLayout`): uma por agente, Gantt agregado acima de 8.
+   - raias (`laneLayout`): uma por agente, Gantt agregado acima de 8;
+   - orquestrador com etapas que se reorganizam quando a pessoa troca o tipo de tarefa: React Flow com posições do ELK (`flowLayout`, domínio diagramas), em Web Worker quando refaz a cada troca.
+5. **Peças vivas sem 3D:** quando a cena pede personagem ou ícone que muda de estado pelo dado (agente lendo, pensando, esperando resposta), Rive com view model (`useViewModelInstanceNumber`, `useViewModelInstanceTrigger`) no lugar de spinner; superfície de fundo com função em Paper Shaders (`LiquidMetal`, `MeshGradient`), sem escrever GLSL.
 
 ### Regras de peso
 

@@ -55,6 +55,8 @@ Domínio `layout`. Módulos: `src/algoritmos/layout/bento.mjs`, `navegacao.mjs` 
 
    Tabela longa é decisão do domínio `dados` (`tableStrategy`), que vira cartões abaixo de 600 px.
 6. **Tour** (`tourCheck`): até 3 passos e menos de 30 s. Com 3 passos, 73% concluem; com 4, só 38%.
+7. **Tela de investigação** (lista, visualização e detalhe lado a lado, como perguntas, resposta do modelo e fontes): `react-resizable-panels` 4.27 com `Group`, `Panel` e `Separator` (a 4.x trocou `PanelGroup` e `PanelResizeHandle`). Tamanho em `"25"` (porcentagem), em px ou em rem; `minSize` e `collapsible` no painel lateral; `useDefaultLayout({ id, storage: localStorage })` devolve `defaultLayout` e `onLayoutChanged` para o `Group` lembrar a divisão. Abaixo de 768 px os painéis viram abas, com a seleção na URL (`nuqs`). É o mesmo pacote do componente Resizable do shadcn. Serve à tela que compara e investiga; filtro de painel continua na conversa com o agente.
+8. **Texto medido sem DOM** (piloto, `@chenglou/pretext` 1.0): `prepare(texto, fonte)` uma vez e `layout(preparado, largura, entrelinha)` a cada largura; `layoutNextLine` aceita uma largura por linha para o texto contornar uma figura que se move. A leitura principal continua em HTML.
 
 ### Regras de página
 

@@ -2,7 +2,7 @@
 
 **É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós?**
 
-Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md). 7 decisões, 5 módulos, 4 guias, 5 receitas.
+Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md). 8 decisões, 5 módulos, 4 guias, 5 receitas.
 
 Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint.
 
@@ -14,7 +14,8 @@ Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, m
 4. Montar o prompt visual em seis blocos — `buildVisualPrompt` — `node src/cli.mjs formato --id <formato>`
 5. Distribuir quadros e matrizes — `boardLayout`
 6. Escolher o motor de grafo pelo número de nós — `graphEngine` — `node src/cli.mjs decidir --nos <n>`
-7. Garantir letra legível no SVG — `effectiveFontPx`
+7. Organizar o editor de fluxo: posição da pessoa, dagre para árvore ou ELK em camadas, em Web Worker quando pesa — `flowLayout`
+8. Garantir letra legível no SVG — `effectiveFontPx`
 
 ## Como a skill conduz
 
@@ -62,6 +63,8 @@ Domínio `diagramas`. Módulos em `src/algoritmos/diagramas/`: `diagramas`, `for
    - cosmos.gl na GPU acima disso.
 
    O layout de força roda em Web Worker.
+
+   **Layout do editor de fluxo** (`flowLayout`): quando o fluxo tem camadas (orquestrador, processo, arquitetura, simulador que se reorganiza quando a pessoa muda o cenário), o React Flow recebe posições e traçado do ELK (`elkjs` 0.12.2, `elk.algorithm: layered`, arestas ortogonais, `INCLUDE_CHILDREN` para grupos dentro de grupos). Árvore sem grupos vai para o dagre, e posição arrumada pela pessoa vence o automático. O ELK leva 30 ms com 60 nós e 56 ms com 120 num desktop (medido em 01/12/2026), por isso passa para Web Worker acima de 60 nós ou quando refaz o layout a cada mudança. O worker vem no pacote (`elkjs/lib/elk-worker.min.js` com `elkjs/lib/elk-api`); num HTML único sem rede, use `elk.bundled.js` e calcule uma vez. Licença EPL-2.0 ou GPL-3.0: registre no PR.
 7. **SVG legível** (`effectiveFontPx`, `fontFixFactor`, `wrapLabel`): letra efetiva de pelo menos 12 px na tela. O fator de correção é o teto de 12 dividido pela menor letra.
 
 Editor de fluxo: `refuseConnection` recusa ciclo, duplicata e par proibido, e `incompletePath` aponta os nós soltos.
@@ -87,7 +90,7 @@ O formato nasce da dificuldade do leitor: parágrafo para causa, lista para iten
 | [`diagramas/diagramas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/diagramas.mjs) | Technical diagrams: catalog limits per type, tool choice by the boundary test, and a flow editor that refuses invalid connections and reports incomplete paths. | `LIMITES_DIAGRAMA`, `diagramLimitCheck`, `diagramTool`, `refuseConnection`, `incompletePath` |
 | [`diagramas/formatos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/formatos.mjs) | The 18 visual formats of the gallery: choice by intent, gallery type scale and the six-block visual prompt. Scores each format by matched terms; ties keep catalog order. Returns the best and two runners-up. | `FORMATOS_VISUAIS`, `chooseVisualFormat`, `visualFormat`, `ESCALA_GALERIA`, `BLOCOS_PROMPT_VISUAL`, `buildVisualPrompt` |
 | [`diagramas/quadros.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/quadros.mjs) | Boards and matrices: board states, board layouts with lanes, grids and columns, card fields, 2x2 and weighted matrices and the timeline check. | `boardStates`, `QUADROS`, `CAMPOS_CARTAO`, `boardLayout`, `matrix2x2`, `weightedMatrix`, `validateTimeline` |
-| [`diagramas/grafos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/grafos.mjs) | Graphs and networks: engine by node count, Sigma and ForceAtlas2 settings, node size by degree. Graph engine by node count (chapters 19 and 35). | `graphEngine`, `sigmaSettings`, `nodeSize` |
+| [`diagramas/grafos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/grafos.mjs) | Graphs and networks: engine by node count, Sigma and ForceAtlas2 settings, node size by degree. Graph engine by node count (chapters 19 and 35). | `graphEngine`, `ELK_WORKER_ACIMA_DE_NOS`, `flowLayout`, `sigmaSettings`, `nodeSize` |
 | [`diagramas/svg-legivel.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/svg-legivel.mjs) | Legible SVG: declared size to px, transform scale, effective size on screen, font fix factor and label wrapping. Declared size to px: pt * 4/3, rem * 16, em and % by the inherited size, named sizes, default 16. | `fontFixFactor`, `fixFontSize`, `resolveFontPx`, `transformScale`, `effectiveFontPx`, `wrapLabel` |
 
 ## Categorias do pipeline

@@ -74,6 +74,9 @@ Personalize prioridade e detalhe, preservando semântica e escalas comparáveis.
 - **Entrada:** `stagger(n, { perfil: 'painel' })`.
 - **ECharts:** importado sob demanda, com `dispose` ao sair e `echarts.connect` entre visões do mesmo eixo.
 - **Tela:** até 12 visões, com o índice de densidade acima de 0,25.
+- **Investigação lado a lado:** quando a pessoa compara a lista com o detalhe (fonte, série, resposta), os painéis se ajustam com `react-resizable-panels` 4.27 (layout em `layout-e-navegacao`, item 7).
+- **Linha de altura variável em tabela virtualizada:** a altura sai do `@chenglou/pretext` (`layout(preparado, largura, entrelinha).height`) antes de pintar, sem medir o DOM; em piloto desde 01/12/2026.
+- **Mapa:** quando a pergunta é "onde", `maplibre-gl` 6.20 com `pmtiles` no R2 e camada de calor do `deck.gl` 9.4, agregado por região; com um endereço só, imagem estática.
 
 ### Executar
 

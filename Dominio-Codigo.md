@@ -26,14 +26,15 @@ Gatilhos que acionam o domínio: stack, react, next, biblioteca, instalar, depen
 
 ## Como a skill conduz
 
-Domínio `codigo`. Módulo: `src/algoritmos/codigo/react.mjs`. Stack: `stacks/exuberante.json`. Catálogo: `bibliotecas/catalogo.json`, com 171 recursos classificados em núcleo, "quando a tela pedir" e alternativa; os revisados desde 01/12/2026 trazem licença, entrega (DIRETO, EMPACOTAR, SERVIDOR ou OPCIONAL) e nota de uso.
+Na raiz canônica do `frontend-2027`, consulte `bibliotecas/catalogo.json` e `stacks/exuberante.json`. Leia o nível como prioridade de adoção, a entrega como orientação de empacotamento e o registro de teste como evidência limitada ao caso e ao navegador testados.
 
 ### Sequência
 
-1. **Base por tipo de página:**
-   - conteúdo e campanha: Astro, com ilhas React;
-   - login, painel e app: Next.js 16 sobre React 19.3;
-   - relatório offline: HTML único.
+1. **Escolha primeiro o meio de entrega.** Em projeto existente, parta da stack e das funções já adotadas.
+   - **HTML único por duplo clique.** Use HTML semântico, CSS, dados e SVG incorporados. Quando precisar empacotar JavaScript, use um script clássico em IIFE. Siga a [receita de entrega](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/references/entrega-frontend.md#arquivo-html-por-duplo-clique).
+   - **Portal estático servido.** Use a estrutura existente. Para projetos novos de conteúdo, Astro com ilhas onde houver interação. Prefira assets da própria origem. Avalie Pagefind quando a busca precisar atravessar muitas páginas.
+   - **Aplicação conectada.** Use Next.js quando as rotas, a renderização no servidor ou a sessão justificarem. Escolha componentes, estado e dados conforme o produto. Uma PWA é entregue por HTTP(S) em origem confiável e prepara o cache para uso offline posterior.
+   - **Editor, mapa ou simulador.** Aplique o meio de entrega do produto. Use layout calculado no build para cenários fixos e um Web Worker quando entradas novas exigirem recalcular o grafo durante o uso.
 2. **Stack por camada** (`node src/cli.mjs stack --camadas base,estilo-e-identidade,componentes,movimento`). As camadas são:
    - base;
    - estilo-e-identidade;
@@ -47,7 +48,7 @@ Domínio `codigo`. Módulo: `src/algoritmos/codigo/react.mjs`. Stack: `stacks/ex
    - icones-e-midia;
    - qualidade.
 
-   Tudo o que é pesado entra por `import()` quando chega na tela: three, R3F, GSAP, ECharts, Sigma, cosmos.gl, MapLibre, deck.gl, React Flow, elkjs, Rive, dotLottie e Paper Shaders.
+   Em aplicações servidas, carregue as bibliotecas pesadas sob demanda. No HTML único, adiar a inicialização reduz trabalho na abertura. Para reduzir os bytes do arquivo, retire os runtimes que podem ser substituídos por saídas geradas no build.
 
    **Bibliotecas de 01/12/2026, cada uma pelo sinal que a chama** (guia `bibliotecas/guia-bibliotecas-novas-20261201.md`):
    - editor de fluxo, simulador ou arquitetura que se reorganiza: `elkjs` 0.12.2 com React Flow, pela decisão `flowLayout`;
@@ -60,9 +61,7 @@ Domínio `codigo`. Módulo: `src/algoritmos/codigo/react.mjs`. Stack: `stacks/ex
    - memoização sem `useMemo` à mão: React Compiler 1.0 (`reactCompiler: true` no Next 16, `babel-plugin-react-compiler` em dev);
    - texto medido sem DOM (altura de linha em lista virtualizada, texto que contorna figura): `@chenglou/pretext` 1.0, em piloto.
 
-   **HTML único aberto por duplo clique:** só entra o que funciona sem rede. O `elk.bundled.js` e o `@paper-design/shaders` sem React vão num bundle IIFE; Rive e dotLottie precisam do WebAssembly junto, e MapLibre com tiles pede servidor: no arquivo único, mapa vira SVG estático. A coluna `entrega` do catálogo diz isso por recurso.
-
-   **Licença conta na escolha:** GSAP tem licença própria (não é MIT), elkjs é EPL-2.0 ou GPL-3.0, o runtime do Rive é MIT mas o `.riv` tem os termos de quem desenhou. Registre a licença de cada pacote e de cada arquivo de arte no PR.
+   **Peso e procedência.** Meça os bytes da entrega e a interação que depende da biblioteca. Para artefatos distribuídos, use o inventário de dependências e o manifesto dos ativos efetivamente enviados da [receita de entrega](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/references/entrega-frontend.md#peso-e-procedência).
 3. **Estado** (`stateHome`):
    - o que dá para calcular é derivado;
    - o que vem do servidor vai para o TanStack Query;

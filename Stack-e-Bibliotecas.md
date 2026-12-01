@@ -29,14 +29,14 @@
 
 Carregam por `import()` só quando chegam na tela: three, @react-three/fiber, @react-three/drei, @react-three/rapier, @react-three/xr, gsap, echarts, sigma, @cosmos.gl/graph, maplibre-gl, deck.gl, pmtiles, @xyflow/react, elkjs, @rive-app/react-canvas, @lottiefiles/dotlottie-react, @paper-design/shaders-react.
 
-## Catálogo de 171 bibliotecas
+## Catálogo de 173 bibliotecas
 
 [`bibliotecas/catalogo.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/bibliotecas/catalogo.json): id, nome, categoria, URL oficial, pacote npm, versão quando conferida e nível.
 
 | Nível | Quantidade | Significado |
 |---|---|---|
 | núcleo | 44 | Entra em todo projeto da stack exuberante |
-| quando-a-tela-pedir | 55 | Entra quando a peça pede: painel pesado, mapa, cena, editor, offline |
+| quando-a-tela-pedir | 57 | Entra quando a peça pede: painel pesado, mapa, cena, editor, offline |
 | alternativa | 72 | Equivalente de outra família; escolha de projeto |
 
 O guia [`bibliotecas/guia-dez-bibliotecas-20260922.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/bibliotecas/guia-dez-bibliotecas-20260922.md) traz, para cada uma das dez bibliotecas principais, o que faz, por que entra, o comando de instalação e um prompt pronto.

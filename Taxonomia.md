@@ -12,8 +12,8 @@ Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`l
 | [Fundamentos visuais](Dominio-Fundamentos) | Que cor, tipografia, tokens, movimento e ícones dão potência à peça? | `sistema-visual` | `tokens-tema`, `movimento`, `icones` | 18 | 11 | 9 |
 | [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta da tela larga ao celular? | `layout-e-navegacao` | `paginas`, `componentes-ui` | 19 | 5 | 7 |
 | [Dados e painéis](Dominio-Dados) | Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela? | `dados-e-paineis` | `graficos`, `paineis-densos` | 9 | 5 | 5 |
-| [Diagramas e formatos visuais](Dominio-Diagramas) | É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós? | `diagramas-e-formatos` | `diagramas`, `formatos-visuais`, `grafos-rede` | 8 | 5 | 4 |
-| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou simulação mostra a máquina trabalhando e roda lisa? | `cenas-da-maquina` | `cenas-imersivas` | 8 | 3 | 4 |
+| [Diagramas e formatos visuais](Dominio-Diagramas) | É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós? | `diagramas-e-formatos` | `diagramas`, `formatos-visuais`, `grafos-rede` | 11 | 6 | 4 |
+| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou sistema vivo mostra a máquina trabalhando, com quantos elementos ao mesmo tempo, e roda lisa? | `cenas-da-maquina` | `cenas-imersivas`, `sistemas-vivos` | 11 | 4 | 5 |
 | [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série a peça de mídia sai, e o que se deriva dela? | `video-e-pecas` | `video`, `pecas-sociais`, `apresentacoes`, `ilustracao-imagem` | 7 | 4 | 8 |
 | [Código e stack](Dominio-Codigo) | Com que stack, onde mora cada estado e como o código fica limpo? | `stack-moderna-2027` | - | 15 | 4 | 4 |
 | [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 22 | 10 | 6 |
@@ -43,6 +43,8 @@ Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`l
 | `pecas-sociais` e `apresentacoes` | Carrossel, card, capa e miniatura são pecas-sociais; deck de slides é apresentacoes. |
 | `ilustracao-imagem` e `pecas-sociais` | Imagem gerada ou ilustração isolada é ilustracao-imagem; a peça montada com texto, grade e tamanho de canal é pecas-sociais. |
 | `cenas-imersivas` e `grafos-rede` | Cena 3D, física e simulação são cenas-imersivas; grafo de conhecimento em WebGL é grafos-rede. |
+| `cenas-imersivas` e `sistemas-vivos` | Cena 3D, física e imersão são cenas-imersivas; sistema em operação com muitos elementos ao mesmo tempo (frota, pacotes, UML que se mexe, logos, roadmap, contadores) é sistemas-vivos. Gêmeo digital em 3D começa em cenas-imersivas e usa a simulação de sistemas-vivos. |
+| `diagramas` e `sistemas-vivos` | Diagrama UML mantido como código e visto parado é diagramas; UML que se mexe com os eventos de uma simulação ao vivo é sistemas-vivos. |
 
 ## A guarda
 

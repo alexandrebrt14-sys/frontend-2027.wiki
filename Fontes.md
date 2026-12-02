@@ -22,6 +22,7 @@ O conhecimento reúne seis cursos de alexandrecaramaschi.com/educacao, oito guia
 | guia de gráficos do leadlovers2026 | [45-elemento-visual-em-toda-secao](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/45-elemento-visual-em-toda-secao.md) |
 | guia Gráficos do leadlovers2026 | [31-graficos-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/dados/31-graficos-leadlovers.md) |
 | guia Diagramas do leadlovers2026 | [30-diagramas-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/diagramas/30-diagramas-leadlovers.md) |
+| pesquisa documental e medição própria no Chromium em 02/12/2026 (laboratório frontend-2027-lab), com as versões conferidas no registro npm na mesma data. | [55-sistemas-vivos-em-escala](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/55-sistemas-vivos-em-escala.md) |
 | guia React do leadlovers2026 | [33-react-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/33-react-leadlovers.md) |
 | guia TypeScript do leadlovers2026 | [40-typescript-leadlovers](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/40-typescript-leadlovers.md) |
 | pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (fontes A01 a A14). | [53-sites-para-agentes-de-ia](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/codigo/53-sites-para-agentes-de-ia.md) |

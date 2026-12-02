@@ -2,9 +2,9 @@
 
 **É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós?**
 
-Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md). 8 decisões, 5 módulos, 4 guias, 5 receitas.
+Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md). 11 decisões, 6 módulos, 4 guias, 5 receitas.
 
-Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint.
+Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint, uml animado, diagrama de sequencia, maquina de estados, diagrama de estados.
 
 ## Decisões em ordem
 
@@ -16,10 +16,13 @@ Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, m
 6. Escolher o motor de grafo pelo número de nós — `graphEngine` — `node src/cli.mjs decidir --nos <n>`
 7. Organizar o editor de fluxo: posição da pessoa, dagre para árvore ou ELK em camadas, em Web Worker quando pesa — `flowLayout`
 8. Garantir letra legível no SVG — `effectiveFontPx`
+9. Escolher o tipo UML pela pergunta de quem assiste, entre os 14 da UML 2.5, com o jeito de cada um se mover — `umlForQuestion`
+10. Montar a linha do tempo da sequência com ativações aninhadas e acusar retorno sem chamada — `sequenceTimeline`
+11. Conferir a máquina de estados: inalcançável, sem saída e evento ambíguo — `stateMachineCheck`
 
 ## Como a skill conduz
 
-Domínio `diagramas`. Módulos em `src/algoritmos/diagramas/`: `diagramas`, `formatos`, `quadros`, `grafos` e `svg-legivel`.
+Domínio `diagramas`. Módulos em `src/algoritmos/diagramas/`: `diagramas`, `formatos`, `quadros`, `grafos`, `svg-legivel` e `uml`.
 
 ### Sequência
 
@@ -74,6 +77,13 @@ Domínio `diagramas`. Módulos em `src/algoritmos/diagramas/`: `diagramas`, `for
 
 Editor de fluxo: `refuseConnection` recusa ciclo, duplicata e par proibido, e `incompletePath` aponta os nós soltos.
 
+8. **UML pela pergunta** (`umlForQuestion`, `UML_DIAGRAMAS`): os 14 tipos da UML 2.5 em três famílias, cada um com a pergunta que responde, o jeito de se mover com o sistema rodando, a ferramenta estática (Mermaid, D2, PlantUML) e a viva.
+   - sequência: quem chama quem e em que ordem; a mensagem percorre a seta e a barra de ativação cresce até o retorno (`sequenceTimeline` calcula ativações aninhadas, assíncronas e retornos, e acusa retorno sem chamada);
+   - máquina de estados: em que etapa algo está; com frota, conta quantos estão em cada estado (`stateMachineCheck` acusa estado inalcançável, sem saída e evento ambíguo);
+   - atividade, componentes e implantação: fichas e pacotes correm pelos passos e conectores.
+
+   UML que se mexe com os eventos de uma simulação ao vivo é da categoria `sistemas-vivos` (skill `cenas-da-maquina`, guia 55 de imersivo); UML mantido como código e visto parado fica aqui.
+
 ### Executar
 
 - `diagramas`: técnico.
@@ -97,6 +107,7 @@ O formato nasce da dificuldade do leitor: parágrafo para causa, lista para iten
 | [`diagramas/quadros.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/quadros.mjs) | Boards and matrices: board states, board layouts with lanes, grids and columns, card fields, 2x2 and weighted matrices and the timeline check. | `boardStates`, `QUADROS`, `CAMPOS_CARTAO`, `boardLayout`, `matrix2x2`, `weightedMatrix`, `validateTimeline` |
 | [`diagramas/grafos.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/grafos.mjs) | Graphs and networks: engine by node count, Sigma and ForceAtlas2 settings, node size by degree. Graph engine by node count (chapters 19 and 35). | `graphEngine`, `ELK_WORKER_ACIMA_DE_NOS`, `flowLayout`, `sigmaSettings`, `nodeSize` |
 | [`diagramas/svg-legivel.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/svg-legivel.mjs) | Legible SVG: declared size to px, transform scale, effective size on screen, font fix factor and label wrapping. Declared size to px: pt * 4/3, rem * 16, em and % by the inherited size, named sizes, default 16. | `fontFixFactor`, `fixFontSize`, `resolveFontPx`, `transformScale`, `effectiveFontPx`, `wrapLabel` |
+| [`diagramas/uml.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/diagramas/uml.mjs) | UML that moves: the 14 diagram types of UML 2.5 with the question each answers, how each one animates when the system is running, the static tool and the live stack; sequence timeline with nested | `UML_DIAGRAMAS`, `umlForQuestion`, `sequenceTimeline`, `stateMachineCheck` |
 
 ## Categorias do pipeline
 

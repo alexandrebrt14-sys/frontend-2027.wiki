@@ -1,6 +1,6 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 01/12/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 02/12/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
@@ -55,6 +55,16 @@ fundamentos:
 
 layout:
   painel <itens.json> [--largura 1440]   bento de 12 colunas, CSS e densidade
+
+imersivo (sistemas vivos):
+  sistema-vivo "<pedido>" [--agentes n] [--json]   plano de demonstração com muitos elementos ao mesmo tempo:
+                                         padrões de keynote, camada de desenho por contagem (medida em
+                                         02/12/2026), simulação contínua da frota, laços, atos e UML
+  sistema-vivo ["<pedido>"] --html <arquivo.html> [--espec <arquivo.json>]
+                                         página única e offline com a cena viva (robôs, pacotes, fluxo em
+                                         WebGL2, órbita de integrações, UML de sequência e de estados,
+                                         KPIs e roadmap); logos "si:<slug>" usam o pacote simple-icons
+                                         quando instalado ou apontado em SIMPLE_ICONS_MODULE
 
 dados e diagramas:
   dashboard <contexto.json> [--json]   diagnóstico de métricas, estratégia e visuais acionáveis por decisão

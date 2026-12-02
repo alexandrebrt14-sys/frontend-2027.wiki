@@ -1,6 +1,6 @@
 # Stack e bibliotecas
 
-## Stack exuberante em 11 camadas
+## Stack exuberante em 12 camadas
 
 [`stacks/exuberante.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/stacks/exuberante.json), Node >=22. `node src/cli.mjs stack --camadas base,movimento` devolve os comandos npm.
 
@@ -13,6 +13,7 @@
 | `dados-e-paineis` | echarts 6.1.0, @number-flow/react 0.6.2, uplot, @observablehq/plot, d3, @tanstack/react-table, @tanstack/react-virtual, @tanstack/react-query, zustand, nuqs | Gráficos pela pergunta, KPI animado, série ao vivo, tabela virtualizada, dado de servidor, estado compartilhado e estado na URL |
 | `grafos-e-fluxos` | @xyflow/react 12.12, elkjs 0.12.2, sigma 4.0.6, graphology 0.26.0, graphology-layout-forceatlas2 0.10.1, @cosmos.gl/graph 3.6.1 | Orquestrador com harness, editor de fluxo organizado em camadas pelo ELK em Web Worker (flowLayout; licença EPL-2.0 ou GPL-3.0), grafo de conhecimento em WebGL e modo massivo na GPU |
 | `3d-e-imersao` | three 0.187, @react-three/fiber 9.8, @react-three/drei 10.7, @react-three/rapier 2.2, @react-three/xr 6.6, @react-three/postprocessing | Herói 3D, vitrine, física e realidade virtual, sempre sob demanda |
+| `sistemas-vivos` | pixi.js 8.23.0, simple-icons 16.39.0 (dev) | Sistema em operação com muitos elementos ao mesmo tempo: Canvas 2D e WebGL2 nativos cobrem até 3.000 sprites e 1 milhão de pontos sem biblioteca (medido em 02/12/2026); PixiJS entra acima de 3.000 sprites com clique por elemento, com @pixi/react 9.0 num produto React; simple-icons só no build, para logos de marca. Plano e página de referência em node src/cli.mjs sistema-vivo |
 | `mapas` | maplibre-gl 6.20.0, deck.gl 9.4.2, pmtiles 4.5.0 | Mapa vetorial sem chave com PMTiles no R2 (maplibregl.addProtocol com o Protocol do pmtiles) ou tiles do OpenFreeMap, e camadas de centenas de milhares de pontos no deck.gl |
 | `formularios` | react-hook-form, zod, valibot | Regra do campo escrita uma vez para navegador e servidor |
 | `icones-e-midia` | lucide-react 1.85.0, @iconify/react 6.0.4, @phosphor-icons/react, @vidstack/react 1.15.7, sharp 0.35.6 (dev), svgo 4.1.0 (dev) | Uma família de ícones por projeto, Iconify para o que falta, vídeo com player próprio, esteira AVIF e SVG otimizado |
@@ -27,16 +28,16 @@
 - Patches e minors sem quebra sobem juntos num PR; cada major sobe sozinha, com a nota de migração lida antes.
 - Major com menos de 30 dias fica em observação; em 0.x, cada minor conta como major.
 
-Carregam por `import()` só quando chegam na tela: three, @react-three/fiber, @react-three/drei, @react-three/rapier, @react-three/xr, gsap, echarts, sigma, @cosmos.gl/graph, maplibre-gl, deck.gl, pmtiles, @xyflow/react, elkjs, @rive-app/react-canvas, @lottiefiles/dotlottie-react, @paper-design/shaders-react.
+Carregam por `import()` só quando chegam na tela: three, @react-three/fiber, @react-three/drei, @react-three/rapier, @react-three/xr, gsap, echarts, sigma, @cosmos.gl/graph, maplibre-gl, deck.gl, pmtiles, @xyflow/react, elkjs, @rive-app/react-canvas, @lottiefiles/dotlottie-react, @paper-design/shaders-react, pixi.js.
 
-## Catálogo de 173 bibliotecas
+## Catálogo de 175 bibliotecas
 
 [`bibliotecas/catalogo.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/bibliotecas/catalogo.json): id, nome, categoria, URL oficial, pacote npm, versão quando conferida e nível.
 
 | Nível | Quantidade | Significado |
 |---|---|---|
 | núcleo | 44 | Entra em todo projeto da stack exuberante |
-| quando-a-tela-pedir | 57 | Entra quando a peça pede: painel pesado, mapa, cena, editor, offline |
+| quando-a-tela-pedir | 59 | Entra quando a peça pede: painel pesado, mapa, cena, editor, offline |
 | alternativa | 72 | Equivalente de outra família; escolha de projeto |
 
 O guia [`bibliotecas/guia-dez-bibliotecas-20260922.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/bibliotecas/guia-dez-bibliotecas-20260922.md) traz, para cada uma das dez bibliotecas principais, o que faz, por que entra, o comando de instalação e um prompt pronto.

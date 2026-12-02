@@ -1,6 +1,6 @@
 # Gerar uma peça pelo pipeline
 
-O pipeline gera uma peça de uma das 15 categorias pelos LLMs do geo-orchestrator, com revisão em outro provedor e uma rodada de reforço. Código: [`src/pipeline.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/pipeline.mjs), [`src/orquestrador.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/orquestrador.mjs), [`src/categorias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/categorias.mjs).
+O pipeline gera uma peça de uma das 16 categorias pelos LLMs do geo-orchestrator, com revisão em outro provedor e uma rodada de reforço. Código: [`src/pipeline.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/pipeline.mjs), [`src/orquestrador.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/orquestrador.mjs), [`src/categorias.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/categorias.mjs).
 
 ```bash
 node src/cli.mjs categorias

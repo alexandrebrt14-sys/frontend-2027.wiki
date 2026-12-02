@@ -2,7 +2,7 @@
 
 **Que cena 3D ou sistema vivo mostra a máquina trabalhando, com quantos elementos ao mesmo tempo, e roda lisa?**
 
-Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md). 11 decisões, 4 módulos, 5 guias, 8 receitas.
+Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md). 11 decisões, 4 módulos, 5 guias, 9 receitas.
 
 Gatilhos que acionam o domínio: 3d, three, webgl, cena 3d, imersivo, imersiva, realidade virtual, vr, fisica, robo, orquestrador, agentes, simulacao, particulas, blender, showroom virtual, tour virtual, modelo 3d, orbit, shader, particula, three.js, threejs, cenario 3d, sistema funcionando, sistema vivo, frota, keynote, demonstracao de plataforma, ao mesmo tempo, simultane, trabalho continuo, sala de controle, gemeo digital, pacotes, logos de integra.
 
@@ -35,6 +35,14 @@ Quando o pedido é mostrar uma plataforma funcionando (frota de agentes ou robô
 5. **Coreografia** (`liveLoopPlan`, `keynoteActs`): fases pela razão áurea, nenhum par em uníssono, laço mestre sem salto; cinco atos (monta, liga, escala, falha, prova com número) e depois operação contínua.
 6. **Logos** (`orbitLayout`, `logoNormalize`, `iconAtlasPlan`): anéis em volta do núcleo, tamanho óptico igual pela área, monocromáticos a partir de seis; kit da marca, Simple Icons ou monograma.
 7. **UML vivo** (`sequenceFromWork` com `sequenceTimeline` e `stateMachineCheck`, domínio diagramas): a sequência nasce dos eventos de uma tarefa real e a máquina de estados conta os agentes por estado.
+
+8. **Narrativa com visual fixo**: os cinco atos em blocos de texto rolam ao lado de um monitor preso que espelha a cena ao vivo; o bloco no meio da tela leva a demonstração ao ato dele. Troca de ato com View Transitions só na narração (`:root { view-transition-name: none }`), para os canvas não congelarem.
+
+9. **Gêmeo digital** (pergunta espacial): a mesma simulação num armazém em Three.js 0.187 com robôs, visores e caixas em três `InstancedMesh`; Three.js só depois do botão, por import map com SRI (remapeando `three.core.js` para o mínimo), pôster isométrico em SVG antes; sombras só no tier vitrine.
+
+10. **App React**: `sistema-vivo --modulo <arquivo.mjs>` gera o módulo (marcação, CSS em `@scope (.sistema-vivo)` e `montarSistemaVivo(raiz, { espec, pixi, three })` com `destruir()`); o componente pronto está em `receitas/imersivo/SistemaVivo.tsx`. Com `pixi` e mais de 3.000 robôs, a frota vai para PixiJS (9.000 robôs a 60 quadros por segundo no teste).
+
+11. **Editor da cena**: a página traz um formulário que vira o JSON da cena (`especDoEditor`, com limites e avisos) e remonta a demonstração com o sistema editado; no artefato do Claude, vídeo e JSON saem pela capacidade `downloads`.
 
 Prova: medidor de quadros dentro da cena (55 ou mais com a frota no tamanho mostrado), capturas de topo, meio e fim em 390 e 1440 px e o vídeo de 10 s do botão "Gravar".
 
@@ -87,7 +95,7 @@ Texto em cena é curto: uma ideia por quadro, resultado na frente, número em de
 | [`imersivo/cena-3d.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/cena-3d.mjs) | Immersive 3D scenes and scenes of the machine at work: ten-field spec, frame budget, orchestrator stage, parallel timing, worker pool, swimlanes, immersion route, canvas tiers and 3D format by question. | `CAMPOS_FICHA_CENA_3D`, `validate3dSceneSpec`, `frameBudget`, `stageLayout`, `parallelTiming`, `workerPool`, `laneLayout`, `immersionRoute`, `canvasTier`, `explore3d` |
 | [`imersivo/renderizacao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/renderizacao.mjs) | Decides the render backend (WebGPU or WebGL2), post-processing cut by frame budget, Gaussian splat caps, HTML-in-Canvas support and the linear color target of the WebGPU canvas. | `chooseRenderBackend`, `postProcessingPlan`, `gaussianSplatPlan`, `htmlInCanvasPlan`, `linearColorTarget` |
 | [`imersivo/assets-3d.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/assets-3d.mjs) | Decides 3D asset delivery: mesh compression, KTX2 texture target, VRAM estimate, glTF budgets and the <model> element plan with fallbacks. | `selectMeshCompression`, `textureTranscodeTarget`, `estimateVramBytes`, `gltfBudget`, `modelElementPlan` |
-| [`imersivo/sistema-vivo.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/sistema-vivo.mjs) | Living systems at scale: platform demos with many elements working at once (agents, robots, packets, logos, UML). Picks the draw layer by animated element count (capacities measured in Chromium on | `MEDICAO_CAMADAS`, `CAMADAS_DE_DESENHO`, `liveSceneRenderer`, `ESTADOS_DE_TRABALHO`, `TRANSICOES_DE_TRABALHO`, `FERRAMENTAS_PADRAO`, `initWork`, `stepWork`, `workMetrics`, `continuousWork`, `sequenceFromWork`, `liveLoopPlan`, `packetFlowPlan`, `semanticZoom`, `fleetGrid`, `orbitLayout`, `logoNormalize`, `iconAtlasPlan`, `keynoteActs`, `GRAMATICA_DE_DEMO`, `livingSystemPlan` |
+| [`imersivo/sistema-vivo.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/imersivo/sistema-vivo.mjs) | Living systems at scale: platform demos with many elements working at once (agents, robots, packets, logos, UML). Picks the draw layer by animated element count (capacities measured in Chromium on | `MEDICAO_CAMADAS`, `CAMADAS_DE_DESENHO`, `phoneCapacities`, `liveSceneRenderer`, `ESTADOS_DE_TRABALHO`, `TRANSICOES_DE_TRABALHO`, `FERRAMENTAS_PADRAO`, `initWork`, `stepWork`, `workMetrics`, `continuousWork`, `sequenceFromWork`, `liveLoopPlan`, `packetFlowPlan`, `semanticZoom`, `fleetGrid`, `orbitLayout`, `logoNormalize`, `iconAtlasPlan`, `keynoteActs`, `GRAMATICA_DE_DEMO`, `livingSystemPlan` |
 
 ## Categorias do pipeline
 
@@ -106,7 +114,7 @@ Texto em cena é curto: uma ideia por quadro, resultado na frente, número em de
 | complementar | [WebGPU, Gaussian Splatting, HTML-in-Canvas e assets 3D](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/37-webgpu-splats-e-assets-3d.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026) e documentação oficial do Three.js, Khronos e WebKit. |
 | principal | [Sistemas vivos em escala: frota, pacotes, UML que se mexe, logos e roadmap na mesma cena](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/55-sistemas-vivos-em-escala.md) | pesquisa documental e medição própria no Chromium em 02/12/2026 (laboratório frontend-2027-lab), com as versões conferidas no registro npm na mesma data. |
 
-## Receitas (8)
+## Receitas (9)
 
 Índice em [`receitas/imersivo/`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/README.md):
 
@@ -118,3 +126,4 @@ Texto em cena é curto: uma ideia por quadro, resultado na frente, número em de
 - [`lab-paralelismo-corrida.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-paralelismo-corrida.txt)
 - [`lab-robo-cena-3d.txt`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-robo-cena-3d.txt)
 - [`lab-sistema-vivo.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/lab-sistema-vivo.md)
+- [`SistemaVivo.tsx`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/receitas/imersivo/SistemaVivo.tsx)

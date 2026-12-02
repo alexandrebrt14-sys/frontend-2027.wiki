@@ -65,6 +65,10 @@ imersivo (sistemas vivos):
                                          WebGL2, órbita de integrações, UML de sequência e de estados,
                                          KPIs e roadmap); logos "si:<slug>" usam o pacote simple-icons
                                          quando instalado ou apontado em SIMPLE_ICONS_MODULE
+  sistema-vivo --modulo <arquivo.mjs> [--espec <arquivo.json>]
+                                         módulo ES para apps (React e outros): marcacao(), CSS escopado em
+                                         .sistema-vivo e montarSistemaVivo(raiz, { espec, pixi, three }) com
+                                         destruir(); gera também as tipagens .d.mts
 
 dados e diagramas:
   dashboard <contexto.json> [--json]   diagnóstico de métricas, estratégia e visuais acionáveis por decisão

@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 22 decisões, 10 módulos, 6 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 11 módulos, 7 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar, cara de ia na tela, ai slop, slop.
 
@@ -30,6 +30,7 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 20. Vistoriar a entrega real contra o diagnóstico inicial e preservar evidências e limites — `inspectDelivery` — `node src/cli.mjs vistoriar <inicial.json> <final.json>`
 21. Selecionar cinco waves dinâmicas para o próximo ciclo sem repetir ganhos validados — `planNextCycle`
 22. Encerrar com prompt de continuidade estruturado por contexto, tarefa e provas — `continuationPrompt`
+23. Separar a tela para gente do arquivo para agentes de IA e medir seções, títulos, peso e o par .md e .json — `twoReadingsAudit` — `node src/cli.mjs node src/cli.mjs duas-leituras <arquivo.html|url> --antes <versão anterior>`
 
 ## Como a skill conduz
 
@@ -58,6 +59,15 @@ Leia também a confiança de cada área (`confianca`, `semMedida`) e as premissa
 ### Dashboards orientados à decisão
 
 Quando houver painel, métricas ou analytics, obter o contexto de decisão e usar `--contexto-dados <contexto.json>` em `waves`, `diagnosticar` ou `evoluir`; `dashboard <contexto.json>` gera a proposta sem navegador. Ler `dadosDecisao`: lacunas estatísticas não são inferidas de screenshots. Persona, horizonte e tarefa orientam prioridade, detalhamento e interação; taxa, base, período e atualização acompanham o visual. As cinco waves recebem provas próprias, com aprofundamento na wave 3. A [skill de dados](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md) e o [guia 50](Dashboards-para-Decisao) prevalecem sobre cotas de gráficos: cada vista precisa ajudar uma decisão, preservando densidade útil e coerência do conjunto.
+
+### Duas leituras por página
+
+Regra do dono de 03/12/2026: a tela para visitante, aluno e gestor é fácil de entender, boa de navegar e de baixo atrito; a profundidade longa mora num par `.md` e `.json` ao lado da página, para agentes de IA. Vale em todo pedido de página, portal ou painel, em qualquer modo. Leia [o guia 56](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/56-duas-leituras-tela-e-arquivo.md).
+
+- **Tela:** a primeira dobra diz o que é, para quem e o que fazer; cada seção acrescenta uma coisa que a anterior não disse; de 5 a 15 seções; detalhe de parte do público atrás de aba ou dobra, com o texto no HTML servido.
+- **Arquivo:** gerado da mesma fonte da tela, com revisão por conteúdo, declarado com `<link rel="alternate">` e citado na página. Detalhe novo vai primeiro para ele.
+- **Nada único se apaga.** O retrato antigo vai inteiro para subpágina datada, e a âncora antiga redireciona.
+- **Medida:** `node src/cli.mjs duas-leituras <arquivo.html|url> --antes <versão anterior>` antes e depois; o veredito `cortou-sem-guardar` pede o arquivo antes de publicar.
 
 ### Vistoria recursiva obrigatória
 
@@ -125,7 +135,7 @@ As fronteiras ficam em `TAXONOMIA.md`. As mais comuns:
 
 ### Referências
 
-Duas famílias medidas no Chromium em 12/11/2026. Produto (Linear, Stripe, Anthropic, Vercel, Apple, Mercury, Supabase, Figma, A24, Booking) dá as faixas de composição: título de 34 a 64 px, 5 a 15 seções, 3 a 14 mil px, nenhuma tabela, fonte de marca. Vanguarda (Lusion, Unseen, basement.studio, Rive, Runway, Framer, Arc, Daylight, Dropbox Brand e Linear de novo) dá as 18 técnicas de assinatura e apoio de `TECNICAS`, com uso contado por referência. Uma página gerada fica dentro das faixas da primeira família e usa uma assinatura e dois a quatro apoios da segunda (`signaturePlan`, guia 44 de fundamentos); a wave 4 do `evoluir` recebe esse plano sorteado pela semente.
+Duas famílias medidas no Chromium em 12/11/2026 orientam a composição e o catálogo das 18 técnicas. Para transformar esse repertório em uma decisão, `signaturePlan` parte da tarefa (`demonstrar`, `narrar`, `explorar`, `investigar` ou `operar`), preserva os efeitos observados no destino e usa a semente entre técnicas que servem ao mesmo objetivo. A direção traz uma reserva funcional e um teste do gesto. Na wave 4, `evoluir --objetivo <id>` explicita a tarefa. Com contexto de dados, `investigar` e `operar` acrescentam sua prova à tarefa do gestor. [Guia 44](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/fundamentos/44-assinatura-pelas-referencias-de-vanguarda.md) · [Benchmarking de dezembro](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/pesquisa/2026-12-ousadia/RELATORIO.md)
 
 ### Conversão
 
@@ -149,6 +159,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/continuidade.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/continuidade.mjs) | Evidence-driven closure and bounded recursion. Pure: no I/O, model or new dependency. | `CONTINUATION_SOURCE`, `inspectDelivery`, `planNextCycle`, `continuationPrompt`, `inspectionToMarkdown` |
 | [`qualidade/cara-de-ia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/cara-de-ia.mjs) | The AI look measured on the rendered page (research of 19/11/2026: A11 measured 1,590 landing pages with deterministic CSS and DOM rules; A12 listed twelve signals). The capture collects `sinaisIa` per | `FAIXAS_CARA_DE_IA`, `SINAIS_CARA_DE_IA`, `aiLookFromRender` |
 | [`qualidade/premissas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/premissas.mjs) | Premises of the five waves. Before a wave: how much each area score trusts itself (signals measured against signals assumed), how many points each finding gives back by the diagnosis' own formula, what | `RUIDO_DA_NOTA`, `noiseOf`, `confidenceLabel`, `areaConfidence`, `effectiveGain`, `overallGain`, `expectedGains`, `EFEITOS_CRUZADOS`, `MODOS_DA_WAVE`, `waveMode`, `wavePremises`, `checkPremises`, `rankDecisions`, `scoreNoise` |
+| [`qualidade/duas-leituras.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/duas-leituras.mjs) | Two readings of one page (owner rule of 03/12/2026): the screen is for people (easy to understand, easy to navigate, low friction) and the full depth goes to a Markdown and a JSON file that AI agents | `FAIXAS_DUAS_LEITURAS`, `twoReadingsAudit`, `compareTwoReadings` |
 
 ## Guias
 
@@ -160,6 +171,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | complementar | [Clareza, limpeza e visão sistêmica](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/49-clareza-e-visao-sistemica.md) | pesquisa documental do próprio repositório (guias 43, 46 e 48) e pedido do proprietário em 17/11/2026. Os limiares abaixo são heurísticas locais de investigação, sem pretensão de norma universal. |
 | principal | [Vistoria final e continuidade recursiva](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/51-vistoria-e-continuidade-recursiva.md) | pesquisa documental do curso [Prompt engineering e context engineering](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado), consultado no navegador em 18/11/2026. Capítulos [O pedido em cinco partes](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#oficina-prompts-marketing-estrategia) e [Manter um agente de horas no rumo](https://alexandrecaramaschi.com/educacao/prompt-engineering-avancado#tecnicas-de-contexto-longo). A orientação de escrita foi adaptada ao frontend; afirmações sobre versões e preços dos fornecedores não são dependências deste algoritmo. |
 | complementar | [Cara de IA medida na tela renderizada](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/54-cara-de-ia-medida-na-tela.md) | pesquisa documental de 19/11/2026, registrada em `pesquisa/2026-11-radar/` (fontes A11 e A12). |
+| principal | [Duas leituras por página: a tela para gente, o arquivo para agentes](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/qualidade/56-duas-leituras-tela-e-arquivo.md) | pesquisa documental do próprio repositório (guias 43 e 49), regra do proprietário de 03/12/2026 e o caso medido no mesmo dia em brasilgeo.ai/cmoservice/ (PR 1248 do brasilgeo-worker). Os limites abaixo são heurísticas locais, tiradas das referências de produto do guia 43 e desse caso; servem para investigar e nunca para reprovar uma entrega. |
 
 ## Receitas (3)
 

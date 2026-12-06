@@ -3,7 +3,7 @@
 ```bash
 git clone https://github.com/alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test                                                   # 332 testes, sem rede
+npm test                                                   # 345 testes, sem rede
 npm run skills                                             # instala as 9 skills em ~/.claude/skills
 node src/cli.mjs                                           # ajuda completa
 ```
@@ -39,6 +39,6 @@ import { planWaves } from './src/waves.mjs';
 import { diagnoseSite, planEvolution } from './src/evolucao.mjs';
 ```
 
-Todas as 464 funções de `src/algoritmos/` são puras. Os módulos que falam com o mundo ficam fora do núcleo: `src/adaptadores/` (navegador e site), `src/orquestrador.mjs` (motor de LLMs) e `src/execucao.mjs` (agentes).
+Todas as 468 funções de `src/algoritmos/` são puras. Os módulos que falam com o mundo ficam fora do núcleo: `src/adaptadores/` (navegador e site), `src/orquestrador.mjs` (motor de LLMs) e `src/execucao.mjs` (agentes).
 
 A lista completa de comandos está em [Comandos](Comandos).

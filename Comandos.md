@@ -1,6 +1,6 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 02/12/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 06/12/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
@@ -20,7 +20,8 @@ Entrada normal: um link
                                          evidências contêm entrega, provasVisuais, historico, ciclo e concluidas
   evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--previa cmd] [--publicar cmd]
           [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--git cmd]
-          [--ousadia 1..3] [--semente n] [--modo auto|limpeza|evolucao] [--pedido "<objetivo>"] [--executar]
+          [--ousadia 1..3] [--semente n] [--objetivo <objetivo criativo>] [--orcamento-kb n]
+          [--modo auto|limpeza|evolucao] [--pedido "<demanda>"] [--executar]
                                          mapa do repo + diagnóstico + plano fixo de 5 waves + rodada final;
                                          com --executar roda o agente no repo, builda (dois reparos, depois
                                          reverte), publica a prévia por wave e a produção uma vez no fim,
@@ -51,7 +52,9 @@ fundamentos:
                                          thumb de compartilhamento 1200 x 630 em 2x (JPEG 88) e as meta tags; sem Playwright, grava o SVG
   favicon [--base /]                     links do conjunto completo de favicons e os arquivos que ele pede
   assinatura [--perfil landing|vitrine|portal|painel|aplicativo|leitura] [--ousadia 1..3] [--semente n] [--tecnicas]
-                                         assinatura do herói e técnicas de apoio pelas referências de vanguarda; --tecnicas lista o catálogo
+             [--objetivo demonstrar|narrar|explorar|investigar|operar] [--orcamento-kb n]
+             [--presentes id,id] [--stack nome,nome] [--peso-cena-kb n] [--json]
+                                         técnica principal, apoios e versão leve com prova da interação. --tecnicas lista o catálogo
 
 layout:
   painel <itens.json> [--largura 1440]   bento de 12 colunas, CSS e densidade
@@ -91,6 +94,9 @@ qualidade (só sugere, nunca bloqueia):
   exuberancia <arquivo>
   auditar-css <arquivo>
   auditar-svg <arquivo>
+  duas-leituras <arquivo.html|url> [--antes <arquivo.html|url>] [--json]
+                                         a tela para gente e o arquivo para agentes: seções, títulos, peso,
+                                         primeira tela e o par .md e .json; com --antes, compara as versões
   tela <arquivo.html|url> [--larguras 390,1440]   captura no Chromium e mede o que foi pintado
                                          (Playwright opcional; PLAYWRIGHT_MODULE aponta outra pasta)
 

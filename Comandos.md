@@ -23,6 +23,7 @@ Entrada normal: um link
           [--ousadia 1..3] [--semente n] [--objetivo <objetivo criativo>] [--orcamento-kb n]
           [--modo auto|limpeza|evolucao] [--pedido "<demanda>"] [--executar]
           [--modelo nome] [--teto-usd n] [--ate-wave n] [--no-lugar] [--preparar cmd] [--worktrees pasta]
+          [--servir cmd --url-local url] [--capturas-da-base n]
           [--permitir "<ferramentas>"] [--segredos VAR1,VAR2] [--manter VAR1,VAR2]
                                          mapa do repo + diagnóstico + plano fixo de 5 waves + rodada final;
                                          com --executar roda o agente no repo, builda (dois reparos, depois
@@ -30,6 +31,10 @@ Entrada normal: um link
                                          espera a sentinela e mede de novo. --revisor só quando o dono pedir.
                                          --modo e --pedido também valem em diagnosticar; limpeza compara
                                          clareza e preservação de funções, sem impor mais ornamentos.
+                                         sem --previa nem --revisao, cada wave é medida no build local
+                                         servido em 127.0.0.1 (dist, out, build, _site, public ou a raiz
+                                         com index.html); --servir com --url-local troca isso pelo seu
+                                         comando. --capturas-da-base (3) mede o ruído do próprio site.
                                          com --executar a corrida roda numa worktree própria do repositório
                                          alvo (--no-lugar desliga; --preparar instala dependências nela), grava
                                          uma pasta por corrida com eventos.jsonl (tokens, custo e tempo por

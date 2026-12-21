@@ -29,6 +29,8 @@ Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titu
 
 ## Como a skill conduz
 
+> **Gosto do dono primeiro.** Antes de desenhar, leia `estilo-aprovado.md`, da skill `direcao-de-arte` (instalado em `~/.claude/skills/direcao-de-arte/estilo-aprovado.md`). Ele guarda o que o Alexandre aprovou e recusou, com imagens de referência: elegância de consultoria, um acento laranja queimado, uma ideia por imagem, pouca coisa na tela e movimento contínuo e fluido. Onde esta skill e o guia divergirem nas peças dele, vale o guia.
+
 Domínio `fundamentos`. Módulos em `src/algoritmos/fundamentos/`: `cor`, `paleta`, `superficies`, `tipografia`, `tokens`, `movimento`, `rolagem` e `icones`. As três primeiras decisões entram em todo plano.
 
 ### Sequência

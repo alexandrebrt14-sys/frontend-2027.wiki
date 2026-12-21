@@ -13,10 +13,10 @@ Ordem: [`direcao`](Dominio-Direcao) > [`fundamentos`](Dominio-Fundamentos) > [`l
 | [Layout e navegação](Dominio-Layout) | Como a página se organiza, se navega e se adapta da tela larga ao celular? | `layout-e-navegacao` | `paginas`, `componentes-ui` | 19 | 5 | 7 |
 | [Dados e painéis](Dominio-Dados) | Que gráfico responde à pergunta, como desenhar o volume e como mostrar muitos números por tela? | `dados-e-paineis` | `graficos`, `paineis-densos` | 9 | 5 | 5 |
 | [Diagramas e formatos visuais](Dominio-Diagramas) | É um diagrama técnico mantido como código, uma peça visual de comunicação ou uma rede de nós? | `diagramas-e-formatos` | `diagramas`, `formatos-visuais`, `grafos-rede` | 11 | 6 | 4 |
-| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou sistema vivo mostra a máquina trabalhando, com quantos elementos ao mesmo tempo, e roda lisa? | `cenas-da-maquina` | `cenas-imersivas`, `sistemas-vivos` | 11 | 4 | 5 |
+| [Cenas imersivas](Dominio-Imersivo) | Que cena 3D ou sistema vivo mostra a máquina trabalhando, com quantos elementos ao mesmo tempo, e roda lisa? | `cenas-da-maquina` | `cenas-imersivas`, `sistemas-vivos` | 11 | 4 | 6 |
 | [Mídia: vídeo, imagem e peças](Dominio-Midia) | Em que tamanho, ritmo e série a peça de mídia sai, e o que se deriva dela? | `video-e-pecas` | `video`, `pecas-sociais`, `apresentacoes`, `ilustracao-imagem` | 7 | 4 | 8 |
 | [Código e stack](Dominio-Codigo) | Com que stack, onde mora cada estado e como o código fica limpo? | `stack-moderna-2027` | - | 15 | 4 | 4 |
-| [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 23 | 11 | 7 |
+| [Qualidade](Dominio-Qualidade) | A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia) | `frontend-exuberante` | - | 23 | 12 | 7 |
 
 ## Como a taxonomia aparece na prática
 

@@ -23,6 +23,8 @@ Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca, r
 
 ## Como a skill conduz
 
+> **Comece pelo gosto do dono.** Leia `estilo-aprovado.md`, nesta pasta, e abra as imagens de `referencias/`. É o que o Alexandre aprovou e recusou em 16/12/2026: elegância de consultoria, um acento laranja queimado, uma ideia por imagem, pouca coisa na tela e movimento contínuo e fluido. Nas peças dele, o guia vale acima do resto desta skill.
+
 Domínio `direcao`, sempre o primeiro do plano. Módulos: `src/algoritmos/direcao/briefing.mjs`, `iteracao.mjs`, `arte.mjs` e `radar.mjs`.
 
 ### Sequência

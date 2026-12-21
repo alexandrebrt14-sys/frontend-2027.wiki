@@ -1,6 +1,6 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 06/12/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 21/12/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.
@@ -22,12 +22,18 @@ Entrada normal: um link
           [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--git cmd]
           [--ousadia 1..3] [--semente n] [--objetivo <objetivo criativo>] [--orcamento-kb n]
           [--modo auto|limpeza|evolucao] [--pedido "<demanda>"] [--executar]
+          [--modelo nome] [--teto-usd n] [--ate-wave n] [--no-lugar] [--preparar cmd] [--worktrees pasta]
                                          mapa do repo + diagnóstico + plano fixo de 5 waves + rodada final;
                                          com --executar roda o agente no repo, builda (dois reparos, depois
                                          reverte), publica a prévia por wave e a produção uma vez no fim,
                                          espera a sentinela e mede de novo. --revisor só quando o dono pedir.
                                          --modo e --pedido também valem em diagnosticar; limpeza compara
                                          clareza e preservação de funções, sem impor mais ornamentos.
+                                         com --executar a corrida roda numa worktree própria do repositório
+                                         alvo (--no-lugar desliga; --preparar instala dependências nela), grava
+                                         uma pasta por corrida com eventos.jsonl (tokens, custo e tempo por
+                                         etapa) e pausa com ponto de retomada quando o agente falha duas vezes.
+  evoluir --retomar <pasta da corrida>   continua uma corrida pausada ou interrompida, da wave em que parou
 
 Entrada para agentes:
   waves "<pedido>" [--wave n] [--janela 24000] [--repo pasta] [--modo auto|limpeza|evolucao] [--json]

@@ -1,6 +1,6 @@
 # Contribuir
 
-As regras completas estão em [`AGENTS.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/AGENTS.md). O CI roda só `npm test` (345 testes, sem rede).
+As regras completas estão em [`AGENTS.md`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/AGENTS.md). O CI roda só `npm test` (428 testes, sem rede).
 
 ## Regras
 

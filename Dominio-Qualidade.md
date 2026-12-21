@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 11 módulos, 7 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 12 módulos, 7 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar, cara de ia na tela, ai slop, slop.
 
@@ -33,6 +33,8 @@ Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, p
 23. Separar a tela para gente do arquivo para agentes de IA e medir seções, títulos, peso e o par .md e .json — `twoReadingsAudit` — `node src/cli.mjs node src/cli.mjs duas-leituras <arquivo.html|url> --antes <versão anterior>`
 
 ## Como a skill conduz
+
+> **Gosto do dono primeiro.** Antes de desenhar, leia `estilo-aprovado.md`, da skill `direcao-de-arte` (instalado em `~/.claude/skills/direcao-de-arte/estilo-aprovado.md`). Ele guarda o que o Alexandre aprovou e recusou, com imagens de referência: elegância de consultoria, um acento laranja queimado, uma ideia por imagem, pouca coisa na tela e movimento contínuo e fluido. Onde esta skill e o guia divergirem nas peças dele, vale o guia.
 
 Missão: exuberância e profundidade tecnológica em visual, layout e design. Acessibilidade, privacidade e burocracia ficam fora. Nada bloqueia a entrega; os portões só sugerem. Na dúvida entre conter e ousar, ouse.
 
@@ -160,6 +162,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/cara-de-ia.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/cara-de-ia.mjs) | The AI look measured on the rendered page (research of 19/11/2026: A11 measured 1,590 landing pages with deterministic CSS and DOM rules; A12 listed twelve signals). The capture collects `sinaisIa` per | `FAIXAS_CARA_DE_IA`, `SINAIS_CARA_DE_IA`, `aiLookFromRender` |
 | [`qualidade/premissas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/premissas.mjs) | Premises of the five waves. Before a wave: how much each area score trusts itself (signals measured against signals assumed), how many points each finding gives back by the diagnosis' own formula, what | `RUIDO_DA_NOTA`, `noiseOf`, `confidenceLabel`, `areaConfidence`, `effectiveGain`, `overallGain`, `expectedGains`, `EFEITOS_CRUZADOS`, `MODOS_DA_WAVE`, `waveMode`, `wavePremises`, `checkPremises`, `rankDecisions`, `scoreNoise` |
 | [`qualidade/duas-leituras.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/duas-leituras.mjs) | Two readings of one page (owner rule of 03/12/2026): the screen is for people (easy to understand, easy to navigate, low friction) and the full depth goes to a Markdown and a JSON file that AI agents | `FAIXAS_DUAS_LEITURAS`, `twoReadingsAudit`, `compareTwoReadings` |
+| [`qualidade/rastro.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/rastro.mjs) | Totals of a run trace: calls, time, cost and tokens per wave and overall. Pure. A field that no call informed stays null: unknown cost and zero cost are different answers. | `summarizeTrace` |
 
 ## Guias
 

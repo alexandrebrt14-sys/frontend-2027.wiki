@@ -2,7 +2,7 @@
 
 **Que cena 3D ou sistema vivo mostra a máquina trabalhando, com quantos elementos ao mesmo tempo, e roda lisa?**
 
-Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md). 11 decisões, 4 módulos, 5 guias, 9 receitas.
+Domínio `imersivo`. Entra no plano quando o pedido o aciona. Skill: [`cenas-da-maquina`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/cenas-da-maquina/SKILL.md). 11 decisões, 4 módulos, 6 guias, 9 receitas.
 
 Gatilhos que acionam o domínio: 3d, three, webgl, cena 3d, imersivo, imersiva, realidade virtual, vr, fisica, robo, orquestrador, agentes, simulacao, particulas, blender, showroom virtual, tour virtual, modelo 3d, orbit, shader, particula, three.js, threejs, cenario 3d, sistema funcionando, sistema vivo, frota, keynote, demonstracao de plataforma, ao mesmo tempo, simultane, trabalho continuo, sala de controle, gemeo digital, pacotes, logos de integra.
 
@@ -21,6 +21,8 @@ Gatilhos que acionam o domínio: 3d, three, webgl, cena 3d, imersivo, imersiva, 
 11. Gerar a página única e offline da cena viva a partir de um JSON — `node src/cli.mjs sistema-vivo --espec <json> --html <arquivo>`
 
 ## Como a skill conduz
+
+> **Gosto do dono primeiro.** Antes de desenhar, leia `estilo-aprovado.md`, da skill `direcao-de-arte` (instalado em `~/.claude/skills/direcao-de-arte/estilo-aprovado.md`). Ele guarda o que o Alexandre aprovou e recusou, com imagens de referência: elegância de consultoria, um acento laranja queimado, uma ideia por imagem, pouca coisa na tela e movimento contínuo e fluido. Onde esta skill e o guia divergirem nas peças dele, vale o guia.
 
 Domínio `imersivo`. Módulos: `cena-3d`, `renderizacao`, `assets-3d` e `sistema-vivo` em `src/algoritmos/imersivo/`. Grafo de conhecimento em WebGL é do domínio `diagramas` (`graphEngine`).
 
@@ -45,6 +47,8 @@ Quando o pedido é mostrar uma plataforma funcionando (frota de agentes ou robô
 11. **Editor da cena**: a página traz um formulário que vira o JSON da cena (`especDoEditor`, com limites e avisos) e remonta a demonstração com o sistema editado; no artefato do Claude, vídeo e JSON saem pela capacidade `downloads`.
 
 Prova: medidor de quadros dentro da cena (55 ou mais com a frota no tamanho mostrado), capturas de topo, meio e fim em 390 e 1440 px e o vídeo de 10 s do botão "Gravar".
+
+12. **Momentos da execução** (guia 57): para animar o que um agente faz em cada momento (orquestrador e frota, raciocínio, chamada de ferramenta, espera, erro e retentativa, entrega, volume e pessoa no meio), abra o catálogo do guia 57 antes de desenhar: cada momento traz o movimento, a técnica, um exemplo de mercado com data e a versão no gosto do Alexandre, além da gravação quadro a quadro para as redes.
 
 ### Sequência
 
@@ -113,6 +117,7 @@ Texto em cena é curto: uma ideia por quadro, resultado na frente, número em de
 | complementar | [Astra: movimento, profundidade, 3D, jogo, vídeo, painel e portfólio](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/25-astra-movimento-3d-jogo-video-e-painel.md) | curso Astra Profundo, capítulos 17 a 24, 29 (esteira de geração, reaproveitamento e aprovação visual), 30 e 31 (visual do portfólio e da página no ar) (2026). |
 | complementar | [WebGPU, Gaussian Splatting, HTML-in-Canvas e assets 3D](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/37-webgpu-splats-e-assets-3d.md) | pesquisa do geo-orchestrator (Perplexity, 12/11/2026) e documentação oficial do Three.js, Khronos e WebKit. |
 | principal | [Sistemas vivos em escala: frota, pacotes, UML que se mexe, logos e roadmap na mesma cena](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/55-sistemas-vivos-em-escala.md) | pesquisa documental e medição própria no Chromium em 02/12/2026 (laboratório frontend-2027-lab), com as versões conferidas no registro npm na mesma data. |
+| complementar | [Animações de agentes em execução: os oito momentos de uma tarefa e como cada um se move](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/orientacoes/imersivo/57-animacoes-de-agentes-em-execucao.md) | pesquisa documental em 16/12/2026, filtrada pelo gosto do dono em `estilo-aprovado.md`. |
 
 ## Receitas (9)
 

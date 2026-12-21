@@ -2,7 +2,7 @@
 
 O repositório não guarda chave de API nem chama provedor direto. A geração pelo pipeline passa pelo motor do geo-orchestrator, copiado em [`scripts/orquestrador/motor.py`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/scripts/orquestrador/motor.py) e apontado por `GEO_ORCHESTRATOR_DIR`. A ponte é [`src/orquestrador.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/orquestrador.mjs) e a configuração, [`config/orquestrador.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/config/orquestrador.json).
 
-Tarefa do pipeline -> alias do geo-orchestrator (python cli.py models). Regras das lições de 10 a 12/11/2026: Fable só para julgamento com saída curta; geração com código no GPT Sol com task_type=code; revisão no Gemini Argon (prompt até 14 mil caracteres) com GPT Astra de reserva; pesquisa com fontes na Perplexity; saída de até 12 mil tokens por chamada.
+Tarefa do pipeline -> alias do geo-orchestrator (python cli.py models). Regras das lições de 10 a 12/11/2026: Fable só para julgamento com saída curta; geração com código no GPT Sol com task_type=code; revisão no Gemini Argon (prompt até 14 mil caracteres) com GPT Astra de reserva e Claude como terceiro provedor; falha de uma chamada tenta uma vez o candidato seguinte (alias, reserva, reservas); pesquisa com fontes na Perplexity; saída de até 12 mil tokens por chamada.
 
 | Tarefa | Alias | Reserva | Saída máxima | Observação |
 |---|---|---|---|---|

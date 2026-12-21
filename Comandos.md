@@ -23,6 +23,7 @@ Entrada normal: um link
           [--ousadia 1..3] [--semente n] [--objetivo <objetivo criativo>] [--orcamento-kb n]
           [--modo auto|limpeza|evolucao] [--pedido "<demanda>"] [--executar]
           [--modelo nome] [--teto-usd n] [--ate-wave n] [--no-lugar] [--preparar cmd] [--worktrees pasta]
+          [--permitir "<ferramentas>"] [--segredos VAR1,VAR2] [--manter VAR1,VAR2]
                                          mapa do repo + diagnóstico + plano fixo de 5 waves + rodada final;
                                          com --executar roda o agente no repo, builda (dois reparos, depois
                                          reverte), publica a prévia por wave e a produção uma vez no fim,
@@ -33,6 +34,10 @@ Entrada normal: um link
                                          alvo (--no-lugar desliga; --preparar instala dependências nela), grava
                                          uma pasta por corrida com eventos.jsonl (tokens, custo e tempo por
                                          etapa) e pausa com ponto de retomada quando o agente falha duas vezes.
+                                         agente, build e git rodam sem variável com cara de credencial
+                                         (--segredos acrescenta nomes, --manter deixa); --permitir chega ao claude como
+                                         --allowedTools. Saída: 0 concluída, 2 pausada, 1 erro ou corrida em
+                                         que nenhuma wave foi executada.
   evoluir --retomar <pasta da corrida>   continua uma corrida pausada ou interrompida, da wave em que parou
 
 Entrada para agentes:

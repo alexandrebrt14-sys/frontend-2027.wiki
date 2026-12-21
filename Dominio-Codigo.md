@@ -2,7 +2,7 @@
 
 **Com que stack, onde mora cada estado e como o código fica limpo?**
 
-Domínio `codigo`. Entra no plano quando o pedido o aciona. Skill: [`stack-moderna-2027`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/SKILL.md). 15 decisões, 4 módulos, 4 guias, 11 receitas.
+Domínio `codigo`. Entra no plano quando o pedido o aciona. Skill: [`stack-moderna-2027`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/SKILL.md). 15 decisões, 5 módulos, 4 guias, 11 receitas.
 
 Gatilhos que acionam o domínio: stack, react, next, biblioteca, instalar, dependencia, estado, zustand, tanstack, projeto novo, versao, pwa, tailwind, echarts, three.js, typescript, npm, framework, nextjs, next.js, tsconfig, tsc, strict, enum, satisfies, as const, tipar, tipos, uniao discriminada, maquina de estados, type stripping, migrar para typescript, defasagem, atualizar dependencias, major, migracao, webmcp, robots.txt, llms.txt, mcp apps, a2ui, ag-ui, site para agentes, busca por ia, json-ld.
 
@@ -102,6 +102,7 @@ Ao pedir texto a um LLM, material em cima e pedido embaixo; descreva o alvo em v
 | [`codigo/typescript.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/codigo/typescript.mjs) | TypeScript as engineering for vivid interfaces (leadlovers2026 TypeScript guide): tsconfig by scenario, removed options, run strategy, error codes, migration steps, typed tokens and variants, button state | `TS_VERSOES`, `CHAVES_RIGOR`, `tsconfigFor`, `deprecatedOptions`, `runStrategy`, `erasableSyntaxCheck`, `TS_ERROS`, `tsErrorFix`, `PASSOS_MIGRACAO`, `migrationPlan`, `tokensToTypes`, `variantPropsType`, `buttonStateMachine`, `nextButtonState`, `agentTypeLoop`, `preDeployChecks` |
 | [`codigo/defasagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/codigo/defasagem.mjs) | Stack drift: how far a project's package.json sits from the catalog revised on 19/11/2026 (stacks/exuberante.json), in major, minor and patch steps, with the upgrade order: patches and minors | `OBSERVAR_MAJOR_DIAS`, `CATALOGO_VELHO_DIAS`, `parseVersion`, `versionGap`, `catalogFromStack`, `stackDrift`, `upgradeOrder` |
 | [`codigo/agentes.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/codigo/agentes.mjs) | Sites for AI agents (research of 19/11/2026, pesquisa/2026-11-radar/, A01 to A14): readiness in four axes measured by the capture (discovery, content, control, capabilities), robots.txt read for the AI | `ROBOS_IA`, `parseRobots`, `agentReadiness`, `SUPERFICIES_AGENTES`, `agentSurfacePlan` |
+| [`codigo/fronteira.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/codigo/fronteira.mjs) | Boundary between data and instruction (E9): text read from the site, the target repository, a build log, the reviewer or the executor reaches the prompt of an agent with write access only after being | `asData`, `oneLine`, `asPath`, `safeVersion`, `safePackage`, `safePath`, `dataBlock`, `AVISO_DE_DADO` |
 
 ## Guias
 

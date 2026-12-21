@@ -19,7 +19,7 @@ Entrada normal: um link
                                          compara a entrega com a linha de base e sugere cinco waves dinâmicas;
                                          evidências contêm entrega, provasVisuais, historico, ciclo e concluidas
   evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--previa cmd] [--publicar cmd]
-          [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--git cmd]
+          [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--juiz-visual claude|codex] [--git cmd]
           [--ousadia 1..3] [--semente n] [--objetivo <objetivo criativo>] [--orcamento-kb n]
           [--modo auto|limpeza|evolucao] [--pedido "<demanda>"] [--executar]
           [--modelo nome] [--teto-usd n] [--ate-wave n] [--no-lugar] [--preparar cmd] [--worktrees pasta]
@@ -44,6 +44,8 @@ Entrada normal: um link
                                          --allowedTools. Saída: 0 concluída, 2 pausada, 1 erro ou corrida em
                                          que nenhuma wave foi executada.
   evoluir --retomar <pasta da corrida>   continua uma corrida pausada ou interrompida, da wave em que parou
+  calibrar <pares.json>                  concordância da nota e do juiz visual com as escolhas do dono
+                                         (desligado por padrão: --juiz-visual liga o juiz no evoluir)
 
 Entrada para agentes:
   waves "<pedido>" [--wave n] [--janela 24000] [--repo pasta] [--modo auto|limpeza|evolucao] [--json]

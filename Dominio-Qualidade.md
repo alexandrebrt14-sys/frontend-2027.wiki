@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 12 módulos, 7 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 15 módulos, 7 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar, cara de ia na tela, ai slop, slop.
 
@@ -163,6 +163,9 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/premissas.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/premissas.mjs) | Premises of the five waves. Before a wave: how much each area score trusts itself (signals measured against signals assumed), how many points each finding gives back by the diagnosis' own formula, what | `RUIDO_DA_NOTA`, `noiseOf`, `confidenceLabel`, `areaConfidence`, `effectiveGain`, `overallGain`, `expectedGains`, `EFEITOS_CRUZADOS`, `MODOS_DA_WAVE`, `waveMode`, `wavePremises`, `checkPremises`, `rankDecisions`, `scoreNoise`, `baselineNoise` |
 | [`qualidade/duas-leituras.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/duas-leituras.mjs) | Two readings of one page (owner rule of 03/12/2026): the screen is for people (easy to understand, easy to navigate, low friction) and the full depth goes to a Markdown and a JSON file that AI agents | `FAIXAS_DUAS_LEITURAS`, `twoReadingsAudit`, `compareTwoReadings` |
 | [`qualidade/rastro.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/rastro.mjs) | Totals of a run trace: calls, time, cost and tokens per wave and overall. Pure. A field that no call informed stays null: unknown cost and zero cost are different answers. | `summarizeTrace` |
+| [`qualidade/aceite.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/aceite.mjs) | Acceptance criteria of a wave, their check after the measure and the audit of the executor's summary. Pure: the diagnoses, the wave and the summary come in, plain data comes out. | `describeFunction`, `acceptanceCriteria`, `checkAcceptance`, `auditSummary` |
+| [`qualidade/revisao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/revisao.mjs) | Reviewer with a response contract and visual judge: builds what is asked of them and validates what comes back. Pure functions: the caller runs the models. Parsers never throw. | `reviewContract`, `parseReview`, `criteriaFromStyle`, `judgePrompt`, `parseJudgment`, `medianJudgment` |
+| [`qualidade/calibracao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/calibracao.mjs) | Agreement between the owner's choice on before/after pairs and another source (score or visual judge). Pure module: no node: imports. | `agreement` |
 
 ## Guias
 

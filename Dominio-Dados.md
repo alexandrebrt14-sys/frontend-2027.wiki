@@ -4,7 +4,7 @@
 
 Domínio `dados`. Entra no plano quando o pedido o aciona. Skill: [`dados-e-paineis`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/dados-e-paineis/SKILL.md). 9 decisões, 5 módulos, 5 guias, 4 receitas.
 
-Gatilhos que acionam o domínio: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica, elemento visual, iconografia, visual em toda secao, cobertura visual, analytics, estatistica, ciencia de dados, decisao gerencial, coorte, incerteza.
+Gatilhos que acionam o domínio: grafico, painel, dashboard, kpi, indicador, metrica, tabela, planilha, echarts, dados, relatorio de numeros, chart, histograma, rosca, pizza, donut, plot, dash, okr, heatmap, mapa de calor, barras, sparkline, contas a receber, faturamento, cockpit, tempo real, serie temporal, series temporais, serie historica, elemento visual, iconografia, visual em toda secao, cobertura visual, analytics, estatistica, ciencia de dados, decisao gerencial, coorte, incerteza, numero, receita, margem, meta , gasto, evolucao, fatia, percentual, porcentagem, ranking, vendas por, tempo medio, velocidade media, mais lota, volume de, mais escuro, comparar, crescimento, queda, diretoria, todo dia, quanto cada.
 
 ## Decisões em ordem
 

@@ -58,8 +58,10 @@ Entrada para agentes:
                                          lê intenção, escopo e stack do pedido e divide o trabalho em
                                          waves por etapa do frontend, cada uma com o que carregar
   plano "<pedido>" [--json]              domínios, categoria, skills, decisões em ordem, guias e comandos
-  avaliar-roteador [--json]              acerto de categoria, cobertura e excesso de domínios no conjunto de
-                                         ajuste e no reservado (avaliacoes/)
+  avaliar-roteador [--json]              acerto de categoria, cobertura e excesso de domínios em três conjuntos
+                                         (avaliacoes/): ajuste (os gatilhos nasceram dele), desenvolvimento
+                                         (lido para corrigir o roteador; não mede generalização) e teste
+                                         (nunca usado para ajustar; é o número que vale)
   avaliar-skills <url> --repo <pasta> --arquivos a,b [--repeticoes 3] [--teto-usd n] [--build cmd]
           [--agente claude|codex] [--modelo nome] [--semente 7] [--ousadia 1..3] [--json]
                                          roda a wave 1 com e sem os arquivos de leitura, em corridas pagas,

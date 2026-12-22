@@ -4,7 +4,7 @@
 
 Domínio `codigo`. Entra no plano quando o pedido o aciona. Skill: [`stack-moderna-2027`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/stack-moderna-2027/SKILL.md). 15 decisões, 6 módulos, 4 guias, 11 receitas.
 
-Gatilhos que acionam o domínio: stack, react, next, biblioteca, instalar, dependencia, estado, zustand, tanstack, projeto novo, versao, pwa, tailwind, echarts, three.js, typescript, npm, framework, nextjs, next.js, tsconfig, tsc, strict, enum, satisfies, as const, tipar, tipos, uniao discriminada, maquina de estados, type stripping, migrar para typescript, defasagem, atualizar dependencias, major, migracao, webmcp, robots.txt, llms.txt, mcp apps, a2ui, ag-ui, site para agentes, busca por ia, json-ld.
+Gatilhos que acionam o domínio: stack, react, next, biblioteca, instalar, dependencia, estado, zustand, tanstack, projeto novo, versao, pwa, tailwind, echarts, three.js, typescript, npm, framework, nextjs, next.js, tsconfig, tsc, strict, enum, satisfies, as const, tipar, tipos, uniao discriminada, maquina de estados, type stripping, migrar para typescript, defasagem, atualizar dependencias, major, migracao, webmcp, robots.txt, llms.txt, mcp apps, a2ui, ag-ui, site para agentes, busca por ia, json-ld, vue, angular, svelte, vitest, testes, implementa, programa , build, pipeline, ci , api, exporta, repositorio, deploy.
 
 ## Decisões em ordem
 

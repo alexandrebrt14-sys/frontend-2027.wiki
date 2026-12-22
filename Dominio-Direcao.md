@@ -4,7 +4,7 @@
 
 Domínio `direcao`. Abre todo plano. Skill: [`direcao-de-arte`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/direcao-de-arte/SKILL.md). 12 decisões, 6 módulos, 7 guias, 7 receitas.
 
-Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca, referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto, radar, tendencias, em alta, saturado.
+Gatilhos que acionam o domínio: briefing, direcao de arte, identidade, marca , referencia, rodada, iterar, comparar versoes, fotografia, colecao, cara de ia, generico, template, design.md, redesenho, logotipo, logo, texto de tela, headline, titulo, rotulo, legenda, microcopy, estado vazio, mensagem de erro, copy, redator, escrever, texto, radar, tendencias, em alta, saturado, marcas.
 
 ## Decisões em ordem
 

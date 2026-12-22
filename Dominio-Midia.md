@@ -4,7 +4,7 @@
 
 Domínio `midia`. Entra no plano quando o pedido o aciona. Skill: [`video-e-pecas`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/video-e-pecas/SKILL.md). 7 decisões, 4 módulos, 8 guias, 5 receitas.
 
-Gatilhos que acionam o domínio: video, reels, shorts, tiktok, youtube, legenda, storyboard, miniatura, thumbnail, carrossel, card, capa, apresentacao, deck, imagem, podcast, cortes, pdf, foto, gerada, ilustra, mascote, personagem, aquarela, thumb, post , posts, story, stories, feed , instagram, linkedin, reel, roteiro, webinar, trilha, episodio, redes sociais, palestra, pitch, slide.
+Gatilhos que acionam o domínio: video, reels, shorts, tiktok, youtube, legenda, storyboard, miniatura, thumbnail, carrossel, card, capa, apresentacao, deck, imagem, podcast, cortes, pdf, foto, gerada, ilustra, mascote, personagem, aquarela, thumb, post , posts, story, stories, feed , instagram, linkedin, reel, roteiro, webinar, trilha, episodio, redes sociais, palestra, pitch, slide, filme, filminho, segundos, mp4, clipe, vinheta, desenh, arte , projetar, projetor, telao, powerpoint, status, banner, flyer, panfleto, divulgar, pro lado, a lapis, pintura, seminario, gravei, filmagem, narracao, figurinha, convite, desenho, ilustrar.
 
 ## Decisões em ordem
 

@@ -4,7 +4,7 @@
 
 Domínio `fundamentos`. Entra em todo plano como base visual (as 3 primeiras decisões quando o pedido não o aciona). Skill: [`sistema-visual`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/sistema-visual/SKILL.md). 18 decisões, 11 módulos, 9 guias, 7 receitas.
 
-Gatilhos que acionam o domínio: cor, paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro, superficie, fundo por secao, secao invertida, assinatura, vanguarda, letreiro, marquee, cursor, preloader, scroll-snap, fonte variavel, som de interface, thumb, thumbnail, og:image, imagem de compartilhamento.
+Gatilhos que acionam o domínio: cor , paleta, gradiente, tipografia, fonte, titulo, tokens, tailwind, tema, css, movimento, mola, easing, rolagem, scroll, parallax, icone, sprite, favicon, emoji, pictograma, transicao, microinteracao, motion, shimmer, skeleton, hover, animac, revelacao, fontes, design.md, regras visuais, escala tipografica, variaveis css, contraste, modo escuro, superficie, fundo por secao, secao invertida, assinatura, vanguarda, letreiro, marquee, cursor, preloader, scroll-snap, fonte variavel, som de interface, thumb, thumbnail, og:image, imagem de compartilhamento, cores, anima, sombra, espacamento, modo claro, raios de borda, simbolo, balanc, piscar, deslizar, infla, quando eu tocar, ganhe vida, girando, encolhe, chacoalh, icones.
 
 ## Decisões em ordem
 

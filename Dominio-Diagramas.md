@@ -4,7 +4,7 @@
 
 Domínio `diagramas`. Entra no plano quando o pedido o aciona. Skill: [`diagramas-e-formatos`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/diagramas-e-formatos/SKILL.md). 11 decisões, 6 módulos, 4 guias, 5 receitas.
 
-Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, nos , citacoes, layout de forca, mapa de conexoes, swimlane, blueprint, uml animado, diagrama de sequencia, maquina de estados, diagrama de estados.
+Gatilhos que acionam o domínio: diagrama, fluxograma, fluxo, arquitetura, c4, mermaid, d2, infografico, roadmap, funil, matriz, canvas, linha do tempo, mapa mental, iceberg, quadro, whiteboard, grafo, rede, raias, organograma, sequencia, er , implantacao, uml, entidade, relacionamento, conexoes, network, cluster, citacoes, layout de forca, mapa de conexoes, swimlane, blueprint, uml animado, diagrama de sequencia, maquina de estados, diagrama de estados, quadrante, priorizac, swot, cronograma, gantt, plantuml, topologia, nos ligados, mil nos, modelo de negocio, bloquinhos, caminho de, passo a passo, esquema, quem fala com, nos e arestas.
 
 ## Decisões em ordem
 

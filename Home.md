@@ -13,7 +13,7 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 | Receitas | 64 arquivos de código e prompts prontos |
 | Categorias do pipeline | 16 |
 | Bibliotecas catalogadas | 175 |
-| Testes | 563: 557 aprovados e 6 opcionais pulados, sem rede |
+| Testes | 568: 562 aprovados e 6 opcionais pulados, sem rede |
 
 > Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
 

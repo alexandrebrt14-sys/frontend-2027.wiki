@@ -3,7 +3,7 @@
 ```bash
 git clone https://github.com/alexandrebrt14-sys/frontend-2027
 cd frontend-2027
-npm test                                                   # 555 testes, sem rede
+npm test                                                   # 563 testes, sem rede
 npm run skills                                             # instala as 9 skills em ~/.claude/skills
 node src/cli.mjs                                           # ajuda completa
 ```

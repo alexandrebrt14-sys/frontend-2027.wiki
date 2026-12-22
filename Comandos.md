@@ -1,6 +1,6 @@
 # Comandos
 
-Saída de `node src/cli.mjs` em 21/12/2026. Todo comando aceita `--json` onde faz sentido.
+Saída de `node src/cli.mjs` em 22/12/2026. Todo comando aceita `--json` onde faz sentido.
 
 ```text
 frontend-2027: exuberância e profundidade tecnológica em visual, layout e design.

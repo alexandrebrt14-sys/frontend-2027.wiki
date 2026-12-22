@@ -20,6 +20,7 @@ Entrada normal: um link
                                          evidências contêm entrega, provasVisuais, historico, ciclo e concluidas
   evoluir <url> [--repo pasta] [--agente claude|codex] [--build cmd] [--previa cmd] [--publicar cmd]
           [--revisao url] [--producao-por-wave] [--referencias url,url] [--revisor codex] [--juiz-visual claude|codex] [--git cmd]
+          [--modelo-juiz nome] [--modelo-revisor nome]
           [--ousadia 1..3] [--semente n] [--objetivo <objetivo criativo>] [--orcamento-kb n]
           [--modo auto|limpeza|evolucao] [--pedido "<demanda>"] [--executar]
           [--modelo nome] [--teto-usd n] [--ate-wave n] [--no-lugar] [--preparar cmd] [--worktrees pasta]
@@ -46,12 +47,20 @@ Entrada normal: um link
   evoluir --continuar <PROXIMO-CICLO.json> --repo <pasta>   roda as cinco waves do ciclo seguinte; a URL vem do arquivo
                                          (--manter-melhor desfaz a wave medida que regredir além do ruído)
   evoluir --retomar <pasta da corrida>   continua uma corrida pausada ou interrompida, da wave em que parou
+  evoluir --limpar --repo <pasta> [--sim] [--com-branches] [--descartar-trabalho] [--incluir-desconhecidas]
+                                         lista as worktrees e branches de corridas antigas; só remove com --sim
   aprender [--base saida/base] [--propor] [--json]
                                          funções que rendem ganho por perfil e a que custo, nas corridas
                                          registradas; --propor grava a proposta de guia, skill ou limiar
                                          com a evidência e o comando do PR (quem abre é o dono)
   calibrar <pares.json>                  concordância da nota e do juiz visual com as escolhas do dono
                                          (desligado por padrão: --juiz-visual liga o juiz no evoluir)
+  calibrar --exploratorio <exploratorio.json> --juiz claude|codex [--pares 21] [--modelo-juiz sonnet]
+          [--teto-usd 3] [--semente 7] [--json]
+                                         primeira leitura do juiz, em chamadas pagas: quantas vezes prefere
+                                         a imagem aprovada à recusada
+  pares <pasta da corrida> [--saida saida/pares]
+                                         pares de antes e depois de uma corrida, para o dono marcar
 
 Entrada para agentes:
   waves "<pedido>" [--wave n] [--janela <tokens>] [--repo pasta] [--modo auto|limpeza|evolucao] [--json]

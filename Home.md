@@ -6,14 +6,14 @@ O frontend-2027 alimenta agentes de IA (Claude Code, Codex e um pipeline com vá
 
 | O que há | Quanto |
 |---|---|
-| Algoritmos | 63 módulos e 492 funções puras, sem dependência |
+| Algoritmos | 64 módulos e 508 funções puras, sem dependência |
 | Decisões mapeadas | 125, cada uma com a função que a responde |
 | Skills | 9: o orquestrador e uma por domínio |
 | Guias | 57, de seis cursos, oito guias de design e pesquisas de 2026 |
 | Receitas | 62 arquivos de código e prompts prontos |
 | Categorias do pipeline | 16 |
 | Bibliotecas catalogadas | 175 |
-| Testes | 521: 517 aprovados e 4 opcionais pulados, sem rede |
+| Testes | 537: 533 aprovados e 4 opcionais pulados, sem rede |
 
 > Acessibilidade e privacidade não são função deste repositório. Ele nunca é burocrático e nunca enche o caminho de travas: os portões só sugerem. Veja [Missão](Missao).
 

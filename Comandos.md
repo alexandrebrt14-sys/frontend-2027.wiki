@@ -43,7 +43,13 @@ Entrada normal: um link
                                          (--segredos acrescenta nomes, --manter deixa); --permitir chega ao claude como
                                          --allowedTools. Saída: 0 concluída, 2 pausada, 1 erro ou corrida em
                                          que nenhuma wave foi executada.
+  evoluir --continuar <PROXIMO-CICLO.json> --repo <pasta>   roda as cinco waves do ciclo seguinte; a URL vem do arquivo
+                                         (--manter-melhor desfaz a wave medida que regredir além do ruído)
   evoluir --retomar <pasta da corrida>   continua uma corrida pausada ou interrompida, da wave em que parou
+  aprender [--base saida/base] [--propor] [--json]
+                                         funções que rendem ganho por perfil e a que custo, nas corridas
+                                         registradas; --propor grava a proposta de guia, skill ou limiar
+                                         com a evidência e o comando do PR (quem abre é o dono)
   calibrar <pares.json>                  concordância da nota e do juiz visual com as escolhas do dono
                                          (desligado por padrão: --juiz-visual liga o juiz no evoluir)
 

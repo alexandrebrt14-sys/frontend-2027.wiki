@@ -1,6 +1,6 @@
 # Stack e bibliotecas
 
-## Stack exuberante em 12 camadas
+## Stack exuberante em 13 camadas
 
 [`stacks/exuberante.json`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/stacks/exuberante.json), Node >=22. `node src/cli.mjs stack --camadas base,movimento` devolve os comandos npm.
 
@@ -13,6 +13,7 @@
 | `dados-e-paineis` | echarts 6.1.0, @number-flow/react 0.6.2, uplot, @observablehq/plot, d3, @tanstack/react-table, @tanstack/react-virtual, @tanstack/react-query, zustand, nuqs | Gráficos pela pergunta, KPI animado, série ao vivo, tabela virtualizada, dado de servidor, estado compartilhado e estado na URL |
 | `grafos-e-fluxos` | @xyflow/react 12.12, elkjs 0.12.2, sigma 4.0.6, graphology 0.26.0, graphology-layout-forceatlas2 0.10.1, @cosmos.gl/graph 3.6.1 | Orquestrador com harness, editor de fluxo organizado em camadas pelo ELK em Web Worker (flowLayout; licença EPL-2.0 ou GPL-3.0), grafo de conhecimento em WebGL e modo massivo na GPU |
 | `3d-e-imersao` | three 0.187, @react-three/fiber 9.8, @react-three/drei 10.7, @react-three/rapier 2.2, @react-three/xr 6.6, @react-three/postprocessing | Herói 3D, vitrine, física e realidade virtual, sempre sob demanda |
+| `fluxos-agenticos` |  | O Node extrai capítulos da execução e escolhe a composição pelo grafo. Circuito e órbita desenham as entregas em Canvas 2D com etapas inspecionáveis em HTML. A cronologia em SVG e CSS mostra todas as tentativas. As três vistas compartilham o relógio de reprodução offline. |
 | `sistemas-vivos` | pixi.js 8.23.0, simple-icons 16.39.0 (dev) | Sistema em operação com muitos elementos ao mesmo tempo: Canvas 2D e WebGL2 nativos cobrem até 3.000 sprites e 1 milhão de pontos sem biblioteca (medido em 02/12/2026); PixiJS entra acima de 3.000 sprites com clique por elemento, com @pixi/react 9.0 num produto React; simple-icons só no build, para logos de marca. Plano e página de referência em node src/cli.mjs sistema-vivo |
 | `mapas` | maplibre-gl 6.20.0, deck.gl 9.4.2, pmtiles 4.5.0 | Mapa vetorial sem chave com PMTiles no R2 (maplibregl.addProtocol com o Protocol do pmtiles) ou tiles do OpenFreeMap, e camadas de centenas de milhares de pontos no deck.gl |
 | `formularios` | react-hook-form, zod, valibot | Regra do campo escrita uma vez para navegador e servidor |

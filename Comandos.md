@@ -90,6 +90,11 @@ layout:
   painel <itens.json> [--largura 1440]   bento de 12 colunas, CSS e densidade
 
 imersivo (sistemas vivos):
+  fluxo-agentico [--espec <arquivo.json>] [--html <arquivo.html>] [--roteiro] [--json]
+                                         compõe entregas entre agentes em circuito, órbita ou cronologia.
+                                         --cena auto|circuito|orbita|cronologia e --semente n dirigem a cena.
+                                         --roteiro mostra os momentos da execução e --roteiro --json exporta a direção.
+                                         Usa o exemplo do boletim de vendas quando a especificação é omitida.
   sistema-vivo "<pedido>" [--agentes n] [--json]   plano de demonstração com muitos elementos ao mesmo tempo:
                                          padrões de keynote, camada de desenho por contagem (medida em
                                          02/12/2026), simulação contínua da frota, laços, atos e UML

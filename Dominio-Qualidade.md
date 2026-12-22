@@ -2,7 +2,7 @@
 
 **A peça ficou potente, sem cara de IA, e o código está limpo? (só sugere, nunca bloqueia)**
 
-Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 15 módulos, 7 guias, 3 receitas.
+Domínio `qualidade`. Fecha todo plano. Skill: [`frontend-exuberante`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/skills/frontend-exuberante/SKILL.md). 23 decisões, 16 módulos, 7 guias, 3 receitas.
 
 Gatilhos que acionam o domínio: auditar, revisar, qualidade, desempenho, lcp, publicar, referencia de qualidade, composicao, pagina-muro, fonte de marca, assinatura de movimento, limpeza, poluicao, excessos, visao sistemica, simplificar, cara de ia na tela, ai slop, slop.
 
@@ -54,7 +54,7 @@ Pedido com URL de página ou portal: `node src/cli.mjs evoluir <url> --repo <có
 
 Dois princípios: "Quem escreve não corrige a própria prova" (o veredito da wave sai do diagnóstico, nunca do executor; `--revisor` só leitura é opcional) e "Conselheiro não executa" (mapa, diagnóstico, plano e revisor só leem). Regras cabem numa tela; o resto é espaço livre, com semente para repetir e ousadia para variar.
 
-Antes de agir sobre uma nota, leia `cobertura`, `perfisPorPagina` e `investigacoes` no diagnóstico. Sem evidência, a nota é `null`; cobertura parcial pede investigação do que faltou. As 18 subcategorias trazem prova e aceite por wave; `a-verificar` não significa teste já feito. Achado `observacao` tem evidência localizada; `heuristica` é inferência, e causa agrupada precisa ser confirmada. Preserve a stack e o design system. Comparação `inconclusiva` pede repetir rotas, larguras e estados, sem anunciar avanço. Para detalhes, leia [o guia de diagnóstico](Diagnostico-Profundo); para suporte de plataforma, confira a fonte e a versão no [registro de pesquisa](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/pesquisa/2026-09-a-11/fontes.json). `--larguras 390,768,1440` acrescenta a investigação de tablet.
+Antes de agir sobre uma nota, leia `cobertura`, `perfisPorPagina` e `investigacoes` no diagnóstico. Sem evidência, a nota é `null`; cobertura parcial pede investigação do que faltou. As 19 subcategorias trazem prova e aceite por wave; `a-verificar` não significa teste já feito. Achado `observacao` tem evidência localizada; `heuristica` é inferência, e causa agrupada precisa ser confirmada. Preserve a stack e o design system. Comparação `inconclusiva` pede repetir rotas, larguras e estados, sem anunciar avanço. Para detalhes, leia [o guia de diagnóstico](Diagnostico-Profundo); para suporte de plataforma, confira a fonte e a versão no [registro de pesquisa](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/pesquisa/2026-09-a-11/fontes.json). `--larguras 390,768,1440` acrescenta a investigação de tablet.
 
 Leia também a confiança de cada área (`confianca`, `semMedida`) e as premissas da wave antes de mexer: em `medir-primeiro`, colete o que faltou; nas outras, a aposta diz quantos pontos cada lacuna devolve pela fórmula e quais áreas vizinhas não podem cair. Variação dentro do ruído medido (desempenho oscila 5 pontos sem mudança no site) é parada, não avanço; aposta refutada pede outra abordagem, não a mesma função de novo.
 
@@ -166,6 +166,7 @@ O texto da tela é parte do design: título com a promessa em até 12 palavras, 
 | [`qualidade/aceite.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/aceite.mjs) | Acceptance criteria of a wave, their check after the measure and the audit of the executor's summary. Pure: the diagnoses, the wave and the summary come in, plain data comes out. | `describeFunction`, `acceptanceCriteria`, `checkAcceptance`, `auditSummary` |
 | [`qualidade/revisao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/revisao.mjs) | Reviewer with a response contract and visual judge: builds what is asked of them and validates what comes back. Pure functions: the caller runs the models. Parsers never throw. | `reviewContract`, `parseReview`, `criteriaFromStyle`, `judgePrompt`, `parseJudgment`, `medianJudgment` |
 | [`qualidade/calibracao.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/calibracao.mjs) | Agreement between the owner's choice on before/after pairs and another source (score or visual judge). Pure module: no node: imports. | `agreement` |
+| [`qualidade/passagem.mjs`](https://github.com/alexandrebrt14-sys/frontend-2027/blob/main/src/algoritmos/qualidade/passagem.mjs) | Handoff between waves, written from the record of every wave already finished and never from the previous handoff: summarizing a summary is where most is lost between stages. Each line says where it | `handoffFromRecord` |
 
 ## Guias
 

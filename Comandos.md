@@ -48,10 +48,16 @@ Entrada normal: um link
                                          (desligado por padrão: --juiz-visual liga o juiz no evoluir)
 
 Entrada para agentes:
-  waves "<pedido>" [--wave n] [--janela 24000] [--repo pasta] [--modo auto|limpeza|evolucao] [--json]
+  waves "<pedido>" [--wave n] [--janela <tokens>] [--repo pasta] [--modo auto|limpeza|evolucao] [--json]
                                          lê intenção, escopo e stack do pedido e divide o trabalho em
                                          waves por etapa do frontend, cada uma com o que carregar
   plano "<pedido>" [--json]              domínios, categoria, skills, decisões em ordem, guias e comandos
+  avaliar-roteador [--json]              acerto de categoria, cobertura e excesso de domínios no conjunto de
+                                         ajuste e no reservado (avaliacoes/)
+  avaliar-skills <url> --repo <pasta> --arquivos a,b [--repeticoes 3] [--teto-usd n] [--build cmd]
+          [--agente claude|codex] [--modelo nome] [--semente 7] [--ousadia 1..3] [--json]
+                                         roda a wave 1 com e sem os arquivos de leitura, em corridas pagas,
+                                         e compara veredito, custo, tokens e tempo (mediana e dispersão)
   taxonomia                              os 9 domínios com pergunta, skill e categorias
   dominio <id>                           decisões, módulos, guias e receitas de um domínio
 
